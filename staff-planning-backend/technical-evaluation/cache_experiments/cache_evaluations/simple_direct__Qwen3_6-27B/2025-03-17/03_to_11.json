@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 11,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/03_to_11.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung stellt einen neutralen Tausch zwischen zwei Mitarbeitern gleicher Qualifikation und Verfügbarkeit dar, wobei die Prioritäten der Klienten unverändert bleiben. Es gibt keine kritischen negativen Auswirkungen auf die Versorgungssicherheit.",
+    "detail_level_1_assessment": "Klienten mit mittlerer Priorität werden weiterhin versorgt; Tom Werner verliert seine Zuordnung zu Niklas Hartmann, behält aber seine Erfahrungswerte bei anderen Schulen. Niklas Weber übernimmt diesen Klienten, was aufgrund seiner geringeren spezifischen Erfahrung mit diesem Klienten im Vergleich zu Tom Werner leicht suboptimal ist, aber vertretbar.",
+    "detail_level_2_assessment": "Tom Werner hat bereits 6 Tage Erfahrung mit Moritz Köhler, während Niklas Weber nur 1 Tag Erfahrung hat. Durch den Tausch erhält Niklas Weber nun Niklas Hartmann (keine vorherige Erfahrung), während Tom Werner Moritz Köhler betreut. Da beide Klienten mittlere Priorität haben und keine speziellen Qualifikationen benötigen, ist dieser Verlust an Kontinuität für Moritz Köhler (von 6 auf 1 Tag) zwar negativ, aber nicht kritisch.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4518,
+        "output_tokens": 269,
+        "total_tokens": 4787
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/03_to_11.json"
+}

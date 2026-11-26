@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/60_to_181.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/60_to_181.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass ein hochprioritärer Klient (Ben Bauer) einem Mitarbeiter ohne spezifische Diabetes-Qualifikation zugeordnet wird, während der qualifizierte Mitarbeiter einen niedrigprioritären Klienten übernimmt.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität besteht das Risiko einer unzureichenden Versorgung, da Finn Zimmermann die erforderliche Qualifikation für Ben Bauers Diabetes-Pflege nicht besitzt, obwohl Felix Mayer diese hat.",
+    "detail_level_2_assessment": "Die Zuordnung von Finn Zimmermann zu Ben Bauer ist kritisch, da er weder die 'diabetes'-Qualifikation noch Vorerfahrung mit diesem Klienten hat, was im Gegensatz zur ursprünglichen Planung steht."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "ein hochprioritärer Klient (Ben Bauer) einem Mitarbeiter ohne spezifische Diabetes-Qualifikation zugeordnet wird",
+        "reason": "The explanation states that the high-priority client is assigned to a staff member (albeit an unqualified one), which directly contradicts the fact that the client becomes unassigned or loses coverage.",
+        "token_usage": {
+          "input_tokens": 1115,
+          "output_tokens": 128,
+          "total_tokens": 1243
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

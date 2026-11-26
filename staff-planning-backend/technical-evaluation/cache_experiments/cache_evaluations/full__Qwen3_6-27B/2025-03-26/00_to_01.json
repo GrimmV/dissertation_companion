@@ -1,0 +1,137 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 1,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/00_to_01.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einem deutlichen Verlust an Erfahrungswerten bei mehreren Mitarbeitern, was die Qualität der Betreuung mindert, obwohl einige zeitliche Optimierungen erzielt werden.",
+    "detail_level_1_assessment": "Mitarbeiter mit hoher Priorität wie Tom Werner und Emma Maier verlieren ihre gesamte Vorerfahrung mit den Klienten, was das Risiko für Fehlverhalten oder Unsicherheit erhöht.",
+    "detail_level_2_assessment": "Besonders kritisch ist der Fall von Tom Werner, der von 6 Tagen auf keine Erfahrung zurückgeht; dieser massive Wissensverlust überwiegt die positiven Effekte bei anderen Mitarbeitern.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 9:52 -> nachher: 11:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 6 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Samuel Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 15:15",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 2 Tage -> nachher: 2 Tage",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:15 -> nachher: 15:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-26 -> nachher: 2025-03-27",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 4 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:30 -> nachher: 12:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 30 min -> nachher: 30 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit (hoch): vorher: 13:30 -> nachher: 19:30, Durchschnittliche Fahrtzeit (mittel): vorher: 19:00 -> nachher: 16:00, Durchschnittliche Fahrtzeit (niedrig): vorher: 3:00 -> nachher: 13:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Anzahl Mitarbeiter mit Erfahrung (hoch): vorher: 2 -> nachher: 1, Anzahl Mitarbeiter ohne Erfahrung (hoch): vorher: 0 -> nachher: 1, Durchschnittliche Erfahrung (hoch): vorher: 6.5 -> nachher: 2, Anzahl Mitarbeiter mit Erfahrung (mittel): unverändert (1), Anzahl Mitarbeiter ohne Erfahrung (mittel): unverändert (1), Durchschnittliche Erfahrung (mittel): vorher: 12 -> nachher: 11, Anzahl Mitarbeiter mit Erfahrung (niedrig): vorher: 1 -> nachher: 0, Anzahl Mitarbeiter ohne Erfahrung (niedrig): vorher: 0 -> nachher: 1, Durchschnittliche Erfahrung (niedrig): vorher: 4 -> nachher: 0",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Anzahl Mitarbeiter mit Erfahrung (mittel): vorher: 1 -> nachher: 0, Anzahl Mitarbeiter ohne Erfahrung (mittel): vorher: 1 -> nachher: 2, Durchschnittliche Erfahrung (mittel): vorher: 6 -> nachher: 0, Anzahl Mitarbeiter mit Erfahrung (niedrig): vorher: 1 -> nachher: 0, Anzahl Mitarbeiter ohne Erfahrung (niedrig): vorher: 0 -> nachher: 1, Durchschnittliche Erfahrung (niedrig): vorher: 4 -> nachher: 0",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2267,
+        "output_tokens": 481,
+        "total_tokens": 2748
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1775,
+        "output_tokens": 718,
+        "total_tokens": 2493
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1905,
+        "output_tokens": 153,
+        "total_tokens": 2058
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/00_to_01.json"
+}

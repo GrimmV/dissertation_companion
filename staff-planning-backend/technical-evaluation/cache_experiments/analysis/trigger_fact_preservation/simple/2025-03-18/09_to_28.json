@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/09_to_28.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/09_to_28.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung wird abgelehnt, da ein hochpriorisierter Klient (Ben Bauer) zugunsten eines niedrigpriorisierten Klienten (Lena Richter) verlegt wird, was gegen das primäre Ziel der Versorgung hoher Prioritäten verstößt.",
+    "detail_level_1_assessment": "Finn Zimmermann wechselt von einem hochpriorisierten zu einem niedrigpriorisierten Klienten. Dies stellt eine deutliche Verschlechterung der Bedienung der prioritären Anforderungen dar, die durch den Gewinn an Erfahrung mit Lena Richter nicht kompensiert werden kann.",
+    "detail_level_2_assessment": "Der Wechsel von Finn Zimmermann weg von Ben Bauer (hoch) hin zu Lena Richter (niedrig) ist kritisch, da die hohe Priorität des ursprünglichen Klienten nicht mehr bedient wird, während der neu hinzugekommene Klient Felix Mayer zwar ebenfalls einen Hoch-Prioritäts-Klienten erhält, aber dies den Verlust bei Finn nicht ausgleicht."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "die hohe Priorität des ursprünglichen Klienten nicht mehr bedient wird",
+        "reason": "The explanation explicitly states that the high priority of the original client (Ben Bauer) is no longer served ('nicht mehr bedient'), which directly corresponds to the fact that a high-priority client becomes unassigned or loses coverage.",
+        "token_usage": {
+          "input_tokens": 1165,
+          "output_tokens": 125,
+          "total_tokens": 1290
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

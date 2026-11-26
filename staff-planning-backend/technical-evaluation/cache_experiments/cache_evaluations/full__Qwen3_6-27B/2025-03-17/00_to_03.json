@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 3,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/00_to_03.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Erfahrungswerte mit Klienten und Schulen, was die Qualität der Betreuung negativ beeinflusst.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten geht das wertvolle Know-how von Tom Werner verloren, während Niklas Weber zwar effizienter wird, aber ohne Vorerfahrung neu eingestiegen ist.",
+    "detail_level_2_assessment": "Der Verlust der 6-tägigen Erfahrung von Tom Werner zugunsten eines Neulings bei Niklas Weber stellt ein hohes Risiko für Kontinuität und Vertrauensbasis dar.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 6 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 8 min -> nachher: 22 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Niklas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 15 min -> nachher: 4 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "durchschnitt: vorher: 11:30 -> nachher: 13:00, max: vorher: 15:00 -> nachher: 22:00, min: vorher: 8:00 -> nachher: 4:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "durchschnittlich_erfahrung: vorher: 6 -> nachher: 1",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "durchschnittlich_erfahrung: vorher: 12 -> nachher: 1",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2206,
+        "output_tokens": 227,
+        "total_tokens": 2433
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1403,
+        "output_tokens": 279,
+        "total_tokens": 1682
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1329,
+        "output_tokens": 154,
+        "total_tokens": 1483
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/00_to_03.json"
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 1,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/00_to_01.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Planung für zwei Mitarbeiter (Emma Maier und Tom Hoffmann), indem sie von hochpriorisierten oder erfahrenen Klienten auf weniger passende Aufgaben umgeschichtet werden, obwohl dies durch positive Effekte bei anderen ausgeglichen wird.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Kriterien ergibt sich ein gemischtes Bild: Samuel Meier und Noah Meier profitieren von besseren Zuordnungen, während Emma Maier einen Verlust an Priorität und Erfahrung erleidet.",
+    "detail_level_2_assessment": "Der stärkste negative Effekt betrifft Emma Maier, die von einem hochpriorisierten Klienten mit bestehender Beziehung (David Schneider) auf einen mittelpriorisierten Neuklienten (Amelie Werner) wechselt, was sowohl die Prioritätsabdeckung als auch die Kontinuität negativ beeinflusst.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Tom Mayer (bis 2025-03-26)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 6 Tage Erfahrung mit Moritz Köhler -> nachher: 0 Tage Erfahrung mit Tom Mayer",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (12 Tage) -> nachher: Mayer-Schule (0) (keine explizite Erfahrungseintrag, aber Schulwert 13)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Samuel Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (Priorität hoch, bis 2025-03-26) -> nachher: David Schneider (Priorität hoch, bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 0 Tage Erfahrung mit Nora Wolf -> nachher: 2 Tage Erfahrung mit David Schneider",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (2 Tage) -> nachher: Schmid-Schule (2 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (Priorität hoch, bis 2025-03-26) -> nachher: Amelie Werner (Priorität mittel, bis 2025-03-26)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage Erfahrung mit David Schneider -> nachher: 0 Tage Erfahrung mit Amelie Werner",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (11 Tage) -> nachher: Schmid-Schule (11 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Tom Mayer (Priorität niedrig, bis 2025-03-26) -> nachher: Moritz Köhler (Priorität mittel, bis 2025-03-27)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 4 Tage Erfahrung mit Tom Mayer -> nachher: 0 Tage Erfahrung mit Moritz Köhler",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Mayer-Schule (0) (4 Tage) -> nachher: Lehmann-Schule (0 Tage Erfahrung)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (Priorität mittel, bis 2025-03-26) -> nachher: Nora Wolf (Priorität hoch, bis 2025-03-26)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 0 Tage Erfahrung mit Amelie Werner -> nachher: 0 Tage Erfahrung mit Nora Wolf",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (0 Tage Erfahrung in Liste, Wert 30) -> nachher: Schmid-Schule (Wert 30)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 10284,
+        "output_tokens": 128,
+        "total_tokens": 10412
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 10405,
+        "output_tokens": 1235,
+        "total_tokens": 11640
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2010,
+        "output_tokens": 212,
+        "total_tokens": 2222
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/00_to_01.json"
+}

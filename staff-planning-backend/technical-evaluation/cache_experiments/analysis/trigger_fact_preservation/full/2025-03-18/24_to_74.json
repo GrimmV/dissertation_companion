@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/24_to_74.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/24_to_74.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung reduziert die Anzahl der versorgten hochpriorisierten Klienten von zwei auf eins, was gegen das wichtigste Planungsziel verstößt.",
+    "detail_level_1_assessment": "Obwohl Finn Zimmermann und Felix Mayer durch die Anpassung positive Effekte bezüglich Erfahrung und Fahrtzeit erfahren, geht ein hochpriorisierter Klient verloren.",
+    "detail_level_2_assessment": "Der Verlust eines hochpriorisierten Klienten ist kritisch, da dies direkt dem primären Ziel widerspricht, alle hohen Prioritäten zu decken."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "geht ein hochpriorisierter Klient verloren",
+        "reason": "The explanation explicitly states that a high-priority client is lost ('geht ein hochpriorisierter Klient verloren'), which directly matches the required fact that at least one high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1078,
+          "output_tokens": 114,
+          "total_tokens": 1192
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

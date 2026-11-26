@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-27/01_to_06.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/01_to_06.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM bewertet die Änderung mit 'ablehnen', während das Silver Label 'eher ablehnen' lautet. Dies ist eine übermäßige Vorsicht (over_caution), da keine kritischen Probleme wie unversorgte Hochprioritäts-Klienten vorliegen. Die LLM gewichtet den Verlust der Erfahrung bei hochpriorisierten Klienten (Tom Lehmann/Noah Meier) zu stark (experience_over_weighting) und stuft dies als kritisches Problem ein, obwohl die Richtlinie Erfahrung zwar wichtig, aber nicht prioritär gegenüber der reinen Versorgung hält."
+  }
+}

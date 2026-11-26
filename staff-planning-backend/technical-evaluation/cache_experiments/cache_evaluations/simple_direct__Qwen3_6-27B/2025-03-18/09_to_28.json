@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 28,
+  "parent_index": 9,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/09_to_28.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da beide hochpriorisierten Klienten weiterhin bedient werden und die Qualifikationsanforderungen erfüllt sind. Es entstehen keine kritischen Lücken in der Versorgung.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten Ben Bauer und Max Bauer bleibt die Betreuung gesichert; Felix Mayer übernimmt nun Ben Bauer, wobei seine Diabetes-Qualifikation passt, Finn Zimmermann betreut stattdessen Lena Richter (niedrige Priorität).",
+    "detail_level_2_assessment": "Einziges negatives Detail ist, dass Finn Zimmermann keinen Erfahrungswert mit Klein-Schule hat (nur Schwarz- und Klein-Schule-Erfahrung allgemein), während er vorher Ben Bauer hatte, für den er ebenfalls keine spezifische Schule-Erfahrung zeigte, aber hier wird ein Klient niedriger Priorität ohne Vorerfahrung zugewiesen.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 211,
+        "total_tokens": 5091
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/09_to_28.json"
+}

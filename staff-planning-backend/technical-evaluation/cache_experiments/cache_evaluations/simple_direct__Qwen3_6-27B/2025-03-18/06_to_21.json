@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 21,
+  "parent_index": 6,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/06_to_21.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da die Versorgung hochprioritärer Klienten weiterhin sichergestellt bleibt und keine kritischen Qualitätsverluste entstehen. Zwar wird ein qualifizierter Mitarbeiter für einen weniger komplexen Einsatz eingesetzt, doch dies kompensiert die Entlastung des anderen Teams.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Ben Bauer, Max Bauer) bleiben vollständig versorgt; Ben Bauer wechselt sogar zu einem besser qualifizierten Betreuer (Felix Mayer). Die Kontinuität bei Finn Zimmermann leidet leicht, da er nun einen neuen Klienten betreut.",
+    "detail_level_2_assessment": "Besonders positiv ist der Wechsel von Ben Bauer zu Felix Mayer: Mayer besitzt die benötigte Diabetes-Qualifikation und Schul-Erfahrung, während Zimmermann diese nicht hatte. Dies verbessert die Sicherheit für diesen Hochrisiko-Klienten erheblich.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 210,
+        "total_tokens": 5090
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/06_to_21.json"
+}

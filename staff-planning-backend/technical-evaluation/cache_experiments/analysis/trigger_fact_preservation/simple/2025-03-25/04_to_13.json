@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/04_to_13.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_13.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Erfahrungswerte bei mehreren Mitarbeitern und einem kritischen Risiko für die Vertretungsqualität, was die Stabilität der Planung gefährdet.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung zwar gesichert, jedoch wird Clara Peters eine Vertretung zugewiesen, deren Kompetenzniveau (mittel) unter dem vorherigen (hoch) liegt, was das Risiko für diesen wichtigen Bereich erhöht.",
+    "detail_level_2_assessment": "Tom Hoffmann erhält einen Klienten mit hoher Priorität ohne jegliche Vorerfahrung, während Finn Bauer seine Schulzuweisung verliert; diese Kombination aus neuem Kontakt bei hohem Anspruch und Verlust etablierter Routinen ist negativ."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tom Hoffmann erhält einen Klienten mit hoher Priorität ohne jegliche Vorerfahrung",
+        "reason": "The explanation explicitly states that Tom Hoffmann receives a client without any prior experience ('ohne jegliche Vorerfahrung'), which directly corresponds to the fact that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1114,
+          "output_tokens": 117,
+          "total_tokens": 1231
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

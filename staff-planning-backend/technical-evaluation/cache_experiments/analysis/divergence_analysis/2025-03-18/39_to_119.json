@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/39_to_119.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/39_to_119.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' verlangt. Die Diff-Daten zeigen, dass zwar ein hochpriorisierter Klient (Max Bauer) entfernt wird, aber kein neuer hinzugefügt wird (Nettoverlust von 1 hochpriorisiertem Eintrag). Das Silver Label interpretiert diesen Verlust als kritisches Problem ('ablehnen'), da die Versorgung aller Hochprioritätsklienten das wichtigste Ziel ist. Die LLM erkennt zwar den Verlust an, stuft ihn jedoch nicht als kritisch genug für eine Ablehnung ein, sondern gewichtet die positiven Effekte (bessere Erfahrung/Fahrtzeit) höher oder unterschätzt die Schwere des Deckungsverlusts bei Hochpriorität."
+  }
+}

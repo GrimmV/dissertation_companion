@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 14,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_14.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass ein Klient mit hoher Priorität (Nora Wolf) einem Mitarbeiter ohne Vorerfahrung an dieser Schule zugewiesen wird, was das Risiko erhöht und gegen die Präferenz für erfahrene Zuordnungen verstößt.",
+    "detail_level_1_assessment": "Für hoch priorisierte Klienten verschlechtert sich die Situation: Nora Wolf (Priorität: hoch) wird von Mia Klein, die keine Erfahrung an der Schmid-Schule hat, auf Marie Schröder umgelegt, die zwar Erfahrung hat, aber ursprünglich einen anderen Klienten betreute. Zudem bleibt Tom Werner bei Moritz Köhler, was stabil ist, aber Max Lehmann wechselt zu Finn Bauer, der ebenfalls wenig spezifische Erfahrung hat.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist die Zuordnung von Nora Wolf (hohe Priorität) an Marie Schröder. Zwar kennt Marie Schröder die Schmid-Schule (1 Tag Erfahrung), aber sie hatte zuvor keinen Bezug zu Nora Wolf. Im ursprünglichen Plan war Nora Wolf Mia Klein zugeordnet, die auch nur begrenzte Erfahrung hatte, jedoch wurde hier eine Rotation vorgenommen, die nicht klar im Vorteil liegt. Allerdings ist das Hauptproblem, dass durch diese Tauschaktion die Kontinuität gestört wird, ohne einen offensichtlichen Gewinn in der Passgenauigkeit oder Verfügbarkeit zu erzielen. Besonders problematisch ist, dass Finn Bauer nun Moritz Köhler betreut, obwohl er keine Pflege-Qualifikation explizit für diesen Fall benötigt wird (obwohl er Diabetes-Quali hat), während Tom Werner, der Pflege-Quali hat, Max Lehmann betreut. Da keine neuen hohen Risiken entstehen (keine Überlastung, Zeiten passen), ist es 'eher ablehnen' wegen des Verlusts an optimaler Erfahrungs-Nutzung.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 8704,
+        "output_tokens": 405,
+        "total_tokens": 9109
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/04_to_14.json"
+}

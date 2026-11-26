@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 120,
+  "parent_index": 39,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/39_to_120.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Planung, da ein hochpriorisierter Klient ohne qualifizierte Betreuung bleibt und die Erfahrungswerte für einen anderen Hochprioritäts-Klienten deutlich sinken.",
+    "detail_level_1_assessment": "Der hochpriorisierte Klient Ben Bauer wird nun von Felix Mayer betreut, der zwar über Diabetes-Qualifikation verfügt, aber keine spezifische Erfahrung mit diesem Klienten hat. Zudem verliert Finn Zimmermann seine Zuordnung zu einem Hochprioritäts-Klienten zugunsten eines Niedrig-/Mittelprioritäts-Klienten.",
+    "detail_level_2_assessment": "Besonders kritisch ist die neue Zuordnung von Finn Zimmermann zu Anna Bauer (mittlere Priorität), während er zuvor Ben Bauer (hohe Priorität) betreute. Zwar kennt Finn den Klienten Niklas Koch bereits, doch Anna Bauer ist neu für ihn. Gleichzeitig fehlt bei der neuen Zuordnung von Felix Mayer zu Max Bauer jegliche vorherige Klientenerfahrung, was das Risiko erhöht.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 239,
+        "total_tokens": 5119
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/39_to_120.json"
+}

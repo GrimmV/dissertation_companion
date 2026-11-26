@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 11,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_11.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Planung insgesamt, da sowohl die Erfahrungswerte als auch die Fahrtzeiten positiv beeinflusst werden.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergeben sich keine negativen Auswirkungen; im Gegenteil, die Zuweisung an Jonas Weber bringt positive Effekte durch vorhandene Erfahrung.",
+    "detail_level_2_assessment": "Die Zuordnung von Jonas Weber ist deutlich besser, da er nun Erfahrung mit dem Klienten hat und die Fahrtdauer unverändert bleibt.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 7 min -> nachher: 7 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Jonas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 3 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 3 Tage -> nachher: 3 Tage",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit: vorher: 7:00 -> nachher: 3:00",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Anzahl Zuweisungen mit Erfahrung: vorher: 0 -> nachher: 1; Anzahl Zuweisungen ohne Erfahrung: vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Anzahl Zuweisungen mit Erfahrung: vorher: 0 -> nachher: 1; Anzahl Zuweisungen ohne Erfahrung: vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2226,
+        "output_tokens": 224,
+        "total_tokens": 2450
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1390,
+        "output_tokens": 276,
+        "total_tokens": 1666
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1323,
+        "output_tokens": 129,
+        "total_tokens": 1452
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/03_to_11.json"
+}

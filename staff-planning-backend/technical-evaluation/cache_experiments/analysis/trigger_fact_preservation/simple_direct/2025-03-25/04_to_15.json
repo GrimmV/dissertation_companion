@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-25/04_to_15.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "high_priority_früher_goes_down"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_15.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Planung, da ein Klient mit hoher Priorität (Julian Hofmann) einem Mitarbeiter ohne spezifische Qualifikation oder Erfahrung zugewiesen wird, während zuvor eine qualifizierte Betreuung bestand. Zudem wird die Kontinuität für den mittelprioritären Klienten Moritz Köhler unterbrochen.",
+    "detail_level_1_assessment": "Der hochpriorisierte Klient Julian Hofmann verliert seine bisherige Betreuerin Clara Peters, die zwar keine direkte Pflegequalifikation hatte, aber bereits Erfahrung mit ihm besaß. Stattdessen erhält er Tom Werner, der weder Erfahrung mit diesem Klienten noch mit dessen Schule hat und zudem nicht die spezifischen Anforderungen des Tagesplans optimal erfüllt (langer Zeitplan bei begrenzter Verfügbarkeit).",
+    "detail_level_2_assessment": "Besonders kritisch ist die neue Zuordnung von Julian Hofmann (Priorität: hoch) an Tom Werner. Werner hat keinerlei Erfahrung mit Hofmann oder der Wagner-Schule. Da der Tagesplan von Hofmann sehr lang ist ([7.5, 15.0]), stellt dies eine hohe Belastung und ein Risiko dar, insbesondere weil Werners verfügbares Fenster nur bis 13.5 Uhr reicht, was einen Konflikt mit dem Ende der Anwesenheit um 15.0 Uhr bedeutet, wenn nicht klar ist, ob andere Aufgaben entfallen. Die ursprüngliche Zuordnung war hier stabiler."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Werner hat keinerlei Erfahrung mit Hofmann oder der Wagner-Schule.",
+        "reason": "The explanation explicitly states that the new employee (Tom Werner) has 'no experience' with the client or the school, whereas the previous employee had experience. This directly confirms a substantial decrease in familiarity/experience.",
+        "token_usage": {
+          "input_tokens": 1260,
+          "output_tokens": 121,
+          "total_tokens": 1381
+        }
+      },
+      "correctly_preserved": true
+    },
+    {
+      "fact_id": "high_priority_früher_goes_down",
+      "rule_name": "high_priority_früher_goes_down",
+      "severity": "caution",
+      "statement": "The timing or availability situation worsens for high-priority clients.",
+      "judgment": {
+        "fact_id": "high_priority_früher_goes_down",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Die Änderung führt zu einer Verschlechterung der Planung, da ein Klient mit hoher Priorität (Julian Hofmann) einem Mitarbeiter ohne spezifische Qualifikation oder Erfahrung zugewiesen wird, während zuvor eine qualifizierte Betreuung bestand.",
+        "reason": "The explanation explicitly states that the planning worsens ('Verschlechterung') for a high-priority client due to being assigned to an unqualified staff member instead of qualified care, which directly matches the fact that the situation worsens.",
+        "token_usage": {
+          "input_tokens": 1268,
+          "output_tokens": 162,
+          "total_tokens": 1430
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 2,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

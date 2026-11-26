@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/03_to_12.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_12.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung stellt einen neutralen Austausch innerhalb der gleichen Prioritätsgruppen dar, wobei die Versorgung des hochprioritären Klienten Jonas Hoffmann durch einen neuen Mitarbeiter erfolgt.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Jonas Hoffmann) und mittlerer/niedriger Priorität bleiben versorgt; es gibt keine Unterbrechung der Betreuung für kritische Fälle.",
+    "detail_level_2_assessment": "Niklas Mayer übernimmt Jonas Hoffmann (hohe Priorität), obwohl er weder Pflege-Qualifikation noch Vorerfahrung mit diesem Klienten hat, was ein leichtes Risiko im Vergleich zur vorherigen Zuordnung von Lina Walter (mit Erfahrung) bedeutet."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "obwohl er weder Pflege-Qualifikation noch Vorerfahrung mit diesem Klienten hat, was ein leichtes Risiko im Vergleich zur vorherigen Zuordnung von Lina Walter (mit Erfahrung) bedeutet",
+        "reason": "The explanation explicitly states that the new assignee lacks prior experience with the client compared to the previous assignee who had experience, which directly communicates the decrease in familiarity/experience.",
+        "token_usage": {
+          "input_tokens": 1101,
+          "output_tokens": 139,
+          "total_tokens": 1240
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/03_to_12.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_12.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einem Nettoverlust an Erfahrungswissen, da zwei Zuordnungen negativ betroffen sind (Niklas Mayer, Lina Walter), während nur eine positiv profitiert (Jonas Weber). Da die Kenntnis des Klienten prioritär ist, überwiegen die Nachteile.",
+    "detail_level_1_assessment": "Bei den hochpriorisierten Klienten verschlechtert sich die Situation durch den Verlust der bestehenden Verbindung bei Lina Walter und Niklas Mayer, was die Kontinuität beeinträchtigt.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist die Zuordnung von Lina Walter, bei der eine bestehende Erfahrungseinheit verloren geht ('1 Tage' auf 'Keine'), was direkt gegen das Prinzip der Wahrung bekannter Kontakte verstößt."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Der kritischste Punkt ist die Zuordnung von Lina Walter, bei der eine bestehende Erfahrungseinheit verloren geht ('1 Tage' auf 'Keine')",
+        "reason": "The explanation explicitly states that for a specific assignment (Lina Walter), existing experience is lost entirely ('1 day' to 'None'), which directly communicates that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1121,
+          "output_tokens": 134,
+          "total_tokens": 1255
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

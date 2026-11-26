@@ -1,0 +1,78 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/02_to_07.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verbessert zwar die Erfahrungswerte des Mitarbeiters erheblich, führt jedoch zu einer Verschlechterung bei der Bedienung der Klienten-Priorität.",
+    "detail_level_1_assessment": "Es wird ein Klient mit niedriger Priorität zugunsten eines Klienten mit mittlerer Priorität ersetzt, was gegen das primäre Ziel verstößt, hochpriorisierte Fälle zuerst zu versorgen.",
+    "detail_level_2_assessment": "Obwohl Tom Werner durch die neue Zuordnung mehr Erfahrung mit dem spezifischen Klienten und der Schule gewinnt, ist dieser Gewinn sekundär im Vergleich zum Verlust an Prioritätsabdeckung.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-24 -> nachher: 2025-03-27",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Becker-Schule (1 Tag) -> nachher: Lehmann-Schule (12 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Charlotte Zimmermann (neu) -> nachher: Moritz Köhler (6 Tage)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorität: vorher: niedrig (Charlotte Zimmermann) -> nachher: mittel (Moritz Köhler)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tage: vorher: 0 -> nachher: 6",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tage: vorher: 1 (Becker-Schule) -> nachher: 12 (Lehmann-Schule)",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2749,
+        "output_tokens": 197,
+        "total_tokens": 2946
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2870,
+        "output_tokens": 233,
+        "total_tokens": 3103
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1281,
+        "output_tokens": 156,
+        "total_tokens": 1437
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/02_to_07.json"
+}

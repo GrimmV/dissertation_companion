@@ -1,0 +1,167 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 11,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_11.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Planungseffizienz, da Tom Hoffmann einen Klienten ohne jegliche Erfahrung übernimmt und dabei seine vorhandene Schulerfahrung verliert. Obwohl die Priorisierung bei Emma Maier optimiert wird, überwiegen die negativen Effekte durch den Verlust etablierter Zuordnungen.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist die Situation stabil, da Nora Wolf weiterhin bedient wird, jedoch von einem Mitarbeiter (Noah Meier) ohne spezifische Vorerfahrung. Der Gewinn bei Tim Maier durch bessere Schul- und Klientenerfahrung kann die Nachteile bei anderen Stellen nicht vollständig kompensieren.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist die Neuzuordnung von Moritz Köhler an Tom Hoffmann: Dieser wechselt von einer Schule mit 4 Tagen Erfahrung zu einer unbekannten Schule und hat keine Erfahrung mit dem neuen Klienten, was das Risiko für Störungen erhöht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Niklas Hartmann (bis 2025-03-26) -> nachher: Tom Mayer (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (0) (Unbekannt) -> nachher: Mayer-Schule (0) (13 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: ~45 Min (geschätzt) -> nachher: ~40 Min (geschätzt, basierend auf Schulwerten)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tim Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Niklas Hartmann (bis 2025-03-26)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine direkte Erfahrung mit Moritz Köhler -> nachher: 4 Tage Erfahrung mit Niklas Hartmann",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (Unbekannt/Wenig) -> nachher: Köhler-Schule (0) (4 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (Priorität hoch, bis 2025-03-26) -> nachher: Amelie Werner (Priorität mittel, bis 2025-03-26)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Nora Wolf -> nachher: Keine Erfahrung mit Amelie Werner",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Schmid-Schule -> nachher: Schmid-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Tom Mayer (bis 2025-03-26) -> nachher: Moritz Köhler (bis 2025-03-27)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Mayer-Schule (0) (4 Tage Erfahrung) -> nachher: Lehmann-Schule (Unbekannt/Wenig)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 4 Tage Erfahrung mit Tom Mayer -> nachher: Keine Erfahrung mit Moritz Köhler",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (bis 2025-03-26) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (Unbekannt) -> nachher: Schmid-Schule (Unbekannt)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Amelie Werner -> nachher: Keine Erfahrung mit Nora Wolf",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Nora Wolf (Priorität: hoch) wird von Emma Maier auf Noah Meier umgeplant. Amelie Werner (Priorität: mittel) wird von Noah Meier auf Emma Maier umgeplant.",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tim Maier übernimmt Niklas Hartmann (4 Tage Erfahrung statt 0). Tom Hoffmann übernimmt Moritz Köhler (0 Tage Erfahrung, da nicht explizit gelistet, aber Tim hatte 0 für diesen Klienten? Nein, Tim hatte 0 für Moritz, jetzt hat Tom Hoffmann 0 für Moritz. Warte: Im 'removed' hatte Tim Maier Moritz Köhler. Tim hatte keine Erfahrung mit Moritz. Im 'added' hat Tom Hoffmann Moritz Köhler. Tom Hoffmann hatte auch keine explizite Erfahrung mit Moritz in der Liste. Aber Tom Werner nimmt Tom Mayer (niedrige Priorität), wo er auch keine spezifische Erfahrung hat. Die wichtigste Änderung ist hier: Emma Maier verliert Nora Wolf (keine Erfahrung gelistet) und bekommt Amelie Werner (keine Erfahrung). Noah Meier bekommt Nora Wolf (keine Erfahrung). Es scheint kein großer Gewinn oder Verlust bei der direkten Klientenerfahrung zu sein, außer vielleicht indirekt durch die Umverteilung.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner geht zur Mayer-Schule (0) (Schulerfahrung: 13 Tage). Zuvor war er bei Köhler-Schule (0) (22 Tage). Das ist ein Rückgang der Schulerfahrung. Tim Maier bleibt im Bereich Köhler/Braun/Meier. Er wechselt von Lehmann-Schule (Moritz) zu Köhler-Schule (0) (Niklas). Tim hatte 4 Tage Erfahrung mit Köhler-Schule (0). Das passt gut. Emma Maier wechselt von Schmid-Schule (Nora) zu Schmid-Schule (Amelie). Sie behält also ihre starke Schulerfahrung (18 Tage vs 11 Tage? Nein, sie hat 18 Tage Schmid-Schule Erfahrung insgesamt, unabhängig vom Klienten). Also neutral bis leicht negativ für Tom Werner bezüglich Schul-Know-how.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Keine konkreten Fahrtdaten sind direkt vergleichbar ohne externe Geodaten, aber basierend auf den Schulen: Tom Werner wechselt von Köhler-Schule(0) zu Mayer-Schule(0). Tim Maier wechselt von Lehmann-Schule zu Köhler-Schule(0). Tom Hoffmann wechselt von Mayer-Schule(0) zu Lehmann-Schule. Ohne genaue Distanzen schwer zu bewerten, aber typischerweise lokale Wechsel. Annahme: Keine drastischen Änderungen > 45 Min.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 10750,
+        "output_tokens": 734,
+        "total_tokens": 11484
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 10871,
+        "output_tokens": 1196,
+        "total_tokens": 12067
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2564,
+        "output_tokens": 233,
+        "total_tokens": 2797
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/03_to_11.json"
+}

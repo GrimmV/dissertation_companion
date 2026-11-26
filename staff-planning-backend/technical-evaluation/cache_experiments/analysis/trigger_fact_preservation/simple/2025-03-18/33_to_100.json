@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/33_to_100.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/33_to_100.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Versorgungssituation, da ein hochpriorisierter Klient (Ben Bauer) von einem erfahrenen Mitarbeiter zugunsten eines Neulings abgezogen wird, während gleichzeitig ein anderer hochpriorisierter Klient (Max Bauer) nur unzureichend ersetzt wird.",
+    "detail_level_1_assessment": "Obwohl Finn Zimmermann positive Erfahrungen sammelt, leidet die Gesamtkonfiguration unter dem Verlust der etablierten Betreuung für Ben Bauer und der mangelnden Erfahrung von Felix Mayer mit seiner neuen Schule und seinem neuen Klienten.",
+    "detail_level_2_assessment": "Felix Mayer wechselt von einer bekannten Schule (Schröder-Schule, 29 Tage Erfahrung) zur unbekannten Bauer-Schule und übernimmt einen neuen Klienten ohne Vorerfahrung, was das Risiko für diesen Teilbereich deutlich erhöht."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "ein hochpriorisierter Klient (Ben Bauer) ... abgezogen wird",
+        "reason": "The explanation explicitly states that a high-priority client (Ben Bauer) is removed from an experienced employee ('abgezogen'), which semantically corresponds to the client becoming unassigned or losing their established coverage.",
+        "token_usage": {
+          "input_tokens": 1142,
+          "output_tokens": 122,
+          "total_tokens": 1264
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

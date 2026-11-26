@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/00_to_01.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/00_to_01.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Planung für zwei Mitarbeiter (Emma Maier und Tom Hoffmann), indem sie von hochpriorisierten oder erfahrenen Klienten auf weniger passende Aufgaben umgeschichtet werden, obwohl dies durch positive Effekte bei anderen ausgeglichen wird.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Kriterien ergibt sich ein gemischtes Bild: Samuel Meier und Noah Meier profitieren von besseren Zuordnungen, während Emma Maier einen Verlust an Priorität und Erfahrung erleidet.",
+    "detail_level_2_assessment": "Der stärkste negative Effekt betrifft Emma Maier, die von einem hochpriorisierten Klienten mit bestehender Beziehung (David Schneider) auf einen mittelpriorisierten Neuklienten (Amelie Werner) wechselt, was sowohl die Prioritätsabdeckung als auch die Kontinuität negativ beeinflusst."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Der stärkste negative Effekt betrifft Emma Maier, die von einem hochpriorisierten Klienten mit bestehender Beziehung (David Schneider) auf einen mittelpriorisierten Neuklienten (Amelie Werner) wechselt",
+        "reason": "The explanation explicitly states that Emma Maier switches from a client with an existing relationship to a new client, which directly communicates a substantial decrease in client/school familiarity.",
+        "token_usage": {
+          "input_tokens": 1142,
+          "output_tokens": 144,
+          "total_tokens": 1286
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

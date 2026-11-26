@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-18/00_to_02.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/00_to_02.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung als 'eher ablehnen', primär weil Jakob Bauer seine Erfahrung mit dem Klienten verliert (von 1 auf 0 Tage). Dies widerspricht der Referenzrichtlinie, die besagt, dass Erfahrung zwar wichtig ist, aber vor allem zählt, ob Mitarbeiter und Klient sich kennen (binär), und weniger wie oft sie zusammengearbeitet haben. Da kein kritischer Deckungsverlust oder Prioritätsbruch vorliegt (beide hochpriorisierten Klienten bleiben versorgt, Fahrtzeiten sind niedrig), sollte laut Richtlinie 'eher akzeptieren' gelten. Die LLM gewichtet den quantitativen Erfahrungsverlust überproportional stark."
+  }
+}

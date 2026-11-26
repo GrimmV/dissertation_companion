@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 12,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_12.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung gewährleistet weiterhin die Versorgung aller hochpriorisierten Klienten und nutzt bestehende Mitarbeiter-Klient-Beziehungen effizient, obwohl einige neue Zuordnungen keine vorherige Erfahrung aufweisen.",
+    "detail_level_1_assessment": "Alle Klienten mit hoher Priorität (Luisa Zimmermann, Lena Krüger, David Schneider, Nora Wolf) bleiben bedient; Tom Werner übernimmt Luisa Zimmermann trotz fehlender direkter Klientenerfahrung, deckt aber das Pflege-Anforderungsprofil ab.",
+    "detail_level_2_assessment": "Die Umstellung von Ben Schulz auf Johanna Richter ist neutral bis leicht negativ bezüglich der spezifischen Pflege-Qualifikation des alten Klienten Lena Krüger, da dieser nun von Lena Klein übernommen wird, was jedoch durch deren Qualifikation ausgeglichen wird.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 14415,
+        "output_tokens": 195,
+        "total_tokens": 14610
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/03_to_12.json"
+}

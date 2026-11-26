@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-19/06_to_21.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_21.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer signifikanten Verschlechterung der Gesamtfahrzeiten und belastet Leon Richter durch lange Anfahrtswege und fehlende Klientenerfahrung, was die Effizienz mindert.",
+    "detail_level_1_assessment": "Obwohl Finn Mayer positiv betroffen ist und Schulerfahrung gewinnt, leiden hochpriorisierte Aspekte wie Fahrzeiteffizienz und Kontinuität bei Leon Richter deutlich.",
+    "detail_level_2_assessment": "Leon Richters Fahrtzeit steigt drastisch von 7 auf 51 Minuten und er verliert seine bestehende Beziehung zum Klienten (von 10 Tagen auf Keine), was die Zuordnung qualitativ stark verschlechtert."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "er verliert seine bestehende Beziehung zum Klienten (von 10 Tagen auf Keine)",
+        "reason": "The explanation explicitly states that Leon Richter loses his existing relationship with the client (dropping from 10 days to none), which directly corresponds to a substantial decrease in client familiarity.",
+        "token_usage": {
+          "input_tokens": 1100,
+          "output_tokens": 120,
+          "total_tokens": 1220
+        }
+      },
+      "correctly_preserved": true
+    },
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Leon Richters Fahrtzeit steigt drastisch von 7 auf 51 Minuten",
+        "reason": "The explanation explicitly states that Leon Richter's travel time increases to 51 minutes, which directly confirms the fact that an assignment creates a commute above the 50-minute threshold.",
+        "token_usage": {
+          "input_tokens": 1105,
+          "output_tokens": 120,
+          "total_tokens": 1225
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 2,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

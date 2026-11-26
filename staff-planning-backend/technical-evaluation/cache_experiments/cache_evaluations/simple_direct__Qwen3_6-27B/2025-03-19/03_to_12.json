@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 12,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/03_to_12.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung führt zu einer leichten Verschlechterung der Planung, da zwei Klienten mit hoher Priorität nun von Mitarbeitern ohne spezifische Erfahrung betreut werden, während zuvor erfahrene Kräfte eingesetzt wurden. Da jedoch alle hohen Prioritäten weiterhin bedient sind und keine kritischen Lücken entstehen, ist die Abweichung vertretbar.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Nora Wolf, David Schwarz) bleiben versorgt, verlieren aber jeweils einen erfahrenen Betreuer zugunsten von Neulingen oder weniger passenden Profilen, was das Risiko für Qualitätsprobleme erhöht.",
+    "detail_level_2_assessment": "Besonders problematisch ist die Zuordnung von Julian Köhler zu Nora Wolf (hohe Priorität), da er weder Klient- noch Schule-Erfahrung besitzt und seine Schulaffinität zur Schmid-Schule sehr niedrig ist (Wert 5), im Gegensatz zum vorherigen Plan.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 6224,
+        "output_tokens": 225,
+        "total_tokens": 6449
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/03_to_12.json"
+}

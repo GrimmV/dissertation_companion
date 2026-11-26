@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-27/01_to_06.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass zwei Klienten mit hoher Priorität (Jonas Hoffmann und Lena Braun) von Mitarbeitern ohne spezifische Pflegequalifikation betreut werden, was ein kritisches Risiko darstellt. Zudem wird die Kontinuität bei mehreren Zuordnungen reduziert.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität erhalten keine qualifizierten Betreuer mehr; Jonas Hoffmann und Lena Braun sind nun durch Mitarbeiter ohne 'pflege'-Qualifikation gedeckt, obwohl qualifizierte Alternativen vorhanden waren oder sind.",
+    "detail_level_2_assessment": "Insbesondere die Zuordnung von Tom Lehmann zu Jonas Hoffmann ist problematisch, da der Klient hohe Priorität hat und Pflege benötigt, der Mitarbeiter zwar die Qualifikation besitzt, aber keine Erfahrung mit diesem Klienten oder der Schule hat, während vorher Emma Maier (mit Pflege-Qualifikation und Schulerfahrung) eingesetzt wurde."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "der Mitarbeiter ... keine Erfahrung mit diesem Klienten oder der Schule hat, während vorher Emma Maier (mit Pflege-Qualifikation und Schulerfahrung) eingesetzt wurde.",
+        "reason": "The explanation explicitly states that the new employee has no experience with the client or school, whereas the previous employee did, directly communicating a substantial decrease in familiarity.",
+        "token_usage": {
+          "input_tokens": 1145,
+          "output_tokens": 128,
+          "total_tokens": 1273
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/01_to_06.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da sie die Versorgung hochpriorisierter Klienten verbessert, was das wichtigste Kriterium ist. Zwar gehen Erfahrungen verloren und die Fahrtzeiten steigen leicht, aber diese negativen Effekte sind nicht kritisch.",
+    "detail_level_1_assessment": "Für hoch priorisierte Klienten ist die Situation positiv, da deren Anzahl von 1 auf 2 steigt. Die negativen Auswirkungen betreffen hauptsächlich Mitarbeiter ohne spezifische Erfahrung bei neuen Zuordnungen.",
+    "detail_level_2_assessment": "Bei Finn Zimmermann geht die gesamte Erfahrung mit Klient und Schule verloren (von 13 Tagen auf Keine), was ein signifikanter Nachteil ist. Allerdings wird durch die Erhöhung der Prioritätsabdeckung dieser Verlust im Gesamtkontext toleriert."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Bei Finn Zimmermann geht die gesamte Erfahrung mit Klient und Schule verloren (von 13 Tagen auf Keine), was ein signifikanter Nachteil ist.",
+        "reason": "The explanation explicitly states that for a specific assignment (Finn Zimmermann), experience with the client and school is lost entirely (from 13 days to none) and describes this as a significant disadvantage, which directly matches the requirement that familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1117,
+          "output_tokens": 145,
+          "total_tokens": 1262
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

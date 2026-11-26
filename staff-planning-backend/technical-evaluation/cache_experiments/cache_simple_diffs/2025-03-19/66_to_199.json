@@ -1,0 +1,635 @@
+{
+  "parent_index": 66,
+  "child_index": 199,
+  "date": "2025-03-19T00:00:00",
+  "changed_assignments": {
+    "added": [
+      {
+        "mitarbeiter": {
+          "name": "Julian Köhler",
+          "id": "0095b7d9-c23b-49c5-b3e6-b9ec0bde41e3",
+          "verfuegbar_bis": "2025-03-19",
+          "zeitfenster": [
+            0.0,
+            13.0
+          ],
+          "qualifikationen": [],
+          "klient_erfahrung": [
+            {
+              "name": "Sarah Herrmann",
+              "tage": 1
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Müller-Schule",
+              "tage": 1
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 53,
+            "Koch-Schule": 58,
+            "Klein-Schule": 34,
+            "Mayer-Schule": 38,
+            "Schneider-Schule": 37,
+            "Schwarz-Schule": 2,
+            "König-Schule": 44,
+            "Schmid-Schule": 5,
+            "Wolf-Schule (0)": 46,
+            "Müller-Schule": 9,
+            "Schröder-Schule (0)": 44,
+            "Hofmann-Schule": 17,
+            "Schmitt-Schule": 16,
+            "Bauer-Schule": 22,
+            "Neumann-Schule": 53
+          }
+        },
+        "klient": {
+          "name": "Sarah Herrmann",
+          "id": "6e4d49a9-ad55-4cf8-ab5a-0ce86b53fa71",
+          "nicht_vertreten_bis": "2025-03-19",
+          "anwesenheit": [
+            8.25,
+            11.75
+          ],
+          "qualifikationen": [],
+          "schule": "Müller-Schule",
+          "prioritaet": "mittel"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Niklas Koch",
+            "id": "13250917-09d0-4390-a3d3-7738402a119e",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.75,
+              13.0
+            ],
+            "qualifikationen": [],
+            "schule": "Schwarz-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Anna Bauer",
+            "id": "25f18a25-8380-4e3d-a971-5b24a366b7c9",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.75,
+              9.5
+            ],
+            "qualifikationen": [],
+            "schule": "Schwarz-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Nora Wolf",
+            "id": "431d96dc-1511-46e5-93cd-2ab030218235",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              8.5,
+              12.5
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Leon Richter",
+          "id": "65a0e173-c549-4aba-b31d-47a651497abd",
+          "verfuegbar_bis": "2025-03-19",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [],
+          "klient_erfahrung": [
+            {
+              "name": "Noah Huber",
+              "tage": 10
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Mayer-Schule",
+              "tage": 10
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 20,
+            "Koch-Schule": 13,
+            "Klein-Schule": 40,
+            "Mayer-Schule": 7,
+            "Schneider-Schule": 30,
+            "Schwarz-Schule": 44,
+            "König-Schule": 42,
+            "Becker-Schule": 55,
+            "Schmid-Schule": 42,
+            "Huber-Schule": 31,
+            "Wolf-Schule (0)": 43,
+            "Walter-Schule": 45,
+            "Müller-Schule": 42,
+            "Köhler-Schule (0)": 46,
+            "Schröder-Schule (0)": 54,
+            "Hofmann-Schule": 51,
+            "Koch-Schule (0)": 20,
+            "Braun-Schule": 41,
+            "Schmitt-Schule": 51,
+            "Bauer-Schule": 28,
+            "Schulze-Schule": 38,
+            "Hartmann-Schule": 31,
+            "Neumann-Schule": 28,
+            "Schröder-Schule": 36,
+            "Wolf-Schule": 45,
+            "Meier-Schule": 35,
+            "Weber-Schule": 46,
+            "Hoffmann-Schule": 37,
+            "Lehmann-Schule": 58,
+            "Lange-Schule (0)": 36
+          }
+        },
+        "klient": {
+          "name": "David Schwarz",
+          "id": "fd44c20d-6d13-4cfe-ab02-9c402e6a91c4",
+          "nicht_vertreten_bis": "2025-03-19",
+          "anwesenheit": [
+            8.25,
+            15.5
+          ],
+          "qualifikationen": [],
+          "schule": "Hofmann-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Noah Huber",
+            "id": "0cddd006-df3f-4b42-ab85-23fd13e622cc",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              8.166666666666666,
+              12.5
+            ],
+            "qualifikationen": [],
+            "schule": "Mayer-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Lukas Schwarz",
+            "id": "05e8598d-c8ea-48ce-a1f2-76320defc30a",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.916666666666667,
+              15.0
+            ],
+            "qualifikationen": [],
+            "schule": "Koch-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Julian Meier",
+            "id": "005b6a37-7592-425c-9d32-7be9341ea2cb",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              8.25,
+              15.45
+            ],
+            "qualifikationen": [
+              "pflege"
+            ],
+            "schule": "Schmidt-Schule",
+            "prioritaet": "mittel"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Finn Mayer",
+          "id": "c542e866-957f-4151-a9b7-fcffba57757b",
+          "verfuegbar_bis": "2025-03-19",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Anna Bauer",
+              "tage": 2
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Schmid-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Schwarz-Schule",
+              "tage": 2
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 33,
+            "Koch-Schule": 40,
+            "Klein-Schule": 17,
+            "Mayer-Schule": 23,
+            "Schneider-Schule": 17,
+            "Schwarz-Schule": 20,
+            "König-Schule": 26,
+            "Schmid-Schule": 19,
+            "Huber-Schule": 44,
+            "Wolf-Schule (0)": 28,
+            "Walter-Schule": 55,
+            "Müller-Schule": 22,
+            "Köhler-Schule (0)": 55,
+            "Schröder-Schule (0)": 32,
+            "Hofmann-Schule": 34,
+            "Koch-Schule (0)": 40,
+            "Braun-Schule": 45,
+            "Schmitt-Schule": 34,
+            "Bauer-Schule": 3,
+            "Schulze-Schule": 46,
+            "Hartmann-Schule": 48,
+            "Neumann-Schule": 33,
+            "Schröder-Schule": 50,
+            "Wolf-Schule": 54,
+            "Meier-Schule": 49,
+            "Weber-Schule": 55,
+            "Hoffmann-Schule": 52,
+            "Lehmann-Schule": 59,
+            "Lange-Schule (0)": 52
+          }
+        },
+        "klient": {
+          "name": "Nora Wolf",
+          "id": "431d96dc-1511-46e5-93cd-2ab030218235",
+          "nicht_vertreten_bis": "2025-03-19",
+          "anwesenheit": [
+            8.5,
+            12.5
+          ],
+          "qualifikationen": [],
+          "schule": "Schmid-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Anna Bauer",
+            "id": "25f18a25-8380-4e3d-a971-5b24a366b7c9",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.75,
+              9.5
+            ],
+            "qualifikationen": [],
+            "schule": "Schwarz-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Niklas Koch",
+            "id": "13250917-09d0-4390-a3d3-7738402a119e",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.75,
+              13.0
+            ],
+            "qualifikationen": [],
+            "schule": "Schwarz-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Ben Bauer",
+            "id": "9012f21d-00c9-4bf7-9810-482a6a56a20d",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.75,
+              15.0
+            ],
+            "qualifikationen": [
+              "diabetes"
+            ],
+            "schule": "Bauer-Schule",
+            "prioritaet": "hoch"
+          }
+        ]
+      }
+    ],
+    "removed": [
+      {
+        "mitarbeiter": {
+          "name": "Julian Köhler",
+          "id": "0095b7d9-c23b-49c5-b3e6-b9ec0bde41e3",
+          "verfuegbar_bis": "2025-03-19",
+          "zeitfenster": [
+            0.0,
+            13.0
+          ],
+          "qualifikationen": [],
+          "klient_erfahrung": [
+            {
+              "name": "Sarah Herrmann",
+              "tage": 1
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Müller-Schule",
+              "tage": 1
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 53,
+            "Koch-Schule": 58,
+            "Klein-Schule": 34,
+            "Mayer-Schule": 38,
+            "Schneider-Schule": 37,
+            "Schwarz-Schule": 2,
+            "König-Schule": 44,
+            "Schmid-Schule": 5,
+            "Wolf-Schule (0)": 46,
+            "Müller-Schule": 9,
+            "Schröder-Schule (0)": 44,
+            "Hofmann-Schule": 17,
+            "Schmitt-Schule": 16,
+            "Bauer-Schule": 22,
+            "Neumann-Schule": 53
+          }
+        },
+        "klient": {
+          "name": "Nora Wolf",
+          "id": "431d96dc-1511-46e5-93cd-2ab030218235",
+          "nicht_vertreten_bis": "2025-03-19",
+          "anwesenheit": [
+            8.5,
+            12.5
+          ],
+          "qualifikationen": [],
+          "schule": "Schmid-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Sarah Herrmann",
+            "id": "6e4d49a9-ad55-4cf8-ab5a-0ce86b53fa71",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              8.25,
+              11.75
+            ],
+            "qualifikationen": [],
+            "schule": "Müller-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Niklas Koch",
+            "id": "13250917-09d0-4390-a3d3-7738402a119e",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.75,
+              13.0
+            ],
+            "qualifikationen": [],
+            "schule": "Schwarz-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Anna Bauer",
+            "id": "25f18a25-8380-4e3d-a971-5b24a366b7c9",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.75,
+              9.5
+            ],
+            "qualifikationen": [],
+            "schule": "Schwarz-Schule",
+            "prioritaet": "mittel"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Leon Richter",
+          "id": "65a0e173-c549-4aba-b31d-47a651497abd",
+          "verfuegbar_bis": "2025-03-19",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [],
+          "klient_erfahrung": [
+            {
+              "name": "Noah Huber",
+              "tage": 10
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Mayer-Schule",
+              "tage": 10
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 20,
+            "Koch-Schule": 13,
+            "Klein-Schule": 40,
+            "Mayer-Schule": 7,
+            "Schneider-Schule": 30,
+            "Schwarz-Schule": 44,
+            "König-Schule": 42,
+            "Becker-Schule": 55,
+            "Schmid-Schule": 42,
+            "Huber-Schule": 31,
+            "Wolf-Schule (0)": 43,
+            "Walter-Schule": 45,
+            "Müller-Schule": 42,
+            "Köhler-Schule (0)": 46,
+            "Schröder-Schule (0)": 54,
+            "Hofmann-Schule": 51,
+            "Koch-Schule (0)": 20,
+            "Braun-Schule": 41,
+            "Schmitt-Schule": 51,
+            "Bauer-Schule": 28,
+            "Schulze-Schule": 38,
+            "Hartmann-Schule": 31,
+            "Neumann-Schule": 28,
+            "Schröder-Schule": 36,
+            "Wolf-Schule": 45,
+            "Meier-Schule": 35,
+            "Weber-Schule": 46,
+            "Hoffmann-Schule": 37,
+            "Lehmann-Schule": 58,
+            "Lange-Schule (0)": 36
+          }
+        },
+        "klient": {
+          "name": "Noah Huber",
+          "id": "0cddd006-df3f-4b42-ab85-23fd13e622cc",
+          "nicht_vertreten_bis": "2025-03-19",
+          "anwesenheit": [
+            8.166666666666666,
+            12.5
+          ],
+          "qualifikationen": [],
+          "schule": "Mayer-Schule",
+          "prioritaet": "mittel"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Lukas Schwarz",
+            "id": "05e8598d-c8ea-48ce-a1f2-76320defc30a",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.916666666666667,
+              15.0
+            ],
+            "qualifikationen": [],
+            "schule": "Koch-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Julian Meier",
+            "id": "005b6a37-7592-425c-9d32-7be9341ea2cb",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              8.25,
+              15.45
+            ],
+            "qualifikationen": [
+              "pflege"
+            ],
+            "schule": "Schmidt-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Felix Zimmermann",
+            "id": "d9643991-12ec-456a-b932-99e0d4eb4dfc",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              8.25,
+              14.95
+            ],
+            "qualifikationen": [
+              "pflege"
+            ],
+            "schule": "Schmidt-Schule",
+            "prioritaet": "niedrig"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Finn Mayer",
+          "id": "c542e866-957f-4151-a9b7-fcffba57757b",
+          "verfuegbar_bis": "2025-03-19",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Anna Bauer",
+              "tage": 2
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Schmid-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Schwarz-Schule",
+              "tage": 2
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 33,
+            "Koch-Schule": 40,
+            "Klein-Schule": 17,
+            "Mayer-Schule": 23,
+            "Schneider-Schule": 17,
+            "Schwarz-Schule": 20,
+            "König-Schule": 26,
+            "Schmid-Schule": 19,
+            "Huber-Schule": 44,
+            "Wolf-Schule (0)": 28,
+            "Walter-Schule": 55,
+            "Müller-Schule": 22,
+            "Köhler-Schule (0)": 55,
+            "Schröder-Schule (0)": 32,
+            "Hofmann-Schule": 34,
+            "Koch-Schule (0)": 40,
+            "Braun-Schule": 45,
+            "Schmitt-Schule": 34,
+            "Bauer-Schule": 3,
+            "Schulze-Schule": 46,
+            "Hartmann-Schule": 48,
+            "Neumann-Schule": 33,
+            "Schröder-Schule": 50,
+            "Wolf-Schule": 54,
+            "Meier-Schule": 49,
+            "Weber-Schule": 55,
+            "Hoffmann-Schule": 52,
+            "Lehmann-Schule": 59,
+            "Lange-Schule (0)": 52
+          }
+        },
+        "klient": {
+          "name": "David Schwarz",
+          "id": "fd44c20d-6d13-4cfe-ab02-9c402e6a91c4",
+          "nicht_vertreten_bis": "2025-03-19",
+          "anwesenheit": [
+            8.25,
+            15.5
+          ],
+          "qualifikationen": [],
+          "schule": "Hofmann-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Anna Bauer",
+            "id": "25f18a25-8380-4e3d-a971-5b24a366b7c9",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.75,
+              9.5
+            ],
+            "qualifikationen": [],
+            "schule": "Schwarz-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Nora Wolf",
+            "id": "431d96dc-1511-46e5-93cd-2ab030218235",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              8.5,
+              12.5
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          },
+          {
+            "name": "Niklas Koch",
+            "id": "13250917-09d0-4390-a3d3-7738402a119e",
+            "nicht_vertreten_bis": "2025-03-19",
+            "anwesenheit": [
+              7.75,
+              13.0
+            ],
+            "qualifikationen": [],
+            "schule": "Schwarz-Schule",
+            "prioritaet": "mittel"
+          }
+        ]
+      }
+    ]
+  }
+}

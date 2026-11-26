@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/03_to_11.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_11.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Erfahrungswerte bei den Klienten und reduziert einige Fahrtzeiten, was positiv ist. Allerdings verschlechtert sich die Vertretungssituation für Tom Hoffmann leicht und die Schul-Erfahrung sinkt insgesamt, was jedoch keine kritischen Probleme darstellt.",
+    "detail_level_1_assessment": "Für hohe Priorität Klienten bleibt die Versorgung stabil; es gibt keine Verschlechterung der Kernkriterien wie Verfügbarkeit oder Tagesplanlänge im Verhältnis zur Mitarbeiterverfügbarkeit.",
+    "detail_level_2_assessment": "Tom Hoffmanns 'Klient nicht vertreten bis' verlängert sich um einen Tag (von 2025-03-26 auf 2025-03-27), was negativ bewertet wird, da dies das Risiko erhöht, dass er länger als geplant benötigt wird. Gleichzeitig steigt seine Fahrtzeit von 3 auf 14 Minuten, was zwar positiv wirkt, aber aufgrund der kurzen Dauer (<45 Min.) nur gering ins Gewicht fällt."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "die Schul-Erfahrung sinkt insgesamt",
+        "reason": "The explanation explicitly states that school experience decreases ('Schul-Erfahrung sinkt'), which aligns with the fact that client or school familiarity decreases.",
+        "token_usage": {
+          "input_tokens": 1165,
+          "output_tokens": 103,
+          "total_tokens": 1268
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

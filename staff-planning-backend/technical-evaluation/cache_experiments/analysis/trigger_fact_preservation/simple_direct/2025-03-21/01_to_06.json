@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/01_to_06.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten mit hoher Priorität weiterhin bedient werden und keine kritischen Verfügbarkeitskonflikte entstehen. Zwar gehen einige etablierte Erfahrungen verloren, aber die neuen Zuordnungen sind funktionell einwandfrei.",
+    "detail_level_1_assessment": "Alle Klienten mit hoher Priorität (u.a. Jonas Wagner, Lena Krüger, David Schneider) bleiben in der Planung erhalten oder werden durch Mitarbeiter mit passenden Qualifikationen ersetzt. Es gibt keine Ausfälle bei der Versorgung dieser Gruppe.",
+    "detail_level_2_assessment": "Der signifikanteste negative Effekt betrifft Noah Peters, der von Jonas Wagner (hohe Priorität, Pflege-Qualifikation benötigt) zu Nora Wolf wechselt; hier geht die spezifische Pflege-Erfahrung für diesen Fall verloren, was jedoch durch die allgemeine Verfügbarkeit ausgeglichen wird."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Zwar gehen einige etablierte Erfahrungen verloren",
+        "reason": "The explanation explicitly states that established experiences are lost ('gehen einige etablierte Erfahrungen verloren'), which directly corresponds to the fact that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1137,
+          "output_tokens": 108,
+          "total_tokens": 1245
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

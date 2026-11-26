@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/39_to_119.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/39_to_119.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Versorgungssituation für den hochpriorisierten Klienten Ben Bauer zugunsten eines mittelpriorisierten Klienten, was gegen das primäre Ziel verstößt.",
+    "detail_level_1_assessment": "Obwohl Felix Mayer eine deutlich bessere Zuordnung erhält (mehr Erfahrung), wird Finn Zimmermann von einem hohen auf einen mittleren Prioritäts-Klienten umgeplant, wodurch die Kapazität für hohe Prioritäten reduziert wird.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist der Wechsel bei Finn Zimmermann: Er verliert nicht nur den Fokus auf einen 'hoch'-Klienten, sondern arbeitet auch an einer Schule mit weniger eigener Erfahrung (von 4 auf 2 Tage), was die Qualität der Betreuung bei gleichzeitig höherer Anforderungsstufe mindert."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Die Änderung führt zu einer Verschlechterung der Versorgungssituation für den hochpriorisierten Klienten Ben Bauer",
+        "reason": "The explanation explicitly states that the change leads to a deterioration of the care situation for the high-priority client Ben Bauer, which aligns with the fact that a high-priority client loses coverage or becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1137,
+          "output_tokens": 131,
+          "total_tokens": 1268
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/18_to_55.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/18_to_55.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die schulische Erfahrung für Finn Zimmermann signifikant, während andere Kennzahlen neutral bleiben oder leicht negativ sind, aber keine kritischen Prioritätskriterien verletzen.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergeben sich keine negativen Auswirkungen auf die Versorgungssicherheit oder Tagesplanungslänge, da diese Kriterien nicht beeinträchtigt werden.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Finn Zimmermann steigt die Schulerfahrung von 4 auf 17 Tage (bzw. Wechsel zu Klein-Schule mit 13 Tagen), was positiv ist; die neutrale Wirkung bei Felix Mayer und der leichte negative Effekt bei der allgemeinen Klientenerfahrung wiegen dies nicht auf."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Für Klienten mit hoher Priorität ergeben sich keine negativen Auswirkungen auf die Versorgungssicherheit",
+        "reason": "The explanation explicitly states that there are no negative effects on care security for high-priority clients, which directly contradicts the fact that a high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1121,
+          "output_tokens": 119,
+          "total_tokens": 1240
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

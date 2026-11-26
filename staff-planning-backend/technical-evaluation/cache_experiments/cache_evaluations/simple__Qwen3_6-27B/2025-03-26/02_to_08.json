@@ -1,0 +1,225 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/02_to_08.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Planungsgüte durch den Verlust von vorhandener Erfahrungswerten bei mehreren Mitarbeitern, obwohl die Versorgung hochpriorisierter Klienten sichergestellt bleibt.",
+    "detail_level_1_assessment": "Obwohl alle Klienten mit hoher Priorität weiterhin bedient werden, nimmt die Gesamteffizienz ab, da bestehende Erfahrungen mit Schulen und Klienten systematisch reduziert werden.",
+    "detail_level_2_assessment": "Besonders kritisch ist der Fall von Tom Werner, der seine hohe Erfahrung an der Braun-Schule (17 Tage) aufgibt, um eine Schule ohne explizite Erfahrungsliste (Mayer-Schule) zu besuchen, was das Risiko für Fehler erhöht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Luisa Zimmermann (bis 2025-03-26) -> nachher: Tom Mayer (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Braun-Schule (17 Tage Erfahrung) -> nachher: Mayer-Schule (0) (13 Tage Erfahrung)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Braun-Schule -> nachher: Mayer-Schule (0)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Ben Schulz",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Johanna Richter (bis 2025-03-27) -> nachher: Lena Krüger (bis 2025-03-29)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Meier-Schule (4 Tage Erfahrung) -> nachher: Walter-Schule (keine explizite Erfahrung gelistet, aber Schule ist neu im Kontext der hohen Priorität)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Meier-Schule -> nachher: Walter-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Samuel Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (bis 2025-03-26) -> nachher: David Schneider (bis 2025-03-26)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine direkte Erfahrung mit Nora Wolf -> nachher: Erfahrung mit David Schneider (2 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (2 Tage) -> nachher: Schmid-Schule (9 Tage)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lena Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Krüger (bis 2025-03-29) -> nachher: Luisa Zimmermann (bis 2025-03-26)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Walter-Schule (11 Tage) -> nachher: Braun-Schule (1 Tag)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Walter-Schule -> nachher: Braun-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Leon Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Johanna Richter (bis 2025-03-27)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Moritz Köhler -> nachher: Erfahrung mit Johanna Richter (1 Tag)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (19 Tage) -> nachher: Meier-Schule (9 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (bis 2025-03-26) -> nachher: Amelie Werner (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Erfahrung mit David Schneider (2 Tage) -> nachher: Keine Erfahrung mit Amelie Werner",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (18 Tage) -> nachher: Schmid-Schule (18 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Tom Mayer (bis 2025-03-26) -> nachher: Moritz Köhler (bis 2025-03-27)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Erfahrung mit Tom Mayer (4 Tage) -> nachher: Keine Erfahrung mit Moritz Köhler",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Mayer-Schule (0) (3 Tage) -> nachher: Lehmann-Schule (14 Tage)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (bis 2025-03-26) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Amelie Werner -> nachher: Keine Erfahrung mit Nora Wolf",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (30 Tage) -> nachher: Schmid-Schule (30 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Luisa Zimmermann (hoch): vorher von Tom Werner bedient -> nachher von Lena Klein bedient; Nora Wolf (hoch): vorher von Samuel Meier bedient -> nachher von Noah Meier bedient; David Schneider (hoch): vorher von Emma Maier bedient -> nachher von Samuel Meier bedient; Lena Krüger (hoch): vorher von Lena Klein bedient -> nachher von Ben Schulz bedient.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: Luisa Zimmermann (keine Erfahrung) -> Tom Mayer (keine Erfahrung); Ben Schulz: Johanna Richter (1 Tag Erfahrung) -> Lena Krüger (keine Erfahrung); Samuel Meier: Nora Wolf (keine Erfahrung) -> David Schneider (2 Tage Erfahrung); Lena Klein: Lena Krüger (keine Erfahrung) -> Luisa Zimmermann (keine Erfahrung); Leon Hoffmann: Moritz Köhler (keine Erfahrung) -> Johanna Richter (1 Tag Erfahrung); Emma Maier: David Schneider (2 Tage Erfahrung) -> Amelie Werner (keine Erfahrung); Tom Hoffmann: Tom Mayer (4 Tage Erfahrung) -> Moritz Köhler (keine Erfahrung); Noah Meier: Amelie Werner (keine Erfahrung) -> Nora Wolf (keine Erfahrung).",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: Braun-Schule (17 Tage) -> Mayer-Schule (0) (13 Tage); Ben Schulz: Meier-Schule (4 Tage) -> Walter-Schule (keine Erfahrung in Liste, aber allgemein geringe Werte); Samuel Meier: Schmid-Schule (9 Tage) -> Schmid-Schule (9 Tage); Lena Klein: Walter-Schule (11 Tage) -> Braun-Schule (1 Tag); Leon Hoffmann: Lehmann-Schule (19 Tage) -> Meier-Schule (9 Tage); Emma Maier: Schmid-Schule (18 Tage) -> Schmid-Schule (18 Tage); Tom Hoffmann: Mayer-Schule (0) (3 Tage) -> Lehmann-Schule (14 Tage); Noah Meier: Schmid-Schule (30 Tage) -> Schmid-Schule (30 Tage).",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 16272,
+        "output_tokens": 585,
+        "total_tokens": 16857
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 16393,
+        "output_tokens": 1860,
+        "total_tokens": 18253
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2938,
+        "output_tokens": 178,
+        "total_tokens": 3116
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/02_to_08.json"
+}

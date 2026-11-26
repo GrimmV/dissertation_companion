@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/06_to_19.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_19.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Gesamteffizienz durch deutlich steigende Fahrtzeiten und eine reduzierte Mitarbeiterverfügbarkeit, wobei kritische Lücken bei der Klientenvertretung entstehen.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten besteht das Risiko unzureichender Versorgung, da Lena Kochs Vertretungsfrist sich verlängert und mehrere erfahrene Mitarbeiter ihre Zuordnungen verlieren.",
+    "detail_level_2_assessment": "Die Zuordnung von Emma Maier führt zu einer extrem langen Fahrtzeit von 58 Minuten und dem Verlust ihrer Schulerfahrung, was die Planung instabil macht."
+  },
+  "facts": [
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Die Zuordnung von Emma Maier führt zu einer extrem langen Fahrtzeit von 58 Minuten",
+        "reason": "The explanation explicitly states that a specific assignment results in a commute time of 58 minutes, which is above the 50-minute threshold.",
+        "token_usage": {
+          "input_tokens": 1093,
+          "output_tokens": 116,
+          "total_tokens": 1209
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

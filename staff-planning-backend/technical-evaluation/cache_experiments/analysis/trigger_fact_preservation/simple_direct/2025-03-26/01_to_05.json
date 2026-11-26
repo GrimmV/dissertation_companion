@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/01_to_05.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/01_to_05.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Gesamtplanung, da zwei Klienten mit hoher Priorität (Luisa Zimmermann und Lena Krüger) nun von Mitarbeitern übernommen werden, die über die notwendige 'pflege'-Qualifikation verfügen, während in der ursprünglichen Planung dies teilweise nicht oder weniger optimal gegeben war.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität profitieren deutlich: Luisa Zimmermann wird jetzt von Tom Werner betreut (hat Pflege-Qualifikation), statt von Lena Klein (die zwar auch qualifiziert ist, aber keine Erfahrung mit diesem Klienten hatte). Ebenso wird Lena Krüger von Lena Klein betreut (Pflege-Qualifikation vorhanden), was eine stabile Lösung darstellt. David Schneider bleibt bei Samuel Meier bzw. Emma Maier, wobei hier die Qualifikation passt.",
+    "detail_level_2_assessment": "Besonders positiv ist die Zuordnung von Tom Werner zu Luisa Zimmermann (hohe Priorität, Pflege benötigt): Tom Werner hat die Qualifikation 'pflege' und damit eine fachlich korrekte Abdeckung. In der alten Planung wurde Luisa Zimmermann von Lena Klein betreut, was ebenfalls qualifiziert war, aber Tom Werner hatte vorher Tom Mayer (niedrige Priorität). Der Tausch ermöglicht es, hochprioritäre Fälle besser abzudecken. Ben Schulz übernimmt Johanna Richter (mittlere Priorität), was neutral ist."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses entirely on qualification improvements ('pflege'-Qualifikation) and priority coverage. It does not mention any decrease in client or school familiarity/experience for any assignment.",
+        "token_usage": {
+          "input_tokens": 1241,
+          "output_tokens": 99,
+          "total_tokens": 1340
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

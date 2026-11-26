@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-20/00_to_03.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_03.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label 'eher akzeptieren' lautet. Dies liegt daran, dass die LLM den Anstieg der Fälle, in denen Mitarbeiter früher gehen müssen als Klienten (von 1 auf 2), als signifikanten negativen Effekt wertet ('Verschlechterung der Gesamtsituation'). Gemäß der Referenzrichtlinie ist dies jedoch kein kritisches Problem und löst keine Regel für eine Ablehnung aus, solange keine anderen kritischen Kriterien (wie fehlende Versorgung hochprioritärer Klienten oder extreme Fahrtzeiten) verletzt sind. Da alle anderen Metriken stabil oder neutral sind, ist die vorsichtige Bewertung der LLM übertrieben."
+  }
+}

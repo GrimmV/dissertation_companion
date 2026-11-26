@@ -1,0 +1,288 @@
+{
+  "parent_index": 43,
+  "child_index": 132,
+  "date": "2025-03-26T00:00:00",
+  "new_mas": [
+    "16c0a007-7ea8-4f56-a350-cddea523d891",
+    "1afaeba1-bd3c-4b8c-91a7-ec46a222c129",
+    "27568304-f5fd-4f99-8914-230f952d6b22",
+    "2855d778-1ca7-4ee1-8765-98e4e85d53c8",
+    "29df0d1c-9248-4fb1-a201-153fc8eea8b1",
+    "4af7502d-beac-4eaf-bf5e-75362fae959e",
+    "4c4dbc0a-c88a-4e60-a479-7f96f0a660a5",
+    "552eb76e-2ef6-427c-b032-bf9e715127c4",
+    "5bf211f0-93e9-4a1b-987b-6292f97a73e4",
+    "61fa122d-5602-4987-b0b2-81eec06bb0e1",
+    "64642ca8-fa90-4220-ac86-f85517e39cdb",
+    "65a0e173-c549-4aba-b31d-47a651497abd",
+    "67d11508-8396-42a7-817c-dc660a3aff8d",
+    "75364a56-bed9-42f5-9812-6c0e30d4f45e",
+    "7afe69d0-31a8-4004-8376-c24adcd52b10",
+    "839e7daa-a0ff-41b3-81a5-8a8f3e2e6d5f",
+    "857195bf-d609-4025-87fb-9ea57bce8938",
+    "8fc91be4-5ca0-4316-820d-b1b8100b3ba4",
+    "9348ebbd-278d-42de-b1d6-0449b7fae177",
+    "a6824315-f7c2-4311-af2c-196524823048",
+    "add9dfdd-b8db-4456-8262-6c5d4cd79146",
+    "c2605c06-fa2c-4519-98c7-37643edbf01c",
+    "c425830d-7665-42b7-8612-6c4260a6fe3c",
+    "c6c47d3d-9442-40ba-8e4a-3243c5e324e1",
+    "d35ebab7-4a01-4aff-9ac7-b14746e5ca68",
+    "d672b6a9-28a9-4921-b54e-c6a607bc95c5",
+    "d6cf0a13-f518-4298-a250-d6dae25a26ca",
+    "d87f1ec5-8725-4432-abf4-e6586fce6d81",
+    "deb28a6f-54b6-4b0a-a490-a9bf5fa68492",
+    "e28d8223-28c9-46d1-8b02-3b3b43b60585",
+    "e2f3e0f3-d7c8-477b-bfee-8b2cd7552be0",
+    "f43f0fe9-625b-45dd-8898-8ee7f10931c9",
+    "f78b7244-7600-4688-85f6-e1c383ac5c31",
+    "f8e03a0b-4744-4e47-bcd1-8725a885b319",
+    "fe01ed32-31ac-41d3-b22c-2e6865c5d411"
+  ],
+  "diff": {
+    "stats": {
+      "anzahl": {
+        "gesamt_vorher": 35,
+        "gesamt_nachher": 35,
+        "hinzugefügt": 4,
+        "entfernt": 4
+      },
+      "hoch": {
+        "felder": {
+          "Fahrtzeit in Minuten": {
+            "hinzugefügt": {
+              "durchschnitt": "18:00",
+              "max": "18:00",
+              "min": "18:00"
+            },
+            "entfernt": {
+              "durchschnitt": "30:00",
+              "max": "30:00",
+              "min": "30:00"
+            }
+          },
+          "Erfahrung mit dem Klienten": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 1,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 1,
+              "durchschnittlich_erfahrung": 0
+            }
+          },
+          "Erfahrung mit der Schule": {
+            "hinzugefügt": {
+              "mit_erfahrung": 1,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 11
+            },
+            "entfernt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 1,
+              "durchschnittlich_erfahrung": 0
+            }
+          },
+          "Klienten-Priorität": {
+            "hinzugefügt": {
+              "aufteilung": {
+                "hoch": 1,
+                "mittel": 0,
+                "niedrig": 0
+              }
+            },
+            "entfernt": {
+              "aufteilung": {
+                "hoch": 1,
+                "mittel": 0,
+                "niedrig": 0
+              }
+            }
+          },
+          "Mitarbeiterverfügbarkeit in Tagen": {
+            "hinzugefügt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            }
+          },
+          "Mitarbeiter muss früher gehen als der Klient": {
+            "hinzugefügt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0
+            }
+          }
+        }
+      },
+      "mittel": {
+        "felder": {
+          "Fahrtzeit in Minuten": {
+            "hinzugefügt": {
+              "durchschnitt": "23:40",
+              "max": "30:00",
+              "min": "19:00"
+            },
+            "entfernt": {
+              "durchschnitt": "12:00",
+              "max": "18:00",
+              "min": "8:00"
+            }
+          },
+          "Erfahrung mit dem Klienten": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 3,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 2,
+              "ohne_erfahrung": 1,
+              "durchschnittlich_erfahrung": 5
+            }
+          },
+          "Erfahrung mit der Schule": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 3,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 3,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 9
+            }
+          },
+          "Klienten-Priorität": {
+            "hinzugefügt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 3,
+                "niedrig": 0
+              }
+            },
+            "entfernt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 3,
+                "niedrig": 0
+              }
+            }
+          },
+          "Mitarbeiterverfügbarkeit in Tagen": {
+            "hinzugefügt": {
+              "voller_zeitraum": 2,
+              "teilweiser_zeitraum": 1,
+              "durchschnittlich_fehlend": -1
+            },
+            "entfernt": {
+              "voller_zeitraum": 3,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            }
+          },
+          "Mitarbeiter muss früher gehen als der Klient": {
+            "hinzugefügt": {
+              "voller_zeitraum": 3,
+              "teilweiser_zeitraum": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 3,
+              "teilweiser_zeitraum": 0
+            }
+          }
+        }
+      },
+      "niedrig": {
+        "felder": {
+          "Fahrtzeit in Minuten": {
+            "hinzugefügt": {
+              "durchschnitt": null,
+              "max": null,
+              "min": null
+            },
+            "entfernt": {
+              "durchschnitt": null,
+              "max": null,
+              "min": null
+            }
+          },
+          "Erfahrung mit dem Klienten": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 0
+            }
+          },
+          "Erfahrung mit der Schule": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 0
+            }
+          },
+          "Klienten-Priorität": {
+            "hinzugefügt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 0,
+                "niedrig": 0
+              }
+            },
+            "entfernt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 0,
+                "niedrig": 0
+              }
+            }
+          },
+          "Mitarbeiterverfügbarkeit in Tagen": {
+            "hinzugefügt": {
+              "voller_zeitraum": 0,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 0,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            }
+          },
+          "Mitarbeiter muss früher gehen als der Klient": {
+            "hinzugefügt": {
+              "voller_zeitraum": 0,
+              "teilweiser_zeitraum": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 0,
+              "teilweiser_zeitraum": 0
+            }
+          }
+        }
+      }
+    },
+    "vorher": "| Mitarbeiter | Klient | Priorität | Klient Tag bis | Mitarbeiter Tag bis | Quali-Fit | Fahrtzeit | Erfahrung (Klient) | Erfahrung (Schule) | Klient nicht vertreten bis | Mitarbeiter kann vertreten bis |\n| ----------- | ------ | --------- | -------------- | ------------------- | --------- | --------- | ------------------ | ------------------ | -------------------------- | ------------------------------ |\n| Tom Werner | Moritz Köhler | mittel | 9:52 | 13:30 | ✅ | 8 min ✅ | 6 Tage | 12 Tage | 2025-03-27 | 2025-03-27 \n| Tim Maier | Niklas Hartmann | mittel | 13:00 | 23:59 | ✅ | 10 min ✅ | 4 Tage | 4 Tage | 2025-03-26 | 2025-03-26 \n| Emma Maier | Amelie Werner | mittel | 15:30 | 23:59 | ✅ | 18 min ✅ | Keine | 11 Tage | 2025-03-26 | 2025-03-26 \n| Noah Meier | Nora Wolf | hoch | 12:30 | 23:59 | ✅ | 30 min ✅ | Keine | Keine | 2025-03-26 | 2025-03-29 ",
+    "nachher": "| Mitarbeiter | Klient | Priorität | Klient Tag bis | Mitarbeiter Tag bis | Quali-Fit | Fahrtzeit | Erfahrung (Klient) | Erfahrung (Schule) | Klient nicht vertreten bis | Mitarbeiter kann vertreten bis |\n| ----------- | ------ | --------- | -------------- | ------------------- | --------- | --------- | ------------------ | ------------------ | -------------------------- | ------------------------------ |\n| Tom Werner | Niklas Hartmann | mittel | 13:00 | 13:30 | ✅ | 22 min ✅ | Keine | Keine | 2025-03-26 | 2025-03-27 \n| Tim Maier | Moritz Köhler | mittel | 9:52 | 23:59 | ✅ | 19 min ✅ | Keine | Keine | 2025-03-27 | 2025-03-26 \n| Emma Maier | Nora Wolf | hoch | 12:30 | 23:59 | ✅ | 18 min ✅ | Keine | 11 Tage | 2025-03-26 | 2025-03-26 \n| Noah Meier | Amelie Werner | mittel | 15:30 | 23:59 | ✅ | 30 min ✅ | Keine | Keine | 2025-03-26 | 2025-03-29 "
+  }
+}

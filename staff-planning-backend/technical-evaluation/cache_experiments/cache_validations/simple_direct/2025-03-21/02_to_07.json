@@ -1,0 +1,33 @@
+{
+  "diff_key": "2025-03-21/02_to_07.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/02_to_07.json",
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/02_to_07.json",
+  "steps": {
+    "direct_assessment": {
+      "step": "direct_assessment",
+      "input": "entfernte Zuordnungen:\n[{'mitarbeiter': {'name': 'Tom Werner', 'id': '16c0a007-7ea8-4f56-a350-cddea523d891', 'verfuegbar_bis': '2025-03-27', 'zeitfenster': [0.0, 13.5], 'qualifikationen': ['pflege'], 'klient_erfahrung': [{'name': 'Moritz Köhler', 'tage': 6}], 'schule_erfahrung': [{'name': 'Becker-Schule', 'tage': 1}, {'name': 'Lehmann-Schule', 'tage': 12}], 'schulen': {'Koch-Schule': 53, 'Klein-Schule': 40, 'Mayer-Schule': 58, 'Schneider-Schule': 38, 'Becker-Schule': 15, 'Meyer-Schule': 59, 'Werner-Schule': 55, 'Krause-Schule': 34, 'Huber-Schule': 31, 'Walter-Schule': 23, 'Krüger-Schule': 55, 'Peters-Schule': 56, 'Schulze-Schule': 24, 'Hartmann-Schule': 35, 'Neumann-Schule': 30, 'Bauer-Schule': 54, 'Schröder-Schule': 31, 'Wolf-Schule': 22, 'Richter-Schule': 31, 'Zimmermann-Schule': 28, 'Schulz-Schule': 37, 'Meier-Schule': 32, 'Weber-Schule': 22, 'Hoffmann-Schule': 32, 'Wagner-Schule': 16, 'Lehmann-Schule': 8, 'Braun-Schule': 17}}, 'klient': {'name': 'Charlotte Zimmermann', 'id': '319327b7-42de-4c03-aab2-0b2e3b821b1c', 'nicht_vertreten_bis': '2025-03-24', 'anwesenheit': [8.25, 11.5], 'qualifikationen': [], 'schule': 'Becker-Schule', 'prioritaet': 'niedrig'}, 'alternativeKlienten': [{'name': 'Moritz Köhler', 'id': 'e0c70b6c-2fcc-4225-bda3-94adffe4f56b', 'nicht_vertreten_bis': '2025-03-27', 'anwesenheit': [7.666666666666667, 8.95], 'qualifikationen': [], 'schule': 'Lehmann-Schule', 'prioritaet': 'mittel'}, {'name': 'Julian Hofmann', 'id': 'dc4f6682-5418-4e69-b08e-eded0d66b060', 'nicht_vertreten_bis': '2025-03-24', 'anwesenheit': [7.5, 14.0], 'qualifikationen': [], 'schule': 'Wagner-Schule', 'prioritaet': 'hoch'}, {'name': 'Luisa Zimmermann', 'id': 'e2c150d2-7638-4e5c-b0b4-52e2f9a44119', 'nicht_vertreten_bis': '2025-03-24', 'anwesenheit': [7.666666666666667, 12.916666666666666], 'qualifikationen': ['pflege'], 'schule': 'Braun-Schule', 'prioritaet': 'hoch'}]}]\n\nhinzugefügte Zuordnungen:\n[{'mitarbeiter': {'name': 'Tom Werner', 'id': '16c0a007-7ea8-4f56-a350-cddea523d891', 'verfuegbar_bis': '2025-03-27', 'zeitfenster': [0.0, 13.5], 'qualifikationen': ['pflege'], 'klient_erfahrung': [{'name': 'Moritz Köhler', 'tage': 6}], 'schule_erfahrung': [{'name': 'Becker-Schule', 'tage': 1}, {'name': 'Lehmann-Schule', 'tage': 12}], 'schulen': {'Koch-Schule': 53, 'Klein-Schule': 40, 'Mayer-Schule': 58, 'Schneider-Schule': 38, 'Becker-Schule': 15, 'Meyer-Schule': 59, 'Werner-Schule': 55, 'Krause-Schule': 34, 'Huber-Schule': 31, 'Walter-Schule': 23, 'Krüger-Schule': 55, 'Peters-Schule': 56, 'Schulze-Schule': 24, 'Hartmann-Schule': 35, 'Neumann-Schule': 30, 'Bauer-Schule': 54, 'Schröder-Schule': 31, 'Wolf-Schule': 22, 'Richter-Schule': 31, 'Zimmermann-Schule': 28, 'Schulz-Schule': 37, 'Meier-Schule': 32, 'Weber-Schule': 22, 'Hoffmann-Schule': 32, 'Wagner-Schule': 16, 'Lehmann-Schule': 8, 'Braun-Schule': 17}}, 'klient': {'name': 'Moritz Köhler', 'id': 'e0c70b6c-2fcc-4225-bda3-94adffe4f56b', 'nicht_vertreten_bis': '2025-03-27', 'anwesenheit': [7.666666666666667, 8.95], 'qualifikationen': [], 'schule': 'Lehmann-Schule', 'prioritaet': 'mittel'}, 'alternativeKlienten': [{'name': 'Charlotte Zimmermann', 'id': '319327b7-42de-4c03-aab2-0b2e3b821b1c', 'nicht_vertreten_bis': '2025-03-24', 'anwesenheit': [8.25, 11.5], 'qualifikationen': [], 'schule': 'Becker-Schule', 'prioritaet': 'niedrig'}, {'name': 'Julian Hofmann', 'id': 'dc4f6682-5418-4e69-b08e-eded0d66b060', 'nicht_vertreten_bis': '2025-03-24', 'anwesenheit': [7.5, 14.0], 'qualifikationen': [], 'schule': 'Wagner-Schule', 'prioritaet': 'hoch'}, {'name': 'Luisa Zimmermann', 'id': 'e2c150d2-7638-4e5c-b0b4-52e2f9a44119', 'nicht_vertreten_bis': '2025-03-24', 'anwesenheit': [7.666666666666667, 12.916666666666666], 'qualifikationen': ['pflege'], 'schule': 'Braun-Schule', 'prioritaet': 'hoch'}]}]",
+      "output": "{\n  \"score\": \"eher akzeptieren\",\n  \"general_assessment\": \"Die Änderung tauscht einen Klienten niedriger Priorität gegen einen mit mittlerer Priorität aus, was die Gesamtversorgung leicht verbessert. Da keine hochpriorisierten Klienten betroffen sind und der Mitarbeiter passende Erfahrungen mit dem neuen Klienten hat, ist dies vertretbar.\",\n  \"detail_level_1_assessment\": \"Es werden keine Klienten mit hoher Priorität neu zugeordnet oder entzogen; die Versorgungsqualität für diese Gruppe bleibt unverändert stabil.\",\n  \"detail_level_2_assessment\": \"Die neue Zuordnung zu Moritz Köhler (mittlere Priorität) ist besser als die alte zu Charlotte Zimmermann (niedrige Priorität), zudem kennt Tom Werner diesen Klienten bereits, was die Passgenauigkeit erhöht.\"\n}",
+      "clarity": {
+        "score": 10,
+        "explanation": "Die Ausgabe ist extrem klar strukturiert und präzise formuliert. Sie liefert sofort die Entscheidung ('eher akzeptieren') und begründet diese logisch nachvollziehbar unter Berücksichtigung der Prioritäten und Erfahrungen.",
+        "token_usage": {
+          "input_tokens": 2905,
+          "output_tokens": 67,
+          "total_tokens": 2972
+        }
+      },
+      "coherence": {
+        "score": 10,
+        "explanation": "Die Ausgabe analysiert korrekt die Prioritätsänderung (niedrig zu mittel) und berücksichtigt präzise die Erfahrung des Mitarbeiters mit dem neuen Klienten, wie in den Daten belegt. Alle Schlussfolgerungen folgen logisch aus den bereitgestellten Fakten ohne Halluzinationen.",
+        "token_usage": {
+          "input_tokens": 2929,
+          "output_tokens": 74,
+          "total_tokens": 3003
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 4,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/01_to_04.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "ablehnen",
+    "general_assessment": "Die Änderung führt zu einem kritischen Planungsfehler bei Lena Walter, da die Mitarbeiterverfügbarkeit kürzer ist als der benötigte Betreuungszeitraum des Klienten. Dies stellt eine direkte Gefahr für die Versorgungssicherheit dar.",
+    "detail_level_1_assessment": "Für den hochpriorisierten Aspekt der Kontinuität und Erfahrung verliert Lena Walter ihre etablierte Beziehung zur Müller-Schule zugunsten eines Neuanfangs bei der Schmid-Schule ohne Vorerfahrung. Zudem wird sie von einem mittelprioritären auf einen niedrigprioritären Klienten gewechselt, was ineffizient ist.",
+    "detail_level_2_assessment": "Der schwerwiegendste Effekt betrifft die Zuweisung von Lena Walter an Emily König: Der Klient benötigt Betreuung bis 13:45 Uhr (13.75), während Lena Walter bereits um 12:30 Uhr (12.5) endet. Diese Diskrepanz macht die Zuweisung faktisch unmöglich, da der Klient in dieser Zeit unbeaufsichtigt wäre.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sarah Herrmann -> nachher: Emily König",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Müller-Schule (2 Tage) -> nachher: Schmid-Schule (0 Tage Erfahrung)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider -> nachher: Jonas König",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: David Schneider (2 Tage) -> nachher: Jonas König (2 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas König -> nachher: David Schneider",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Jonas König (1 Tag implizit via alternative/aktuell) -> nachher: David Schneider (neu)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Lena Walter: vorher Klient 'Sarah Herrmann' (Priorität: mittel) -> nachher Klient 'Emily König' (Priorität: niedrig)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Zuweisung Emma Maier: vorher Klient 'David Schneider' (2 Tage Erfahrung) -> nachher Klient 'Jonas König' (2 Tage Erfahrung); Zuweisung Lina Walter: vorher Klient 'Jonas König' (0 Tage Erfahrung, nur Schule-Erfahrung) -> nachher Klient 'David Schneider' (0 Tage Erfahrung)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Zuweisung Lena Walter: vorher Ende Verfügbarkeit 12.5 Uhr vs. Klient 'Sarah Herrmann' bis 11.75 Uhr (OK) -> nachher Ende Verfügbarkeit 12.5 Uhr vs. Klient 'Emily König' bis 13.75 Uhr (Problem: Mitarbeiter geht um 12.5, Klient braucht Betreuung bis 13.75)",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5579,
+        "output_tokens": 319,
+        "total_tokens": 5898
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 5700,
+        "output_tokens": 437,
+        "total_tokens": 6137
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1540,
+        "output_tokens": 251,
+        "total_tokens": 1791
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/01_to_04.json"
+}

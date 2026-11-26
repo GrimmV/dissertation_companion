@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/00_to_01.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/00_to_01.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Planung, da ein Klient mit hoher Priorität (Julian Hofmann) nun einem Mitarbeiter ohne spezifische Qualifikation oder Erfahrung zugewiesen wird, während zuvor eine qualifizierte Betreuung bestand. Zudem geht die etablierte Beziehung zwischen Tom Werner und Moritz Köhler verloren.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität werden insgesamt schlechter bedient: Julian Hofmann verliert seine Zuordnung zu Clara Peters (die zwar Diabetes-Qualifikation hat, aber keine direkte Klientenerfahrung), erhält stattdessen Tom Hoffmann ohne Erfahrung. Zwar bleibt Mia Klein für Nora Wolf (hoch), aber sie wechselt von Amelie Werner (mittel) dazu, was akzeptabel ist, jedoch ist der Verlust der passgenauen Zuordnungen problematisch.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist die neue Zuordnung von Tom Hoffmann an Julian Hofmann (Priorität: hoch). Tom Hoffmann hat keinerlei Erfahrung mit diesem Klienten oder der Wagner-Schule (nur 1 Tag in der Vergangenheit, sehr geringes Gewicht im Vergleich zur fehlenden aktuellen Passung). Im Gegensatz dazu hatte Clara Peters zumindest eine allgemeine Schulzugehörigkeit, wenn auch nicht direkt diese Schule. Der Verlust der erfahrenen Zuordnung Tom Werner -> Moritz Köhler (6 Tage Erfahrung, gleiche Schule) zugunsten einer neuen Zuordnung an einen niedrigen Prioritäts-Klienten (Tom Mayer) bei gleichzeitiger Neuzuweisung von Moritz Köhler an Finn Bauer (keine Erfahrung) schwächt die Kontinuität erheblich."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tom Hoffmann hat keinerlei Erfahrung mit diesem Klienten oder der Wagner-Schule",
+        "reason": "The explanation explicitly states that the new assignee (Tom Hoffmann) has 'no experience' ('keinerlei Erfahrung') with the client or school, which directly confirms that familiarity/experience decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1295,
+          "output_tokens": 122,
+          "total_tokens": 1417
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

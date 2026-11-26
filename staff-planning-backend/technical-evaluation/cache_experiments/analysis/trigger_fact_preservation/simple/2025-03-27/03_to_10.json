@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-27/03_to_10.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/03_to_10.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten mit hoher Priorität weiterhin bedient werden und die Gesamterfahrung der Mitarbeiter steigt, obwohl einige individuelle Zuordnungen an Qualität verlieren.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Jonas Hoffmann, Lena Braun) bleiben vollständig abgedeckt; es gibt keine kritischen Ausfälle bei prioritären Aufgaben. Die negativen Auswirkungen betreffen vorrangig niedriger priorisierte Klienten oder führen zu einem Verlust bestehender Erfahrungswerte.",
+    "detail_level_2_assessment": "Tom Lehmann verliert eine hochpriorisierte Aufgabe zugunsten einer niedrigpriorisierten, was einen deutlichen Qualitätsverlust in seiner Planung darstellt, jedoch wird dieser Mangel durch die verbesserte Abdeckung anderer Bereiche kompensiert."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "obwohl einige individuelle Zuordnungen an Qualität verlieren",
+        "reason": "The explanation explicitly states that individual assignments lose quality ('an Qualität verlieren'), which semantically corresponds to a substantial decrease in client/school familiarity/experience for those assignments.",
+        "token_usage": {
+          "input_tokens": 1124,
+          "output_tokens": 108,
+          "total_tokens": 1232
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

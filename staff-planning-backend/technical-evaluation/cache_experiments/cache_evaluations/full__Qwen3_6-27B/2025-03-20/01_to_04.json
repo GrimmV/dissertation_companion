@@ -1,0 +1,95 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 4,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/01_to_04.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Planung durch einen neuen Zeitkonflikt und den Verlust von Erfahrung bei einer Zuordnung, ohne dass dies durch andere Vorteile ausgeglichen wird.",
+    "detail_level_1_assessment": "Obwohl die Prioritätsverteilung stabil bleibt, entstehen negative Effekte durch einen zusätzlichen Konfliktfall (Mitarbeiter geht früher als Klient) und eine reduzierte Gesamterfahrung mit den Klienten.",
+    "detail_level_2_assessment": "Bei Lena Walter führt die Verlängerung der Einsatzzeit zu einem negativen Effekt, da sie keine Erfahrung mit dem Klienten hat, was besonders kritisch ist, da Erfahrung das Kennenlernen fördert.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 11:45 -> nachher: 13:45",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage -> nachher: 2 Tage",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 13:45",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Prioritätsverteilung: vorher (hoch: 2, mittel: 1, niedrig: 0) -> nachher (hoch: 2, mittel: 0, niedrig: 1)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Zusammensetzung Erfahrung: vorher (mit: 2, ohne: 1) -> nachher (mit: 1, ohne: 1), durchschnittliche Erfahrung bleibt stabil bei 2",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Konfliktfälle: vorher (voller Zeitraum: 2, teilweiser: 1) -> nachher (voller Zeitraum: 2, teilweiser: 1, neuer Konfliktfall mit -1:15 Differenz hinzugefügt)",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2247,
+        "output_tokens": 269,
+        "total_tokens": 2516
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1524,
+        "output_tokens": 327,
+        "total_tokens": 1851
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1404,
+        "output_tokens": 163,
+        "total_tokens": 1567
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/01_to_04.json"
+}

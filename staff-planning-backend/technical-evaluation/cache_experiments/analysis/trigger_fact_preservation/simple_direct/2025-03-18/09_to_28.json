@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/09_to_28.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/09_to_28.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da beide hochpriorisierten Klienten weiterhin bedient werden und die Qualifikationsanforderungen erfüllt sind. Es entstehen keine kritischen Lücken in der Versorgung.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten Ben Bauer und Max Bauer bleibt die Betreuung gesichert; Felix Mayer übernimmt nun Ben Bauer, wobei seine Diabetes-Qualifikation passt, Finn Zimmermann betreut stattdessen Lena Richter (niedrige Priorität).",
+    "detail_level_2_assessment": "Einziges negatives Detail ist, dass Finn Zimmermann keinen Erfahrungswert mit Klein-Schule hat (nur Schwarz- und Klein-Schule-Erfahrung allgemein), während er vorher Ben Bauer hatte, für den er ebenfalls keine spezifische Schule-Erfahrung zeigte, aber hier wird ein Klient niedriger Priorität ohne Vorerfahrung zugewiesen."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "beide hochpriorisierten Klienten weiterhin bedient werden",
+        "reason": "The explanation explicitly states that both high-priority clients continue to be served ('weiterhin bedient'), which directly contradicts the fact that at least one high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1148,
+          "output_tokens": 116,
+          "total_tokens": 1264
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

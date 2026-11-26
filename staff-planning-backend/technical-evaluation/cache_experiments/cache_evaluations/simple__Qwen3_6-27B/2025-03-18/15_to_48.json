@@ -1,0 +1,99 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 48,
+  "parent_index": 15,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/15_to_48.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Schul-Erfahrung für Finn Zimmermann, während die Prioritätsversorgung zwar erhalten bleibt, aber keine Verbesserung bietet. Da Finn bereits negative Effekte bei der Schule erfährt und nun auch einen Klienten mit niedrigerer Priorität betreut, überwiegen die Nachteile.",
+    "detail_level_1_assessment": "Für Finn Zimmermann ergibt sich eine klar negative Entwicklung: Er wechselt von einem hochpriorisierten Klienten (Ben Bauer) zu einem mittelpriorisierten (Anna Bauer) und verliert zudem an Erfahrung in der neuen Schule (Schwarz-Schule statt Bauer-Schule). Dies schwächt seine Positionierung ohne entsprechenden Gewinn.",
+    "detail_level_2_assessment": "Felix Mayer übernimmt Ben Bauer, was positiv ist, da dieser hochpriorisiert ist, doch er verlässt die Schröder-Schule (wo er lange gewirkt hat) zugunsten der Bauer-Schule – dies bringt ihm neue Erfahrungen, jedoch auf Kosten seiner bisherigen Kontinuität.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (bis 2025-03-18) -> nachher: Anna Bauer (bis 2025-03-18)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Ben Bauer -> nachher: Keine Erfahrung mit Anna Bauer",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (4 Tage) -> nachher: Schwarz-Schule (2 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (bis 2025-03-18) -> nachher: Ben Bauer (bis 2025-03-18)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Max Bauer -> nachher: Keine Erfahrung mit Ben Bauer",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (44 Tage) -> nachher: Bauer-Schule (22 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Finn Zimmermann: vorher Klient 'Ben Bauer' (Priorität: hoch) -> nachher Klient 'Anna Bauer' (Priorität: mittel). Zuweisung Felix Mayer: vorher Klient 'Max Bauer' (Priorität: hoch) -> nachher Klient 'Ben Bauer' (Priorität: hoch).",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher keine Erfahrung mit Ben Bauer -> nachher keine Erfahrung mit Anna Bauer. Felix Mayer: vorher keine Erfahrung mit Max Bauer -> nachher keine Erfahrung mit Ben Bauer.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher Bauer-Schule (4 Tage Erfahrung) -> nachher Schwarz-Schule (2 Tage Erfahrung). Felix Mayer: vorher Schröder-Schule (0) (keine explizite Erfahrungseintrag in Liste, aber Schulwert vorhanden) -> nachher Bauer-Schule (8 Tage Erfahrung).",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 301,
+        "total_tokens": 5079
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 466,
+        "total_tokens": 5365
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1567,
+        "output_tokens": 243,
+        "total_tokens": 1810
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/15_to_48.json"
+}

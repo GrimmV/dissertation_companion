@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 46,
+  "parent_index": 15,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/15_to_46.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung stellt sicher, dass zwei Klienten mit hoher Priorität weiterhin bedient werden, wobei die qualifikatorische Eignung für einen davon verbessert wird. Der Verlust der Erfahrung beim anderen hochpriorisierten Klienten ist ein Nachteil, aber kein kritisches Risiko.",
+    "detail_level_1_assessment": "Beide Klienten mit hoher Priorität (Ben Bauer und Max Bauer) bleiben versorgt. Für Ben Bauer geht jedoch wertvolle spezifische Erfahrung verloren, während für Max Bauer die medizinisch notwendige Qualifikation 'Diabetes' nun explizit durch den neuen Mitarbeiter abgedeckt wird.",
+    "detail_level_2_assessment": "Die Zuordnung von Felix Mayer zu Ben Bauer ist kritischer als zuvor, da er zwar die Diabetes-Qualifikation hat, aber keine direkte Vorerfahrung mit diesem Klienten besitzt, im Gegensatz zum vorherigen Planungsansatz. Im Gegenzug profitiert Lena Richter (niedrige Priorität) von Finn Zimmermanns starker Schulerfahrung.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 234,
+        "total_tokens": 5114
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/15_to_46.json"
+}

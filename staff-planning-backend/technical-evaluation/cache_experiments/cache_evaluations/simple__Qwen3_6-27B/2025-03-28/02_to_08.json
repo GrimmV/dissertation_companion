@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/02_to_08.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da die Versorgung des hochpriorisierten Klienten Jonas Hoffmann durch einen Mitarbeiter mit bestehender Erfahrung (Lina Walter) verbessert wird, während Niklas Mayer auf einen niedriger priorisierten Klienten wechselt.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität stellt die neue Zuweisung sicher, dass Jonas Hoffmann von einer Fachkraft bedient wird, die bereits Kontakt hatte, was das Risiko minimiert und die Qualität erhöht.",
+    "detail_level_2_assessment": "Die stärkste positive Auswirkung liegt bei Lina Walter, deren Erfahrungswert für Jonas Hoffmann von 'Keine' auf '1 Tag' steigt, wodurch die Passgenauigkeit dieser kritischen Zuordnung signifikant optimiert wird.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Hoffmann (bis 2025-03-28) -> nachher: Hannah Schmidt (bis 2025-03-28)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Jonas Hoffmann -> nachher: Keine Erfahrung mit Hannah Schmidt",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Hannah Schmidt (bis 2025-03-28) -> nachher: Jonas Hoffmann (bis 2025-03-28)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Hannah Schmidt -> nachher: 1 Tag Erfahrung mit Jonas Hoffmann",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung: Niklas Mayer war Jonas Hoffmann (Priorität: hoch) zugewiesen, ist nun Hannah Schmidt (Priorität: niedrig) zugewiesen. Lina Walter war Hannah Schmidt (Priorität: niedrig) zugewiesen, ist nun Jonas Hoffmann (Priorität: hoch) zugewiesen.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Niklas Mayer hatte keine Erfahrung mit Jonas Hoffmann (neue Zuweisung), hat jetzt keine Erfahrung mit Hannah Schmidt (neue Zuweisung). Lina Walter hatte Erfahrung mit Jonas Hoffmann (1 Tag), behält diese bei der neuen Zuweisung zu Jonas Hoffmann.",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Niklas Mayer hat wenig Erfahrung an der Schmid-Schule (7 Tage in den Daten, aber explizit nur Schmitz-Schule als Erfahrungsliste genannt? Nein, 'schule_erfahrung' listet nur Schmitz-Schule auf. In 'schulen' steht Schmid-Schule: 7. Das sind wahrscheinlich Gesamtkontakte oder ähnliches. Aber die Regel sagt: OB sie sich kennen. Niklas kennt Jonas nicht. Lina kennt Jonas (1 Tag). Vorher: Niklas -> Jonas (Neu), Lina -> Hannah (Lina kennt Hannah? Nicht in Liste, also Neu?). Nachher: Niklas -> Hannah (Neu), Lina -> Jonas (Kenntnis vorhanden).",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 3993,
+        "output_tokens": 406,
+        "total_tokens": 4399
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4114,
+        "output_tokens": 260,
+        "total_tokens": 4374
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1575,
+        "output_tokens": 188,
+        "total_tokens": 1763
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/02_to_08.json"
+}

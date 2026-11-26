@@ -1,0 +1,104 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 73,
+  "parent_index": 24,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/24_to_73.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Erfahrungswerte für beide Mitarbeiter, was positiv ist, jedoch wird Finn Zimmermann von einem hochpriorisierten Klienten zu einem niedrigpriorisierten umgeplant. Da keine kritischen Probleme entstehen und die Prioritätsversorgung insgesamt nicht gefährdet scheint (da Felix Mayer nun den anderen Hochprioritäten-Klienten übernimmt), ist die Änderung vertretbar.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten bleibt die Versorgung gewährleistet, da Felix Mayer weiterhin einen hohen Klienten betreut. Der Wechsel bei Finn Zimmermann betrifft primär den Verlust der Betreuung eines Hochprioritäten-Klienten zugunsten eines Niedrigprioritäten-Klienten, was zwar negativ wirkt, aber durch die gesteigerte Schul- und Klientenerfahrung kompensiert werden kann.",
+    "detail_level_2_assessment": "Bei Finn Zimmermann ist der Effekt am stärksten: Er verliert die Zuordnung zum hochpriorisierten Ben Bauer, gewinnt dafür jedoch signifikant an Erfahrung mit Lena Richter (von 0 auf 13 Tage) und der Klein-Schule. Dies stellt einen Trade-off zwischen Priorität und Effizienz/Erfahrung dar, wobei die erhöhte Passgenauigkeit durch Erfahrung die negative Prioritätsverschiebung teilweise ausgleicht.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (hoch) -> nachher: Lena Richter (niedrig)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: keine Erfahrung mit Ben Bauer -> nachher: 13 Tage Erfahrung mit Lena Richter",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Bauer-Schule (4 Tage Erfahrung) -> nachher: Klein-Schule (17 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (hoch) -> nachher: Ben Bauer (hoch)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (keine explizite Erfahrungsangabe in Liste, aber Schule bekannt) -> nachher: Bauer-Schule (8 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: keine Erfahrung mit Max Bauer -> nachher: keine Erfahrung mit Ben Bauer",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher: Ben Bauer (0 Tage) -> nachher: Lena Richter (13 Tage), Felix Mayer: vorher: Max Bauer (0 Tage) -> nachher: Ben Bauer (0 Tage)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher: Bauer-Schule (4 Tage) -> nachher: Klein-Schule (13 Tage), Felix Mayer: vorher: Schröder-Schule (0) (29 Tage gesamt, aber spezifisch nicht in Erfahrung gelistet oder niedrig) -> nachher: Bauer-Schule (8 Tage)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Keine Änderung festgestellt. Beide neuen Zuordnungen enden innerhalb der Verfügbarkeit des Mitarbeiters.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 304,
+        "total_tokens": 5082
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 329,
+        "total_tokens": 5228
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1530,
+        "output_tokens": 293,
+        "total_tokens": 1823
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/24_to_73.json"
+}

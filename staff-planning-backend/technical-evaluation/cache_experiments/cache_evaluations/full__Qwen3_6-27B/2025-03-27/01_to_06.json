@@ -1,0 +1,168 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 6,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/01_to_06.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Planungslage deutlich, da erfahrene Mitarbeiter von Klienten mit hoher und mittlerer Priorität abgezogen werden und durch unerfahrene ersetzt werden.",
+    "detail_level_1_assessment": "Bei den hochpriorisierten Klienten sinkt die Erfahrung der zugewiesenen Mitarbeiter von einem gemischten Niveau auf null, was gegen das primäre Ziel der Versorgung qualifizierter Personalressourcen verstößt.",
+    "detail_level_2_assessment": "Insbesondere Lukas Köhler verliert seine vorhandene Erfahrung bei einem Klienten zugunsten einer Zuordnung ohne Vorkenntnisse, wodurch ein kritischer Qualitätsverlust in der Betreuung dieses spezifischen Falls entsteht.",
+    "änderungen": [
+      {
+        "ma": "Lukas Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 1 min -> nachher: 11 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 3 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:45 -> nachher: 13:45",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tom Lehmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 10 min -> nachher: 25 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Leon Herrmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 3 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 6 min -> nachher: 14 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emily Herrmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-28 -> nachher: 2025-03-27",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 45 min -> nachher: 30 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit: vorher: ~16 Min (geschätzt aus Mix) -> nachher: ~16 Min (geschätzt), Maximalwert hoch: von 18 auf 30 Min, Mittel: von 45 auf 14 Min, Niedrig: von 10 auf 18 Min.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Hoch-Priorität: Erfahrung von 1 (gemischt) auf 0 (keine). Mittel-Priorität: Erfahrung von 3 auf 0. Niedrig-Priorität: Erfahrung von 1 auf 3.",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Hoch-Priorität: Durchschnittliche Erfahrung von 6 auf 0. Mittel-Priorität: Durchschnittliche Erfahrung von 3 auf 0. Niedrig-Priorität: Durchschnittliche Erfahrung von 1 auf 11.",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Aufteilung bleibt identisch: Hoch (2), Mittel (2), Niedrig (2).",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Hoch/Mittel/Niedrig: Vollzeitauslastung bleibt bei 2 bzw. 1/2, aber bei Mittel entsteht eine negative Verfügbarkeit (-1 Tag fehlend im Schnitt für hinzugefügte Slots vs entfernter Slots, was auf eine Verschlechterung hindeutet, da 'durchschnittlich_fehlend' negativ ist, was oft bedeutet, dass weniger Tage abgedeckt sind oder Konflikte entstehen). *Korrektur*: Das Feld 'durchschnittlich_fehlend' ist bei 'hinzugefügt' -1 und bei 'entfernt' 0. Dies deutet darauf hin, dass durch die neue Zuweisung insgesamt mehr Kapazität benötigt wird oder ineffizienter genutzt wird, wenn man den Kontext betrachtet. Allerdings ist die absolute Anzahl der Tage gleich. Der kritische Punkt ist die Passgenauigkeit.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Keine Änderung in der Anzahl der Fälle (immer 2 volle Zeiträume betroffen).",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2265,
+        "output_tokens": 624,
+        "total_tokens": 2889
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1900,
+        "output_tokens": 833,
+        "total_tokens": 2733
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2088,
+        "output_tokens": 171,
+        "total_tokens": 2259
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/01_to_06.json"
+}

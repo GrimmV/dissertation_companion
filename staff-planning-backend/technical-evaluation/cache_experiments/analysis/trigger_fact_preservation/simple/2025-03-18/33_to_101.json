@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/33_to_101.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/33_to_101.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Versorgungssituation, da Finn Zimmermann von einem hochpriorisierten Klienten zu einem mittelpriorisierten wechselt, während Felix Mayer zwar einen anderen Hochprioritäts-Klienten übernimmt, aber insgesamt das Risiko steigt, dass hohe Prioritäten nicht optimal bedient werden.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist die Zuordnung kritisch: Finn Zimmermann verlässt den hochpriorisierten Ben Bauer zugunsten eines mittelpriorisierten Klienten, was gegen die primäre Regel verstößt. Zwar bleibt Felix Mayer im Bereich der hohen Priorität, doch der Verlust der Erfahrung an der Bauer-Schule für Finn (von 4 auf 0 Tage implizit, da er zur Schwarz-Schule geht) und der Wechsel bei Felix zeigen eine Instabilität in der Kontinuität.",
+    "detail_level_2_assessment": "Die spezifische Zuordnung von Finn Zimmermann zu Niklas Koch statt Ben Bauer ist problematisch, weil sie direkt die höchste Prioritätsstufe ignoriert. Obwohl Finn etwas mehr Schulerfahrung gewinnt, wiegt der Abstieg in der Klienten-Priorität schwerer als der Gewinn an Schulerfahrung oder die neutrale/positive Entwicklung bei Felix."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Finn Zimmermann von einem hochpriorisierten Klienten zu einem mittelpriorisierten wechselt",
+        "reason": "The explanation states that the high-priority client is reassigned to another staff member (switching priority levels), rather than becoming unassigned or losing coverage entirely. The fact requires the client to be unassigned, which is not what happens here.",
+        "token_usage": {
+          "input_tokens": 1229,
+          "output_tokens": 136,
+          "total_tokens": 1365
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

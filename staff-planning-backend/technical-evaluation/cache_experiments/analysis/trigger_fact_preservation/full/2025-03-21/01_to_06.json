@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/01_to_06.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Gesamteffizienz durch drastisch reduzierte Fahrtzeiten und erhöht die Erfahrungswerte bei mehreren Mitarbeitern, was die negativen Auswirkungen auf Tom Werner kompensiert.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist die Versorgung gesichert; zwar verlängert sich der Arbeitstag für Tom Werner negativ, doch dies bleibt im vertretbaren Rahmen, solange keine kritische Überlastung entsteht.",
+    "detail_level_2_assessment": "Tom Werner hat eine deutlich längere Arbeitszeit (bis 12:54 statt 8:56), was belastend ist, aber da die Fahrtzeiten anderer stark sinken und neue Erfahrungen gewonnen werden, ist das Gesamtgewicht positiv."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": false,
+        "polarity_correct": false,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation states that experience values increase ('erhöht die Erfahrungswerte'), which is the opposite of the required fact (decrease). However, since it discusses an increase rather than a decrease, it does not mention the specific negative event of a substantial drop in familiarity/experience. Therefore, the fact is not present.",
+        "token_usage": {
+          "input_tokens": 1106,
+          "output_tokens": 130,
+          "total_tokens": 1236
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

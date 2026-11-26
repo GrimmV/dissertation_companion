@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-20/01_to_04.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/01_to_04.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Das Silver Label 'eher akzeptieren' wird korrekt angewendet, da keine kritischen Regeln (wie unversorgte Hochprioritäts-Klienten oder extreme Fahrtzeiten) ausgelöst werden. Die LLM bewertet jedoch mit 'eher ablehnen', weil sie den Verlust von Erfahrung bei Lena Walter und einen neuen Zeitkonflikt als negativ gewichtet, obwohl die Referenzrichtlinie Erfahrung nur sekundär zur Bekanntschaft stellt und der neue Konflikt bei niedriger Priorität liegt. Dies zeigt eine Überbewertung von Erfahrungsverlusten und eine übermäßige Vorsicht gegenüber nicht-kritischen Konflikten."
+  }
+}

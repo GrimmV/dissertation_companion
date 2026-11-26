@@ -1,0 +1,611 @@
+{
+  "parent_index": 52,
+  "child_index": 157,
+  "date": "2025-03-20T00:00:00",
+  "changed_assignments": {
+    "added": [
+      {
+        "mitarbeiter": {
+          "name": "Lena Walter",
+          "id": "1faac070-05b2-4407-8fd7-3dce9c552dcc",
+          "verfuegbar_bis": "2025-03-20",
+          "zeitfenster": [
+            0.0,
+            12.5
+          ],
+          "qualifikationen": [],
+          "klient_erfahrung": [
+            {
+              "name": "Sarah Herrmann",
+              "tage": 2
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Müller-Schule",
+              "tage": 2
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 52,
+            "Schmid-Schule": 5,
+            "Klein-Schule": 29,
+            "Mayer-Schule": 33,
+            "Schneider-Schule": 31,
+            "Schwarz-Schule": 5,
+            "Huber-Schule": 58,
+            "Wolf-Schule (0)": 41,
+            "Müller-Schule": 10,
+            "Schmitt-Schule": 20,
+            "Neumann-Schule": 47,
+            "Bauer-Schule": 16,
+            "Richter-Schule": 48,
+            "Zimmermann-Schule": 42,
+            "Schulz-Schule": 33
+          }
+        },
+        "klient": {
+          "name": "Emily König",
+          "id": "0addd762-fccb-40e7-9b4e-b83295a2e85e",
+          "nicht_vertreten_bis": "2025-03-20",
+          "anwesenheit": [
+            8.5,
+            13.75
+          ],
+          "qualifikationen": [],
+          "schule": "Schmid-Schule",
+          "prioritaet": "niedrig"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Sarah Herrmann",
+            "id": "6e4d49a9-ad55-4cf8-ab5a-0ce86b53fa71",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.25,
+              11.75
+            ],
+            "qualifikationen": [],
+            "schule": "Müller-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "David Schneider",
+            "id": "6417d305-5b36-4256-8054-8bf749064d6c",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              13.75
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          },
+          {
+            "name": "Jonas König",
+            "id": "8c59fe14-d143-4e7e-ac8c-d176e1e664cc",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              12.5
+            ],
+            "qualifikationen": [
+              "pflege"
+            ],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Emma Maier",
+          "id": "add9dfdd-b8db-4456-8262-6c5d4cd79146",
+          "verfuegbar_bis": "2025-03-20",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "David Schneider",
+              "tage": 2
+            },
+            {
+              "name": "Jonas König",
+              "tage": 2
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Schmid-Schule",
+              "tage": 11
+            },
+            {
+              "name": "Bauer-Schule",
+              "tage": 2
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 43,
+            "Schmid-Schule": 18,
+            "Klein-Schule": 18,
+            "Mayer-Schule": 26,
+            "Schneider-Schule": 19,
+            "Schwarz-Schule": 18,
+            "Meier-Schule": 52,
+            "Huber-Schule": 46,
+            "Wolf-Schule (0)": 29,
+            "Walter-Schule": 58,
+            "Müller-Schule": 21,
+            "Köhler-Schule (0)": 57,
+            "Schmitt-Schule": 32,
+            "Schulze-Schule": 49,
+            "Hartmann-Schule": 50,
+            "Neumann-Schule": 35,
+            "Bauer-Schule": 5,
+            "Schröder-Schule": 52,
+            "Wolf-Schule": 57,
+            "Richter-Schule": 38,
+            "Zimmermann-Schule": 30,
+            "Schulz-Schule": 21,
+            "Weber-Schule": 57,
+            "Hoffmann-Schule": 54,
+            "Lange-Schule (0)": 54
+          }
+        },
+        "klient": {
+          "name": "Jonas König",
+          "id": "8c59fe14-d143-4e7e-ac8c-d176e1e664cc",
+          "nicht_vertreten_bis": "2025-03-20",
+          "anwesenheit": [
+            8.5,
+            12.5
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "schule": "Schmid-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "David Schneider",
+            "id": "6417d305-5b36-4256-8054-8bf749064d6c",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              13.75
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          },
+          {
+            "name": "Emily König",
+            "id": "0addd762-fccb-40e7-9b4e-b83295a2e85e",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              13.75
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Amelie Werner",
+            "id": "d8c9953a-b59f-43c1-9d5f-5f46afc75d88",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              14.0
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "mittel"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Lina Walter",
+          "id": "f1b70a1b-d174-469a-909a-3a8c6623b8d5",
+          "verfuegbar_bis": "2025-03-20",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Amelie Werner",
+              "tage": 1
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Schmid-Schule",
+              "tage": 3
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 57,
+            "Schmid-Schule": 2,
+            "Klein-Schule": 35,
+            "Mayer-Schule": 37,
+            "Schneider-Schule": 38,
+            "Schwarz-Schule": 1,
+            "Wolf-Schule (0)": 47,
+            "Müller-Schule": 6,
+            "Schmitt-Schule": 14,
+            "Neumann-Schule": 54,
+            "Bauer-Schule": 22,
+            "Richter-Schule": 54,
+            "Zimmermann-Schule": 49,
+            "Schulz-Schule": 40
+          }
+        },
+        "klient": {
+          "name": "David Schneider",
+          "id": "6417d305-5b36-4256-8054-8bf749064d6c",
+          "nicht_vertreten_bis": "2025-03-20",
+          "anwesenheit": [
+            8.5,
+            13.75
+          ],
+          "qualifikationen": [],
+          "schule": "Schmid-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Amelie Werner",
+            "id": "d8c9953a-b59f-43c1-9d5f-5f46afc75d88",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              14.0
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Emily König",
+            "id": "0addd762-fccb-40e7-9b4e-b83295a2e85e",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              13.75
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Jonas König",
+            "id": "8c59fe14-d143-4e7e-ac8c-d176e1e664cc",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              12.5
+            ],
+            "qualifikationen": [
+              "pflege"
+            ],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          }
+        ]
+      }
+    ],
+    "removed": [
+      {
+        "mitarbeiter": {
+          "name": "Lena Walter",
+          "id": "1faac070-05b2-4407-8fd7-3dce9c552dcc",
+          "verfuegbar_bis": "2025-03-20",
+          "zeitfenster": [
+            0.0,
+            12.5
+          ],
+          "qualifikationen": [],
+          "klient_erfahrung": [
+            {
+              "name": "Sarah Herrmann",
+              "tage": 2
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Müller-Schule",
+              "tage": 2
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 52,
+            "Schmid-Schule": 5,
+            "Klein-Schule": 29,
+            "Mayer-Schule": 33,
+            "Schneider-Schule": 31,
+            "Schwarz-Schule": 5,
+            "Huber-Schule": 58,
+            "Wolf-Schule (0)": 41,
+            "Müller-Schule": 10,
+            "Schmitt-Schule": 20,
+            "Neumann-Schule": 47,
+            "Bauer-Schule": 16,
+            "Richter-Schule": 48,
+            "Zimmermann-Schule": 42,
+            "Schulz-Schule": 33
+          }
+        },
+        "klient": {
+          "name": "Sarah Herrmann",
+          "id": "6e4d49a9-ad55-4cf8-ab5a-0ce86b53fa71",
+          "nicht_vertreten_bis": "2025-03-20",
+          "anwesenheit": [
+            8.25,
+            11.75
+          ],
+          "qualifikationen": [],
+          "schule": "Müller-Schule",
+          "prioritaet": "mittel"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Emily König",
+            "id": "0addd762-fccb-40e7-9b4e-b83295a2e85e",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              13.75
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "David Schneider",
+            "id": "6417d305-5b36-4256-8054-8bf749064d6c",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              13.75
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          },
+          {
+            "name": "Jonas König",
+            "id": "8c59fe14-d143-4e7e-ac8c-d176e1e664cc",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              12.5
+            ],
+            "qualifikationen": [
+              "pflege"
+            ],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Emma Maier",
+          "id": "add9dfdd-b8db-4456-8262-6c5d4cd79146",
+          "verfuegbar_bis": "2025-03-20",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "David Schneider",
+              "tage": 2
+            },
+            {
+              "name": "Jonas König",
+              "tage": 2
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Schmid-Schule",
+              "tage": 11
+            },
+            {
+              "name": "Bauer-Schule",
+              "tage": 2
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 43,
+            "Schmid-Schule": 18,
+            "Klein-Schule": 18,
+            "Mayer-Schule": 26,
+            "Schneider-Schule": 19,
+            "Schwarz-Schule": 18,
+            "Meier-Schule": 52,
+            "Huber-Schule": 46,
+            "Wolf-Schule (0)": 29,
+            "Walter-Schule": 58,
+            "Müller-Schule": 21,
+            "Köhler-Schule (0)": 57,
+            "Schmitt-Schule": 32,
+            "Schulze-Schule": 49,
+            "Hartmann-Schule": 50,
+            "Neumann-Schule": 35,
+            "Bauer-Schule": 5,
+            "Schröder-Schule": 52,
+            "Wolf-Schule": 57,
+            "Richter-Schule": 38,
+            "Zimmermann-Schule": 30,
+            "Schulz-Schule": 21,
+            "Weber-Schule": 57,
+            "Hoffmann-Schule": 54,
+            "Lange-Schule (0)": 54
+          }
+        },
+        "klient": {
+          "name": "David Schneider",
+          "id": "6417d305-5b36-4256-8054-8bf749064d6c",
+          "nicht_vertreten_bis": "2025-03-20",
+          "anwesenheit": [
+            8.5,
+            13.75
+          ],
+          "qualifikationen": [],
+          "schule": "Schmid-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Jonas König",
+            "id": "8c59fe14-d143-4e7e-ac8c-d176e1e664cc",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              12.5
+            ],
+            "qualifikationen": [
+              "pflege"
+            ],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          },
+          {
+            "name": "Emily König",
+            "id": "0addd762-fccb-40e7-9b4e-b83295a2e85e",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              13.75
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Amelie Werner",
+            "id": "d8c9953a-b59f-43c1-9d5f-5f46afc75d88",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              14.0
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "mittel"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Lina Walter",
+          "id": "f1b70a1b-d174-469a-909a-3a8c6623b8d5",
+          "verfuegbar_bis": "2025-03-20",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Amelie Werner",
+              "tage": 1
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Schmid-Schule",
+              "tage": 3
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 57,
+            "Schmid-Schule": 2,
+            "Klein-Schule": 35,
+            "Mayer-Schule": 37,
+            "Schneider-Schule": 38,
+            "Schwarz-Schule": 1,
+            "Wolf-Schule (0)": 47,
+            "Müller-Schule": 6,
+            "Schmitt-Schule": 14,
+            "Neumann-Schule": 54,
+            "Bauer-Schule": 22,
+            "Richter-Schule": 54,
+            "Zimmermann-Schule": 49,
+            "Schulz-Schule": 40
+          }
+        },
+        "klient": {
+          "name": "Jonas König",
+          "id": "8c59fe14-d143-4e7e-ac8c-d176e1e664cc",
+          "nicht_vertreten_bis": "2025-03-20",
+          "anwesenheit": [
+            8.5,
+            12.5
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "schule": "Schmid-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Amelie Werner",
+            "id": "d8c9953a-b59f-43c1-9d5f-5f46afc75d88",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              14.0
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Emily König",
+            "id": "0addd762-fccb-40e7-9b4e-b83295a2e85e",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              13.75
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "David Schneider",
+            "id": "6417d305-5b36-4256-8054-8bf749064d6c",
+            "nicht_vertreten_bis": "2025-03-20",
+            "anwesenheit": [
+              8.5,
+              13.75
+            ],
+            "qualifikationen": [],
+            "schule": "Schmid-Schule",
+            "prioritaet": "hoch"
+          }
+        ]
+      }
+    ]
+  }
+}

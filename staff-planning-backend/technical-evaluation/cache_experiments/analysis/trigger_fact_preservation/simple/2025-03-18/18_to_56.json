@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/18_to_56.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/18_to_56.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Versorgungssituation für hoch priorisierte Klienten, da Finn Zimmermann einen solchen Klienten gegen einen mittelpriorisierten austauscht. Dies ist ein kritischer Nachteil, der die positiven Effekte bei Felix Mayer nicht vollständig kompensiert.",
+    "detail_level_1_assessment": "Für hoch priorisierte Klienten ergibt sich ein klarer Nachteil: Finn Zimmermann übernimmt keinen hoch priorisierten Klienten mehr, sondern einen mit mittlerer Priorität. Da die Versorgung hoch priorisierter Klienten das wichtigste Kriterium ist, stellt dies eine deutliche Verschlechterung dar.",
+    "detail_level_2_assessment": "Bei der einzelnen Zuordnung von Finn Zimmermann wird der hoch priorisierte Klient Ben Bauer (mit Diabetes) durch den mittelpriorisierten Niklas Koch ersetzt. Obwohl Finn dadurch mehr Erfahrung mit der neuen Schule und dem neuen Klienten gewinnt, wiegt die Reduktion der Prioritätsabdeckung schwerer."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Finn Zimmermann übernimmt keinen hoch priorisierten Klienten mehr, sondern einen mit mittlerer Priorität.",
+        "reason": "The explanation explicitly states that Finn Zimmermann no longer covers a high-priority client, replacing them with a medium-priority one. This directly confirms that a high-priority client has lost coverage/is unassigned.",
+        "token_usage": {
+          "input_tokens": 1169,
+          "output_tokens": 129,
+          "total_tokens": 1298
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

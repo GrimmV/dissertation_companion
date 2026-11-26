@@ -1,0 +1,169 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 6,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/01_to_06.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Gesamtplanung deutlich, da mehrere Mitarbeiter ihre Erfahrungswerte verlieren und Laura Meyer einen kritischen Qualitätsverlust erleidet.",
+    "detail_level_1_assessment": "Obwohl einige Zuordnungen neutral oder positiv sind, leiden Tom Werner und Laura Meyer unter dem Verlust etablierter Erfahrungen mit Klienten und Schulen, was bei hoher Priorität problematisch ist.",
+    "detail_level_2_assessment": "Laura Meyers Wechsel von Luisa Zimmermann (bekannte Schule/Klient) zu Lena Krüger (neue Schule/kein Kontakt) stellt den gravierendsten Nachteil dar, da hier sowohl die schulische als auch die klientenspezifische Kontinuität komplett verloren geht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Luisa Zimmermann (bis 2025-03-24)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (12 Tage Erfahrung) -> nachher: Braun-Schule (keine explizite Erfahrung gelistet, aber allgemeine Schulzuordnung niedrig)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Wagner (bis 2025-03-24) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Jonas Wagner -> nachher: 4 Tage Erfahrung mit Nora Wolf",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Laura Meyer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Luisa Zimmermann (bis 2025-03-24) -> nachher: Lena Krüger (bis 2025-03-29)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Braun-Schule (3 Tage Erfahrung) -> nachher: Walter-Schule (keine Erfahrung)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Lena Koch",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Braun (bis 2025-03-28) -> nachher: David Schneider (bis 2025-03-22)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Lena Braun -> nachher: Keine Erfahrung mit David Schneider",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Krüger (bis 2025-03-29) -> nachher: Jonas Wagner (bis 2025-03-24)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Walter-Schule (keine Erfahrung) -> nachher: Bauer-Schule (2 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tom Huber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (bis 2025-03-22) -> nachher: Nora Schmid (bis 2025-03-25)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (keine spezifische Erfahrung) -> nachher: Neumann-Schule (keine spezifische Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (bis 2025-03-26) -> nachher: Lena Braun (bis 2025-03-28)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (keine spezifische Erfahrung) -> nachher: Herrmann-Schule (keine spezifische Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Tom Werner: Klient Moritz Köhler (Priorität: mittel) -> Luisa Zimmermann (Priorität: hoch), Noah Peters: Klient Jonas Wagner (Priorität: hoch) -> Nora Wolf (Priorität: hoch), Laura Meyer: Klient Luisa Zimmermann (Priorität: hoch) -> Lena Krüger (Priorität: hoch), Lena Koch: Klient Lena Braun (Priorität: hoch) -> David Schneider (Priorität: hoch), Emma Maier: Klient Lena Krüger (Priorität: hoch) -> Jonas Wagner (Priorität: hoch), Tom Huber: Klient David Schneider (Priorität: hoch) -> Nora Schmid (Priorität: mittel), Noah Meier: Klient Nora Wolf (Priorität: hoch) -> Lena Braun (Priorität: hoch)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: Hat Erfahrung mit Moritz Köhler (6 Tage), hat KEINE Erfahrung mit Luisa Zimmermann. Noah Peters: Hat Erfahrung mit Nora Wolf (4 Tage). Laura Meyer: Hat Erfahrung mit Luisa Zimmermann (3 Tage), hat KEINE Erfahrung mit Lena Krüger. Lena Koch: Hat KEINE Erfahrung mit David Schneider. Emma Maier: Hat KEINE Erfahrung mit Jonas Wagner. Tom Huber: Hat KEINE Erfahrung mit Nora Schmid. Noah Meier: Hat KEINE Erfahrung mit Lena Braun.",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: Lehmann-Schule (12 Tage) -> Braun-Schule (0 Tage). Noah Peters: Bauer-Schule (0 Tage) -> Schmid-Schule (4 Tage). Laura Meyer: Braun-Schule (3 Tage) -> Walter-Schule (0 Tage). Lena Koch: Herrmann-Schule (0 Tage) -> Schmid-Schule (0 Tage). Emma Maier: Walter-Schule (0 Tage) -> Bauer-Schule (2 Tage). Tom Huber: Schmid-Schule (0 Tage) -> Neumann-Schule (0 Tage). Noah Meier: Schmid-Schule (0 Tage) -> Herrmann-Schule (0 Tage).",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 14452,
+        "output_tokens": 546,
+        "total_tokens": 14998
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 14573,
+        "output_tokens": 1222,
+        "total_tokens": 15795
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2396,
+        "output_tokens": 171,
+        "total_tokens": 2567
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/01_to_06.json"
+}

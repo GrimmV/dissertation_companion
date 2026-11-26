@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/06_to_19.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/06_to_19.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer kritischen Verschlechterung bei der Versorgung eines hochpriorisierten Klienten, da dieser nun einem Mitarbeiter mit niedriger Prioritätszuordnung zugeordnet wird. Obwohl die Erfahrungswerte steigen, überwiegt das Risiko der unzureichenden Betreuung des Hochprioritäten-Klienten deutlich.",
+    "detail_level_1_assessment": "Für den hochpriorisierten Klienten Ben Bauer ergibt sich ein negatives Szenario, da Finn Zimmermann ihn nicht mehr betreut und stattdessen Lena Richter (niedrige Priorität) eingeplant wird. Dies stellt eine deutliche Abweichung vom primären Ziel dar, hochpriorisierte Klienten optimal zu versorgen.",
+    "detail_level_2_assessment": "Die spezifische Zuordnung von Finn Zimmermann wechselt von Ben Bauer (hoch) zu Lena Richter (niedrig). Dieser Verlust an Prioritätsabdeckung ist gravierend, da die gesteigerte Erfahrung von Finn mit der Klein-Schule und Lena Richter diesen Mangel an prioritätsbezogener Passgenauigkeit nicht kompensiert."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "da dieser nun einem Mitarbeiter mit niedriger Prioritätszuordnung zugeordnet wird",
+        "reason": "The explanation states that the high-priority client is assigned to a different employee (Lena Richter), rather than becoming unassigned or losing coverage entirely. The fact requires the client to be 'unassigned' or 'lose coverage', but the text describes a reassignment to a lower-priority provider. This contradicts the specific condition of being unassigned.",
+        "token_usage": {
+          "input_tokens": 1188,
+          "output_tokens": 153,
+          "total_tokens": 1341
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

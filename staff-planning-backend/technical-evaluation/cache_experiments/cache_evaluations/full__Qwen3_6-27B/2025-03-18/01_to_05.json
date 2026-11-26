@@ -1,0 +1,88 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 5,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/01_to_05.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Planungslage leicht, da Finn Zimmermann einen Klienten ohne jegliche Vorerfahrung betreut, was das Risiko erhöht. Dies wird durch die positive Anpassung der Schul-Erfahrung und den verkürzten Arbeitszeitraum nur teilweise kompensiert.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ergibt sich kein direkter Nachteil, da die Prioritätsverschiebung neutral ist und keine kritischen Engpässe entstehen. Allerdings fehlt nun die etablierte Beziehung zum spezifischen Klienten, was die Qualität der Betreuung beeinträchtigen kann.",
+    "detail_level_2_assessment": "Die Zuordnung von Finn Zimmermann ändert sich von einer erfahrenen Betreuung (13 Tage Erfahrung) zu einer komplett neuen Begegnung ('Keine' Erfahrung). Obwohl er an dieser Schule bereits Erfahrungen hat, ist der Verlust der direkten Klienten-Kenntnis ein signifikanter negativer Effekt auf diese einzelne Zuordnung.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:09 -> nachher: 9:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 13 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 17 min -> nachher: 19 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit hinzugefügt: None -> 19:00, Durchschnittliche Fahrtzeit entfernt: 17:00 -> None",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Ohne Erfahrung hinzugefügt: 0 -> 1, Mit Erfahrung entfernt: 1 -> 0",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mit Erfahrung hinzugefügt: 0 -> 1, Durchschnittliche Erfahrung hinzugefügt: 0 -> 2, Mit Erfahrung entfernt: 1 -> 0, Durchschnittliche Erfahrung entfernt: 13 -> 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Mittel Priorität hinzugefügt: 0 -> 1, Niedrig Priorität entfernt: 1 -> 0",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Voller Zeitraum hinzugefügt: 0 -> 1, Voller Zeitraum entfernt: 1 -> 0",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2209,
+        "output_tokens": 361,
+        "total_tokens": 2570
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1277,
+        "output_tokens": 203,
+        "total_tokens": 1480
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1391,
+        "output_tokens": 228,
+        "total_tokens": 1619
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/01_to_05.json"
+}

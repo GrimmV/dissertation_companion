@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/06_to_20.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_20.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist abzulehnen, da sie zu einer direkten Verletzung der höchsten Prioritätsstufe führt: Ein Klient mit hoher Priorität wird zugunsten eines niedriger priorisierten Klienten nicht bedient.",
+    "detail_level_1_assessment": "Für Mitarbeiter mit hohen Anforderungen an die Zuverlässigkeit (wie Tom Werner) entsteht ein kritisches Problem, indem eine hochpriorisierte Aufgabe gegen eine niedrig priorisierte ausgetauscht wird. Dies gefährdet die Kernverpflichtung des Dienstes gegenüber vulnerablen oder wichtigen Fällen.",
+    "detail_level_2_assessment": "Tom Werner verliert seine Zuweisung zum Klienten 'Luisa Zimmermann' (Priorität: hoch), um stattdessen 'Charlotte Zimmermann' (Priorität: niedrig) zu betreuen. Da die Versorgung von Hochprioritäts-Klienten das wichtigste Kriterium ist, ist dieser Austausch inakzeptabel, unabhängig von den marginalen Verbesserungen bei der Fahrtzeit."
+  },
+  "facts": [
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses entirely on priority violations (high vs. low priority clients) and explicitly dismisses commute time improvements as marginal ('unabhängig von den marginalen Verbesserungen bei der Fahrtzeit'). It does not state that any assignment results in a commute exceeding the threshold.",
+        "token_usage": {
+          "input_tokens": 1164,
+          "output_tokens": 122,
+          "total_tokens": 1286
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

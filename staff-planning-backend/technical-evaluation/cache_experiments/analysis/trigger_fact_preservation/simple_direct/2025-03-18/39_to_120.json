@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/39_to_120.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/39_to_120.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Planung, da ein hochpriorisierter Klient ohne qualifizierte Betreuung bleibt und die Erfahrungswerte für einen anderen Hochprioritäts-Klienten deutlich sinken.",
+    "detail_level_1_assessment": "Der hochpriorisierte Klient Ben Bauer wird nun von Felix Mayer betreut, der zwar über Diabetes-Qualifikation verfügt, aber keine spezifische Erfahrung mit diesem Klienten hat. Zudem verliert Finn Zimmermann seine Zuordnung zu einem Hochprioritäts-Klienten zugunsten eines Niedrig-/Mittelprioritäts-Klienten.",
+    "detail_level_2_assessment": "Besonders kritisch ist die neue Zuordnung von Finn Zimmermann zu Anna Bauer (mittlere Priorität), während er zuvor Ben Bauer (hohe Priorität) betreute. Zwar kennt Finn den Klienten Niklas Koch bereits, doch Anna Bauer ist neu für ihn. Gleichzeitig fehlt bei der neuen Zuordnung von Felix Mayer zu Max Bauer jegliche vorherige Klientenerfahrung, was das Risiko erhöht."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "ein hochpriorisierter Klient ohne qualifizierte Betreuung bleibt",
+        "reason": "The explanation explicitly states that a high-priority client remains without qualified care ('ohne qualifizierte Betreuung'), which semantically equates to becoming unassigned or losing coverage.",
+        "token_usage": {
+          "input_tokens": 1177,
+          "output_tokens": 112,
+          "total_tokens": 1289
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/02_to_07.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung führt zu einem Abstieg in der Klienten-Priorität (von mittel auf niedrig), was negativ ist, aber durch den erheblichen Gewinn an Erfahrungswerten bei Klient und Schule kompensiert wird. Da keine hohe Priorität betroffen ist, sind die negativen Auswirkungen nicht kritisch.",
+    "detail_level_1_assessment": "Für Finn Zimmermann verbessert sich die Passung deutlich, da er nun sowohl mit dem neuen Klienten als auch mit der neuen Schule bereits Erfahrungen sammeln kann, statt neu einzusteigen.",
+    "detail_level_2_assessment": "Der Wechsel von Anna Bauer zur Lena Richter bedeutet zwar einen Verlust an Prioritätsniveau, bietet dafür aber eine sofortige Vertrautheit (13 Tage Erfahrung) im Gegensatz zum kompletten Neustart bei Anna Bauer.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 0 Tage mit Anna Bauer -> nachher: 13 Tage mit Lena Richter",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schwarz-Schule (2 Tage) -> nachher: Klein-Schule (13 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-18 (Anna Bauer) -> nachher: 2025-03-18 (Lena Richter)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zugeordneter Klient: vorher: Anna Bauer (Priorität: mittel) -> nachher: Lena Richter (Priorität: niedrig)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Vorher: Keine Erfahrung mit Anna Bauer; Nachher: 13 Tage Erfahrung mit Lena Richter",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Schule: vorher: Schwarz-Schule (2 Tage Erfahrung) -> nachher: Klein-Schule (13 Tage Erfahrung)",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2725,
+        "output_tokens": 210,
+        "total_tokens": 2935
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2846,
+        "output_tokens": 183,
+        "total_tokens": 3029
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1302,
+        "output_tokens": 186,
+        "total_tokens": 1488
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/02_to_07.json"
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/00_to_02.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/00_to_02.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Versorgungssicherheit für den Klienten Finn Bauer, da dessen Vertretungsfrist verlängert wird, während Tom Werner zwar früher vertreten ist, aber seine spezifische Schulerfahrung verliert.",
+    "detail_level_1_assessment": "Für den hochpriorisierten Kontext ist kritisch, dass Finn Bauers Abwesenheitsdauer bis zur Vertretung von drei auf fünf Tage ansteigt, was ein höheres Risiko für Versorgungslücken bedeutet.",
+    "detail_level_2_assessment": "Tom Werner wechselt von einer Schule mit 12 Tagen Erfahrung zu einer neuen Schule ohne explizite Vorerfahrung, was trotz positiverer Vertretungsdaten eine negative Auswirkung auf die Kontinuität und Qualität der Betreuung hat."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tom Werner ... verliert seine spezifische Schulerfahrung",
+        "reason": "The explanation explicitly states that Tom Werner loses his specific school experience ('verliert seine spezifische Schulerfahrung'), which directly corresponds to the fact that client/school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1115,
+          "output_tokens": 114,
+          "total_tokens": 1229
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

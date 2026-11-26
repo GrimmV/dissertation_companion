@@ -1,0 +1,104 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 82,
+  "parent_index": 27,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/27_to_82.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "ablehnen",
+    "general_assessment": "Die Änderung ist abzulehnen, da ein Klient mit hoher Priorität zugunsten eines Klienten mit niedriger Priorität ausgetauscht wird. Dies verstößt gegen das wichtigste Kriterium der Planung.",
+    "detail_level_1_assessment": "Finn Zimmermann wird von einem hochpriorisierten Klienten (Ben Bauer) zu einem niedrig priorisierten Klienten (Lena Richter) gewechselt. Obwohl dies positive Effekte auf die Erfahrungswerte hat, wird die Versorgung des prioritären Klienten gefährdet oder verschlechtert.",
+    "detail_level_2_assessment": "Der Wechsel bei Finn Zimmermann führt dazu, dass Ben Bauer (hohe Priorität) nicht mehr von ihm betreut wird. Da die Erfahrung zwar zunimmt, aber die Prioritätsdeckung leidet, ist dieser Trade-off kritisch und nicht vertretbar.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (bis 2025-03-18) -> nachher: Lena Richter (bis 2025-03-18)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Ben Bauer -> nachher: 13 Tage Erfahrung mit Lena Richter",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (4 Tage Erfahrung) -> nachher: Klein-Schule (13 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (bis 2025-03-18) -> nachher: Ben Bauer (bis 2025-03-18)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Max Bauer -> nachher: Keine Erfahrung mit Ben Bauer",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (keine explizite Erfahrungsangabe in Liste, aber Schulzuordnung vorhanden) -> nachher: Bauer-Schule (8 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Finn Zimmermann: vorher Klient Ben Bauer (Priorität: hoch) -> nachher Klient Lena Richter (Priorität: niedrig)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann bei Lena Richter: vorher keine direkte Zuweisung in diesem Slot, aber Erfahrung von 13 Tagen vorhanden; Felix Mayer bei Max Bauer: vorher Erfahrung unklar/neu, nun kein Einsatz mehr. Wichtigster Punkt: Finn Zimmermann hat sehr gute Erfahrung mit Lena Richter.",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann bei Klein-Schule (Lena): vorher Erfahrung 13 Tage; Felix Mayer bei Schröder-Schule (0) (Max): vorher Erfahrung unklar/niedrig im Kontext der spezifischen Schule im Vergleich zu anderen Optionen. Felix Mayer hat jedoch Erfahrung an Bauer-Schule (8 Tage), wo er jetzt hinwechselt.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Finn Zimmermann bei Lena Richter: Anwesenheit 8.08-13.16 (ca. 5h). Mitarbeiter verfügbar bis 23.98. Passt gut. Felix Mayer bei Ben Bauer: Anwesenheit 7.75-15.0 (ca. 7.25h). Mitarbeiter verfügbar bis 23.98. Passt gut. Vorher hatte Finn Ben Bauer (bis 15.0) und Felix Max Bauer (bis 16.0). Die neuen Zeitfenster sind ebenfalls innerhalb der Verfügbarkeit.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 455,
+        "total_tokens": 5233
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 486,
+        "total_tokens": 5385
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1728,
+        "output_tokens": 203,
+        "total_tokens": 1931
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/27_to_82.json"
+}

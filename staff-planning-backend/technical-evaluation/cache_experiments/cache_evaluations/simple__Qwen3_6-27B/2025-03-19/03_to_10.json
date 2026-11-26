@@ -1,0 +1,78 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/03_to_10.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Planung durch erhöhte Erfahrungswerte bei Klient und Schule, ohne negative Auswirkungen auf kritische Kriterien wie Vertretungsbedarf oder Priorisierung.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ergeben sich keine Verschlechterungen; die Anpassung nutzt vorhandene Erfahrungen effizienter aus.",
+    "detail_level_2_assessment": "Die Zuordnung von Julian Köhler zur Müller-Schule statt Schwarz-Schule erhöht die Schul-Erfahrung von 2 auf 9 Tage und stellt eine erste Kontaktaufnahme mit Sarah Herrmann her, was positiv ist.",
+    "änderungen": [
+      {
+        "ma": "Julian Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Sarah Herrmann (1 Tag) -> nachher: Sarah Herrmann (1 Tag)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Schwarz-Schule (2 Tage Erfahrung) -> nachher: Müller-Schule (9 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-19 -> nachher: 2025-03-19",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Klient: vorher: Anna Bauer -> nachher: Sarah Herrmann, Erfahrung: vorher: keine -> nachher: 1 Tag",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Schule: vorher: Schwarz-Schule (2 Tage) -> nachher: Müller-Schule (9 Tage)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Schule: vorher: Schwarz-Schule -> nachher: Müller-Schule",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2349,
+        "output_tokens": 201,
+        "total_tokens": 2550
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2470,
+        "output_tokens": 232,
+        "total_tokens": 2702
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1283,
+        "output_tokens": 153,
+        "total_tokens": 1436
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/03_to_10.json"
+}

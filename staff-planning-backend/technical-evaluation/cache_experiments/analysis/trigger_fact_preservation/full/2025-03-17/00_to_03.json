@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-17/00_to_03.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/00_to_03.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Erfahrungswerte mit Klienten und Schulen, was die Qualität der Betreuung negativ beeinflusst.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten geht das wertvolle Know-how von Tom Werner verloren, während Niklas Weber zwar effizienter wird, aber ohne Vorerfahrung neu eingestiegen ist.",
+    "detail_level_2_assessment": "Der Verlust der 6-tägigen Erfahrung von Tom Werner zugunsten eines Neulings bei Niklas Weber stellt ein hohes Risiko für Kontinuität und Vertrauensbasis dar."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Die Änderung führt zu einer deutlichen Verschlechterung der Erfahrungswerte mit Klienten und Schulen",
+        "reason": "The explanation explicitly states that the change leads to a significant deterioration ('deutliche Verschlechterung') of experience values with clients and schools, which directly matches the semantic meaning of the fact regarding a substantial decrease in familiarity.",
+        "token_usage": {
+          "input_tokens": 1084,
+          "output_tokens": 128,
+          "total_tokens": 1212
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

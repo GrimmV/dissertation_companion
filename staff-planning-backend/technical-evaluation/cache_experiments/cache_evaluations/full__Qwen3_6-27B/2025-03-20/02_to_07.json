@@ -1,0 +1,95 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/02_to_07.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Passgenauigkeit durch erhöhte Erfahrungswerte bei Klient und Schule, während die Anzahl hochpriorisierter Klienten stabil bleibt. Die negativen Auswirkungen auf Emma Maier sind weniger kritisch als der Gewinn an Effizienz für Lena Walter.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten ändert sich nichts an der Versorgungssicherheit (Anzahl bleibt bei 2), wodurch das wichtigste Kriterium erfüllt ist. Zudem profitieren zwei Mitarbeiter von positiveren Zeitplänen oder neutralen Faktoren.",
+    "detail_level_2_assessment": "Emma Maiers Termin endet später (13:45 statt 12:30), was negativ bewertet wird, da dies potenziell ihre Verfügbarkeit einschränkt; jedoch wird dieser Nachteil durch die positiven Effekte bei Lena und Lina sowie den verbesserten Erfahrungsprofilen kompensiert.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:45 -> nachher: 11:45",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 5 min -> nachher: 10 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 13:45",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:45 -> nachher: 12:30",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Hoch: vorher: 2 -> nachher: 2, Mittel: vorher: 0 -> nachher: 1, Niedrig: vorher: 1 -> nachher: 0",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Mit Erfahrung (Mittel): vorher: 0 -> nachher: 1, Ohne Erfahrung (Niedrig): vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mit Erfahrung (Mittel): vorher: 0 -> nachher: 1, Ohne Erfahrung (Niedrig): vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2247,
+        "output_tokens": 242,
+        "total_tokens": 2489
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1524,
+        "output_tokens": 332,
+        "total_tokens": 1856
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1382,
+        "output_tokens": 211,
+        "total_tokens": 1593
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/02_to_07.json"
+}

@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-21/06_to_21.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_21.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM bewertet die Änderung mit 'ablehnen', während das Silver Label aufgrund der Regel 'commute_above_50_minutes' nur 'eher ablehnen' vorsieht. Die LLM überschätzt die Schwere der Situation, indem sie den Verlust von Erfahrung (z.B. bei Noah Peters) und die Verfügbarkeit als kritische Risiken interpretiert, obwohl die Referenzrichtlinie Erfahrung als weniger wichtig einstufte und keine kritischen Deckungslücken (wie unversorgte Hochprioritätsklienten) vorliegen. Zudem wird die Fahrtzeit von Tom Huber (53 Min) zwar negativ gewertet, aber nicht als einziger Grund für eine Ablehnung herangezogen, sondern durch andere Faktoren verstärkt."
+  }
+}

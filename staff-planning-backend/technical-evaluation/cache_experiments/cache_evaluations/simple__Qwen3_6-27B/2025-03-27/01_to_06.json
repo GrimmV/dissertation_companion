@@ -1,0 +1,188 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 6,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/01_to_06.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung ist problematisch, da zwei Mitarbeiter mit negativer Gesamtbewertung betroffen sind und insgesamt die Erfahrungswerte bei Klienten und Schulen sinken, obwohl die Prioritätenverteile neutral bleiben.",
+    "detail_level_1_assessment": "Mitarbeiter Lukas Köhler und Leon Herrmann erfahren eine Verschlechterung ihrer Planungssituation. Bei beiden geht wertvolle Vorerfahrung verloren (Klient und Schule), was das Risiko für den Einsatz erhöht und die Effizienz mindert.",
+    "detail_level_2_assessment": "Insbesondere bei Leon Herrmann wird eine bestehende Zuordnung mit 3 Tagen Erfahrung durch einen neuen Klienten an einer neuen Schule ersetzt; dies stellt den stärksten negativen Effekt dar, da sowohl Vertrautheit als auch Kontinuität komplett fehlen.",
+    "änderungen": [
+      {
+        "ma": "Lukas Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Hartmann (bis 2025-03-27) -> nachher: Sarah Herrmann (bis 2025-03-27)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tag Erfahrung mit Max Hartmann -> nachher: 0 Tage Erfahrung mit Sarah Herrmann",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Hofmann-Schule (bekannt) -> nachher: Müller-Schule (neue Schule)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Hoffmann (Priorität hoch, bis 2025-03-27) -> nachher: Hannah Schmidt (Priorität niedrig, bis 2025-03-27)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Neue Klientin (Jonas Hoffmann) -> nachher: Hannah Schmidt (3 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (11 Tage Erfahrung) -> nachher: Schmid-Schule (gleiche Schule)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tom Lehmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Julian Richter (Priorität niedrig, bis 2025-03-27) -> nachher: Jonas Hoffmann (Priorität hoch, bis 2025-03-27)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Julian Richter (1 Tag Erfahrung) -> nachher: Jonas Hoffmann (neuer Klient)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Krüger-Schule (1 Tag Erfahrung) -> nachher: Schmid-Schule (neue Schule)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Leon Herrmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sarah Herrmann (bis 2025-03-27) -> nachher: Moritz Schneider (bis 2025-03-28)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Müller-Schule -> nachher: Schmitt-Schule",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Sarah Herrmann (3 Tage Erfahrung) -> nachher: Moritz Schneider (neuer Klient)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emily Herrmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Braun (Priorität hoch, bis 2025-03-28) -> nachher: Julian Richter (Priorität niedrig, bis 2025-03-27)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Lena Braun (1 Tag Erfahrung) -> nachher: Julian Richter (neuer Klient)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Herrmann-Schule (1 Tag Erfahrung) -> nachher: Krüger-Schule (neue Schule)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Schneider (bis 2025-03-28) -> nachher: Lena Braun (Priorität hoch, bis 2025-03-28)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Moritz Schneider (neuer Klient) -> nachher: Lena Braun (neuer Klient)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmitt-Schule (neue Schule) -> nachher: Herrmann-Schule (neue Schule)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Jonas Hoffmann (Priorität: hoch) war ursprünglich Emma Maier zugeordnet, ist nun Tom Lehmann zugeordnet. Lena Braun (Priorität: hoch) war Emily Herrmann zugeordnet, ist nun Noah Meier zugeordnet.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Lukas Köhler hatte Erfahrung mit Max Hartmann (1 Tag), hat jetzt Sarah Herrmann (keine Erfahrung). Emma Maier hatte keine Erfahrung mit Jonas Hoffmann, hat jetzt Hannah Schmidt (3 Tage Erfahrung). Tom Lehmann hatte Erfahrung mit Julian Richter (1 Tag), hat jetzt Jonas Hoffmann (keine Erfahrung). Leon Herrmann hatte Erfahrung mit Sarah Herrmann (3 Tage), hat jetzt Moritz Schneider (keine Erfahrung). Emily Herrmann hatte keine Erfahrung mit Lena Braun, hat jetzt Julian Richter (keine Erfahrung). Noah Meier hatte keine Erfahrung mit Moritz Schneider, hat jetzt Lena Braun (keine Erfahrung).",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Lukas Köhler hatte Erfahrung mit Hofmann-Schule (1 Tag), fährt jetzt zur Müller-Schule (11 Tage Erfahrung in den Daten, aber explizit nicht in 'schule_erfahrung' gelistet als Hauptfokus, jedoch niedriger Wert). Emma Maier bleibt an der Schmid-Schule (hohe Erfahrung). Tom Lehmann wechselt von Krüger-Schule zu Schmid-Schule (weniger spezifische Erfahrung). Leon Herrmann wechselt von Müller-Schule (3 Tage Erfahrung) zur Schmitt-Schule (keine explizite Erfahrung). Emily Herrmann wechselt von Herrmann-Schule zur Krüger-Schule. Noah Meier wechselt von Schmitt-Schule zur Herrmann-Schule.",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Die konkreten Fahrtzeiten sind nicht direkt angegeben, aber die Schulwechsel implizieren Änderungen. Da keine extrem langen Wege (>45 Min) offensichtlich sind oder hervorgehoben werden, ist dies sekundär.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 12007,
+        "output_tokens": 549,
+        "total_tokens": 12556
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 12128,
+        "output_tokens": 1424,
+        "total_tokens": 13552
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2556,
+        "output_tokens": 191,
+        "total_tokens": 2747
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/01_to_06.json"
+}

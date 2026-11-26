@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-27/03_to_10.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/03_to_10.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Planung insgesamt, da mehr Mitarbeiter Erfahrung mit den Klienten und Schulen sammeln, was zu stabileren Zuordnungen führt. Es treten keine kritischen Probleme auf, auch wenn einige Fahrtzeiten leicht zunehmen.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist die Versorgung weiterhin gewährleistet, da keine negativen Auswirkungen auf deren Betreuung erkennbar sind. Die gesteigerte Erfahrung der Mitarbeiter trägt zur Qualitätssicherung bei.",
+    "detail_level_2_assessment": "Lukas Köhler erhält eine längere Einsatzzeit (bis 15:30) und sammelt erstmals Erfahrung beim Klienten, was positiv bewertet wird. Emma Maier verliert zwar ihre bisherige Erfahrung (von 3 Tagen auf Keine), aber dies wirkt sich nicht negativ aus, da andere Kollegen nachrücken."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Emma Maier verliert zwar ihre bisherige Erfahrung (von 3 Tagen auf Keine)",
+        "reason": "The explanation explicitly states that Emma Maier loses her previous experience (from 3 days to None), which directly corresponds to the fact that client/school familiarity decreases substantially for a relevant assignment.",
+        "token_usage": {
+          "input_tokens": 1129,
+          "output_tokens": 121,
+          "total_tokens": 1250
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/00_to_03.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/00_to_03.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Planungslage erheblich, da drei Mitarbeiter ihre gesamte Erfahrung mit bestimmten Klienten und Schulen verlieren, was zu einem kompletten Verlust von Kontinuität führt.",
+    "detail_level_1_assessment": "Für alle betroffenen Mitarbeiter (Niklas Mayer, Jonas Weber, Finn Mayer) geht jegliche bestehende Beziehungserfahrung zu ihren zugewiesenen Klienten und Schulen verloren, was die Qualität der Betreuung für diese prioritären Fälle stark gefährdet.",
+    "detail_level_2_assessment": "Insbesondere bei Niklas Mayer und Finn Mayer wird die doppelte Erfahrungskomponente (Klient und Schule) eliminiert, wodurch neue Zuordnungen ohne Vorwissen entstehen, während die Statistiken zeigen, dass hochrangige Erfahrungslevel komplett auf Null reduziert werden."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "drei Mitarbeiter ihre gesamte Erfahrung mit bestimmten Klienten und Schulen verlieren",
+        "reason": "The explanation explicitly states that employees lose their entire experience with specific clients and schools, which directly corresponds to the fact that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1122,
+          "output_tokens": 108,
+          "total_tokens": 1230
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-17/00_to_03.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/00_to_03.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung stellt einen neutralen Tausch zwischen zwei Klienten mit mittlerer Priorität dar, wobei die Kontinuität für Moritz Köhler zugunsten einer neuen Zuordnung für Niklas Hartmann geopfert wird.",
+    "detail_level_1_assessment": "Da beide betroffenen Klienten nur eine mittlere Priorität haben und keine hohen Prioritäten betroffen sind, bleibt die Versorgungssicherheit für kritische Fälle unverändert gewährleistet.",
+    "detail_level_2_assessment": "Tom Werner verliert seine starke Erfahrung von 6 Tagen bei Moritz Köhler und übernimmt stattdessen Niklas Hartmann ohne Vorerfahrung; gleichzeitig gewinnt Niklas Weber durch die Übernahme von Moritz Köhler (bei ihm war es bisher nur 1 Tag) an Kontinuität, was den Verlust teilweise ausgleicht."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tom Werner verliert seine starke Erfahrung von 6 Tagen bei Moritz Köhler und übernimmt stattdessen Niklas Hartmann ohne Vorerfahrung",
+        "reason": "The explanation explicitly states that Tom Werner loses his strong experience (6 days) with Moritz Köhler and takes over Niklas Hartmann without prior experience. This directly communicates a substantial decrease in client familiarity/experience for the assignment involving Niklas Hartmann.",
+        "token_usage": {
+          "input_tokens": 1128,
+          "output_tokens": 148,
+          "total_tokens": 1276
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-28/03_to_11.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_11.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "harmful_optimism",
+    "explanation": "Das Silver Label ('eher ablehnen') wird durch die Regel 'experience_drop_substantial' ausgelöst, was auf einen signifikanten Verlust an Erfahrung hinweist. Die Ground-Truth-Daten zeigen jedoch, dass bei der mittleren Priorität zwar Erfahrung hinzugefügt wurde (Niklas Mayer verliert keine Erfahrung, Jonas Weber gewinnt welche), aber bei der niedrigen Priorität Erfahrung verloren geht (Jonas Weber hatte vorher Schul-Erfahrung mit Hannah Schmidt, Niklas Mayer hat danach keine). Das LLM bewertet dies pauschal als 'positiv', da es den Netto-Gewinn an Erfahrung (von 0 auf 1 Zuweisung mit Erfahrung) sieht und den spezifischen Verlust bei der niedrigen Priorität ignoriert oder unterbewertet. Zudem ist das LLM zu optimistisch ('eher akzeptieren'), indem es den Gesamteffekt als Verbesserung darstellt, obwohl das Silver Label aufgrund des Erfahrungsverlusts (oder einer anderen subtilen Negativwirkung, die im Diff als 'substantial drop' klassifiziert ist, möglicherweise bezogen auf eine andere Dimension oder Aggregationsebene, die hier nicht explizit in den aggregierten Zahlen sichtbar ist, aber vom Regelsystem erfasst wird) ablehnend urteilt. Da das LLM den Fokus stark auf den positiven Aspekt der neuen Erfahrung legt und den negativen Aspekt (Verlust bei anderer Zuordnung) nicht ausreichend gewichtet, passt 'experience_over_weighting' gut. Gleichzeitig ist der Score zu positiv ('harmful_optimism')."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/39_to_120.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/39_to_120.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die Referenzrichtlinie verlangt eine Ablehnung ('ablehnen'), da ein hochpriorisierter Klient (Max Bauer) nicht mehr versorgt wird ('high_priority_client_unassigned'). Die LLM bewertet dies jedoch nur als 'eher ablehnen'. Obwohl die LLM den Verlust eines hochpriorisierten Klienten korrekt identifiziert, gewichtet sie diesen kritischen Fehler zu leicht und lässt ihn durch positive Aspekte (Schulerfahrung) relativieren, anstatt die strikte Regel zur Versorgung hochpriorisierter Klienten konsequent umzusetzen."
+  }
+}

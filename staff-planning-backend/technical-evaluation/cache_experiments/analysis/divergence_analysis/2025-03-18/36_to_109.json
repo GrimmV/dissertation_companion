@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/36_to_109.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/36_to_109.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "count_level_misinterpretation",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' verlangt. Die LLM interpretiert fälschlicherweise, dass durch die Neuzuordnung von Felix Mayer zu Ben Bauer weiterhin ein hochprioritärer Klient versorgt wird und somit kein kritischer Deckungsverlust vorliegt. Sie übersieht dabei den Kontext, dass Max Bauer (der zweite hochpriorisierte Klient vorher) nun unversorgt bleibt oder nicht mehr im Plan enthalten ist, was einen direkten Verstoß gegen die höchste Prioritätsregel darstellt."
+  }
+}

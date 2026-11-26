@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/02_to_07.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Qualität der Zuordnungen durch gesteigerte Erfahrungswerte bei allen betroffenen Mitarbeitern, ohne kritische Negativeffekte zu verursachen.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ist die Versorgung weiterhin sichergestellt, da die Fahrtzeiten moderat bleiben und die Erfahrungswerte positiv steigen.",
+    "detail_level_2_assessment": "Obwohl die durchschnittliche Fahrtzeit für niedrige Prioritäten stark ansteigt (auf 19 Minuten), bleibt diese unter der kritischen Schwelle von 45 Minuten, sodass dies kein Hindernis darstellt.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 12:39",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 2 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Finn Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:39 -> nachher: 12:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 12:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit bei hohen Prioritäten: vorher: 11:30 -> nachher: 3:30, Durchschnittliche Fahrtzeit bei niedrigen Prioritäten: vorher: 2:00 -> nachher: 19:00",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Hohe Priorität (mit Erfahrung): vorher: 0 -> nachher: 2, Niedrige Priorität (mit Erfahrung): vorher: 0 -> nachher: 1",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Hohe Priorität (mit Erfahrung): vorher: 0 -> nachher: 2, Niedrige Priorität (durchschnittliche Erfahrung): vorher: 3 -> nachher: 1",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2235,
+        "output_tokens": 265,
+        "total_tokens": 2500
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1521,
+        "output_tokens": 429,
+        "total_tokens": 1950
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1478,
+        "output_tokens": 151,
+        "total_tokens": 1629
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/02_to_07.json"
+}

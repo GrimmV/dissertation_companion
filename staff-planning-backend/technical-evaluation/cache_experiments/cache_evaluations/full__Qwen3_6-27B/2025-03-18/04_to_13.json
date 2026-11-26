@@ -1,0 +1,78 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 13,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/04_to_13.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Erfahrungskompetenz für den betroffenen Klienten deutlich, was positiv ist. Der negative Effekt bezüglich der Zeitverfügbarkeit wird als vertretbar eingestuft, da keine kritischen Prioritätskonflikte bestehen.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ergeben sich keine negativen Auswirkungen, da Finn Zimmermann weiterhin seinen Dienstplan einhält und die Kernanforderungen erfüllt werden.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Finn Zimmermann steigt die Erfahrung mit dem Klienten von 2 auf 13 Tage, was die Qualität erhöht; gleichzeitig muss er nun früher gehen als der Klient verfügbar ist, was jedoch kein kritisches Problem darstellt.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:00 -> nachher: 13:09",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage -> nachher: 13 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 19 min -> nachher: 17 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "mit_erfahrung: vorher: 1 -> nachher: 0 (bei entferntem Eintrag), mit_erfahrung: vorher: 0 -> nachher: 1 (bei neuem Eintrag)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "mit_erfahrung: vorher: 1 -> nachher: 0 (bei entferntem Eintrag), mit_erfahrung: vorher: 0 -> nachher: 1 (bei neuem Eintrag)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "voller_zeitraum: vorher: 1 -> nachher: 0 (bei entferntem Eintrag), voller_zeitraum: vorher: 0 -> nachher: 1 (bei neuem Eintrag)",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2209,
+        "output_tokens": 261,
+        "total_tokens": 2470
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1281,
+        "output_tokens": 205,
+        "total_tokens": 1486
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1316,
+        "output_tokens": 177,
+        "total_tokens": 1493
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/04_to_13.json"
+}

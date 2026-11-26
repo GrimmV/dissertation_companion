@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-27/00_to_01.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/00_to_01.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Das Silver Label bewertet die Änderung als 'eher ablehnen', da ein signifikanter Verlust an Klientenerfahrung (experience_drop_substantial) vorliegt. Die LLM-Bewertung ('eher akzeptieren') ist zu positiv, weil sie diesen spezifischen negativen Effekt bei Emma Maier (Verlust von 3 Tagen Erfahrung mit einem Hochprioritäts-Klienten) als nicht kritisch abtut und stattdessen die positiven Effekte anderer Mitarbeiter (z.B. neue Erfahrungen bei Lukas Köhler oder Tom Lehmann) gewichtet. Dies entspricht einer Überbewertung der allgemeinen Erfahrungsgewinne gegenüber dem konkreten, regelbasierten Risiko des Erfahrungsverlusts."
+  }
+}

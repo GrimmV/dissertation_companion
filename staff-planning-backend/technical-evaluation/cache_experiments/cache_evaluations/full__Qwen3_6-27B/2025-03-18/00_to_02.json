@@ -1,0 +1,95 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/00_to_02.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Gesamtsituation, da Jakob Bauer nun ohne Vorerfahrung einem Klienten zugeordnet wird und seine Arbeitszeit verlängert wird, während das System insgesamt mehr unerfahrene Zuordnungen generiert.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten besteht das Risiko, dass die Qualität der Betreuung sinkt, da eine Zuordnung (Jakob Bauer) von erfahren auf keine Erfahrung wechselt, was bei wichtigen Fällen kritisch sein kann.",
+    "detail_level_2_assessment": "Die Zuordnung von Jakob Bauer ist am stärksten betroffen: Er verliert seine Vorerfahrung (von 1 Tag auf 0) und seine Endzeit verschiebt sich negativ von 12:30 auf 15:15 Uhr, was sowohl die Effizienz als auch die Passgenauigkeit mindert.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:00 -> nachher: 9:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:15 -> nachher: 12:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Jakob Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 15:15",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "mittlere Priorität: ohne_erfahrung: vorher: 0 -> nachher: 1, mit_erfahrung: vorher: 1 -> nachher: 0",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2234,
+        "output_tokens": 95,
+        "total_tokens": 2329
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1528,
+        "output_tokens": 431,
+        "total_tokens": 1959
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1334,
+        "output_tokens": 212,
+        "total_tokens": 1546
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/00_to_02.json"
+}

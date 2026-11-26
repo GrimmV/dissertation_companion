@@ -1,0 +1,174 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 12,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_12.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die personelle Passform durch erhöhte Erfahrungswerte und optimierte Fahrtzeiten ohne kritische negative Auswirkungen auf die Verfügbarkeit.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität bleiben die Termine innerhalb der Verfügbarkeiten; die gesteigerte Erfahrung bei mittel-priorisierten Zuordnungen stabilisiert die Qualität, während keine Überlastungen entstehen.",
+    "detail_level_2_assessment": "Besonders positiv ist die Zuordnung von Tim Maier, da hier sowohl Klient- als auch Schule-Erfahrung von null auf vier Tage steigt, was die Servicequalität signifikant erhöht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:00 -> nachher: 12:54",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 22 min -> nachher: 17 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Ben Schulz",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:00 -> nachher: 15:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 15 min -> nachher: 4 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Samuel Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:15 -> nachher: 12:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 2 Tage -> nachher: 2 Tage",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Tim Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 9:52 -> nachher: 13:00",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 4 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine -> nachher: 4 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lena Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:54 -> nachher: 15:00",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 1 min -> nachher: 11 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Leon Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:30 -> nachher: 9:52",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 1 Tage -> nachher: 1 Tage",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 15:15",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 2 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit (hoch): vorher: 10:45 -> nachher: 13:45, Durchschnittliche Fahrtzeit (mittel): vorher: 16:40 -> nachher: 11:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Mittel-Priorität durchschnittlich Erfahrung: vorher: 1 -> nachher: 2.5",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mittel-Priorität durchschnittlich Erfahrung: vorher: 1 -> nachher: 2",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2240,
+        "output_tokens": 225,
+        "total_tokens": 2465
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2025,
+        "output_tokens": 1026,
+        "total_tokens": 3051
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1867,
+        "output_tokens": 155,
+        "total_tokens": 2022
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/03_to_12.json"
+}

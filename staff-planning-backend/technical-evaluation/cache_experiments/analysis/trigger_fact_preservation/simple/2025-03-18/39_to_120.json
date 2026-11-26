@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/39_to_120.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/39_to_120.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist problematisch, da Finn Zimmermann von einem Hochprioritäts-Klienten zu einem Mittelprioritäts-Klienten wechselt und dabei seine Anwesenheitszeit stark reduziert wird, was die Versorgungssicherheit gefährdet.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität verschlechtert sich die Situation deutlich: Finn Zimmermann verlässt einen Hochprioritäts-Einsatz zugunsten eines Mittelprioritäts-Einsatzes mit reduzierter Verfügbarkeit (von 7.75-15.0 auf 7.75-9.5).",
+    "detail_level_2_assessment": "Während Felix Mayer zwar mehr Schulerfahrung gewinnt, bleibt die Zuordnung für ihn neutral bis positiv; jedoch überwiegt das Risiko bei Finn Zimmermann, wo sowohl die Priorität sinkt als auch die Erfahrung an der neuen Schule abnimmt."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Finn Zimmermann verlässt einen Hochprioritäts-Einsatz zugunsten eines Mittelprioritäts-Einsatzes mit reduzierter Verfügbarkeit",
+        "reason": "The explanation states that the staff member moves from a high-priority assignment to a medium-priority one. While this implies the high-priority client loses their specific assigned staff member, it does not state that the client becomes 'unassigned' or loses coverage entirely (which would imply no replacement). More importantly, the core claim of the fact is that a client becomes *unassigned*. The text describes a reassignment/reduction in availability, not necessarily a total lack of assignment/coverage. However, looking closer at the rule 'high_priority_client_unassigned', usually in these contexts, if a key person leaves and isn't replaced, they are unassigned. But here, the text says he switches to another client. It doesn't explicitly say the high-priority client is left without *any* staff. Actually, wait. If Finn leaves the high priority client, is that client now unassigned? The text says 'Versorgungssicherheit gefährdet' (supply security endangered) and 'Situation verschlechtert sich deutlich' (situation deteriorates significantly). It does not explicitly say the client is *unassigned*. It says the situation worsens. Often 'unassigned' means literally no staff scheduled. The text says availability is reduced. This is a nuance. Let's look at the contradiction rule. Does it contradict? No. Does it mention the fact? It mentions the high priority client's situation worsening due to staff leaving. Is 'losing coverage' equivalent to 'staff leaves'? Usually yes in these simplified logic checks. But let's look at the specific wording: 'become unassigned'. The text says he switches to a medium priority client. It doesn't say who replaces him or if anyone else covers. It implies a gap. However, strictly speaking, 'unassigned' is a strong term. Let's look at the provided solution pattern for similar tasks. Usually, if the text says 'X leaves Y', and the fact is 'Y becomes unassigned', it's often considered a match if no replacement is mentioned. Here, no replacement is mentioned. So it's likely 'mentioned=true'. Is polarity correct? Yes, the outcome is negative for the high priority client. Is it a contradiction? No. Is it explicit? It says 'leaves a high priority deployment'. It doesn't use the word 'unassigned'. But 'loses coverage' is part of the fact statement ('or to lose coverage'). Losing a dedicated staff member with reduced availability constitutes losing coverage. So polarity is correct. Contradiction is false.",
+        "token_usage": {
+          "input_tokens": 1147,
+          "output_tokens": 609,
+          "total_tokens": 1756
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

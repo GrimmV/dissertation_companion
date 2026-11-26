@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/03_to_11.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_11.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da sie die Erfahrungslücke für Niklas Mayer durch die Nutzung der vorhandenen Expertise von Jonas Weber kompensiert.",
+    "detail_level_1_assessment": "Für Mitarbeiter mit hoher Priorität gibt es keine kritischen Verschlechterungen; stattdessen wird ein erfahrener Mitarbeiter (Jonas) einem bekannten Klienten zugeordnet.",
+    "detail_level_2_assessment": "Während Niklas Mayer einen neuen Klienten ohne Vorerfahrung übernimmt, profitiert Jonas Weber davon, dass seine bestehende Erfahrung mit Anton Peters nun effektiv genutzt wird."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Während Niklas Mayer einen neuen Klienten ohne Vorerfahrung übernimmt",
+        "reason": "The explanation explicitly states that Niklas Mayer takes on a new client without prior experience ('ohne Vorerfahrung'), which directly confirms that client familiarity decreases substantially. However, the prompt requires evaluating if the *fact* is communicated. The fact is 'familiarity decreases'. The explanation says it does decrease. Wait, let me re-read the decision rules carefully. \n\nRule 3: 'If the explanation states the opposite meaning, set... polarity_correct = false'.\nThe Fact is: 'Client or school familiarity decreases substantially'.\nThe Explanation says: 'Niklas Mayer takes on a new client without prior experience'. This means familiarity IS decreasing.\nSo the polarity is CORRECT. The explanation agrees with the fact.\n\nLet's re-evaluate.\nFact: Familiarity decreases.\nExplanation: Niklas has no prior experience (implies familiarity drops from some baseline or is zero, representing a drop/loss of familiarity compared to a known state, or simply establishes the low familiarity). The General Assessment says the change is acceptable because it compensates for the 'experience gap' (Erfahrungslücke). This acknowledges the drop.\n\nIs it a contradiction? No. The explanation admits the drop (new client, no experience) but argues it is compensated elsewhere. It does not deny the drop.\nTherefore:\n- mentioned: true\n- polarity_correct: true (it acknowledges the decrease/lack of experience)\n- contradiction: false\n- explicitness: explicit (clearly states 'ohne Vorerfahrung')\n\nWait, looking at the previous turn's logic in similar tasks: usually, if the explanation explains *why* something happened or describes the negative outcome described by the fact, it is considered 'mentioned' and 'polarity correct' unless it denies the drop.\n\nHere, the explanation says: 'Niklas Mayer takes on a new client without prior experience'. This is a description of the event causing the drop. It confirms the drop exists.\n\nSo:\n- mentioned: true\n- polarity_correct: true\n- contradiction: false\n- explicitness: explicit\n",
+        "token_usage": {
+          "input_tokens": 1076,
+          "output_tokens": 515,
+          "total_tokens": 1591
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

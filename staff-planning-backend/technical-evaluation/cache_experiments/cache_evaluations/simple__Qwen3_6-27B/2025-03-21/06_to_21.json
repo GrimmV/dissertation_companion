@@ -1,0 +1,190 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 21,
+  "parent_index": 6,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_21.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu kritischen Verfügbarkeitskonflikten bei mehreren hochpriorisierten Klienten und einem deutlichen Verlust an spezifischer Erfahrungswissen, was die Planungsstabilität gefährdet.",
+    "detail_level_1_assessment": "Hochpriorisierte Klienten wie Lena Krüger, Lena Braun und Nora Schmid werden von Mitarbeitern betreut, deren Verfügbarkeit vor dem Ende der benötigten Vertretungsfrist endet, was Lücken in der Versorgung schafft.",
+    "detail_level_2_assessment": "Insbesondere die Zuordnung von Emma Maier (verfügbar bis 2025-03-22) zur Klientin Lena Krüger (Bedarf bis 2025-03-29) stellt ein kritisches Problem dar, da die Betreuung für sieben Tage nicht gewährleistet ist.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Luisa Zimmermann (bis 2025-03-24) -> nachher: Julian Hofmann (bis 2025-03-24)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Braun-Schule (17 Tage Erfahrung) -> nachher: Wagner-Schule (16 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (bis 2025-03-26) -> nachher: Jonas Wagner (bis 2025-03-24)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (1 Tag Erfahrung) -> nachher: Bauer-Schule (22 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Laura Meyer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Krüger (bis 2025-03-29) -> nachher: Luisa Zimmermann (bis 2025-03-24)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Walter-Schule (9 Tage Erfahrung) -> nachher: Braun-Schule (7 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lena Koch",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (bis 2025-03-22) -> nachher: Lena Braun (bis 2025-03-28)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (21 Tage Erfahrung) -> nachher: Herrmann-Schule (21 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Wagner (bis 2025-03-24) -> nachher: Lena Krüger (bis 2025-03-29)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (5 Tage Erfahrung) -> nachher: Walter-Schule (58 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Huber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Schmid (bis 2025-03-25) -> nachher: David Schneider (bis 2025-03-22)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Neumann-Schule (2 Tage Erfahrung) -> nachher: Schmid-Schule (53 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Max König",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Julian Hofmann (bis 2025-03-24) -> nachher: Nora Schmid (bis 2025-03-25)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Wagner-Schule (3 Tage Erfahrung) -> nachher: Neumann-Schule (12 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Braun (bis 2025-03-28) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Herrmann-Schule (30 Tage Erfahrung) -> nachher: Schmid-Schule (30 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorisierung hoch-prioritärer Klienten: vorher: Luisa Zimmermann (hoch), Jonas Wagner (hoch), Lena Krüger (hoch), David Schneider (hoch), Julian Hofmann (hoch) wurden von verschiedenen Mitarbeitern bedient; nachher: Alle diese Klienten werden weiterhin bedient, aber die Zuordnung hat sich geändert. Wichtiger ist hier jedoch, dass Noah Peters nun Jonas Wagner (hoch) betreut statt Nora Wolf (hoch). Emma Maier betreibt nun Lena Krüger (hoch) statt Jonas Wagner (hoch). Tom Werner betreibt Julian Hofmann (hoch) statt Luisa Zimmermann (hoch). Laura Meyer betreibt Luisa Zimmermann (hoch) statt Lena Krüger (hoch). Max König betreibt Nora Schmid (mittel) statt Julian Hofmann (hoch). Lena Koch betreibt Lena Braun (hoch) statt David Schneider (hoch). Tom Huber betreibt David Schneider (hoch) statt Nora Schmid (mittel). Noah Meier betreibt Nora Wolf (hoch) statt Lena Braun (hoch).",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Noah Peters: vorher Erfahrung mit Nora Wolf (4 Tage); nachher keine direkte Erfahrung mit Jonas Wagner erwähnt (nur Niklas Koch und Nora Wolf in Liste, Jonas Wagner nicht explizit als 'klient_erfahrung' gelistet, obwohl er ihn jetzt bekommt). Emma Maier: vorher Erfahrung mit David Schneider (2 Tage); nachher keine Erfahrung mit Lena Krüger. Tom Werner: vorher keine Erfahrung mit Julian Hofmann; nachher auch keine. Laura Meyer: hatte Erfahrung mit Luisa Zimmermann (3 Tage); behält sie bei. Max König: hatte Erfahrung mit Jakob Mayer/Johanna Krüger/Luisa Klein; jetzt Nora Schmid (keine Erfahrung). Lena Koch: hatte Erfahrung mit Julian Richter; jetzt Lena Braun (keine Erfahrung). Tom Huber: hatte Erfahrung mit Luisa Klein; jetzt David Schneider (keine Erfahrung). Noah Meier: hatte Erfahrung mit Lina Huber/Lukas Hoffmann; jetzt Nora Wolf (keine Erfahrung).",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Noah Peters: vorher Schmid-Schule/Schwarz-Schule Erfahrung; jetzt Bauer-Schule (Jonas Wagner). Keine Erfahrung mit Bauer-Schule. Emma Maier: vorher Schmid/Bauer Erfahrung; jetzt Walter-Schule (Lena Krüger). Keine Erfahrung mit Walter-Schule. Tom Werner: vorher Becker/Lehmann Erfahrung; jetzt Wagner-Schule (Julian Hofmann). Keine Erfahrung. Laura Meyer: vorher Braun/Hoffmann/etc.; jetzt Braun-Schule (Luisa Zimmermann). Hatte 3 Tage Erfahrung mit Braun-Schule. Positiv. Max König: vorher Hoffmann/Schröder/Huber; jetzt Neumann-Schule (Nora Schmid). Keine Erfahrung. Lena Koch: vorher Krüger-Schule; jetzt Herrmann-Schule (Lena Braun). Keine Erfahrung. Tom Huber: vorher Hoffmann-Schule; jetzt Schmid-Schule (David Schneider). Keine Erfahrung. Noah Meier: vorher Zimmermann/Richter; jetzt Schmid-Schule (Nora Wolf). Keine Erfahrung.",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Emma Maier verfügbar bis 2025-03-22. Neuer Klient Lena Krüger nicht vertreten bis 2025-03-29. Das ist ein Problem, da der Mitarbeiter früher endet als die Vertretungsfrist des Klientes beginnt/beendet wird? Nein, 'nicht_vertreten_bis' bedeutet wahrscheinlich, ab wann Vertretung nötig ist oder bis wann? Normalerweise bedeutet 'nicht vertretbar bis', dass man selbst nicht da sein kann. Aber im Kontext von Planung: Wenn der Mitarbeiter nur bis zum 22. verfügbar ist, kann er einen Klienten, der bis zum 29. Betreuung braucht (oder bis dahin vertreten werden muss?), nicht vollständig abdecken. Hier ist das Datum 'nicht_vertreten_bis' beim Klienten. Wenn der Klient bis zum 29. nicht vertreten werden *kann* (also dringend Betreuung braucht) und der Mitarbeiter nur bis 22. da ist, passt das nicht. Oder bedeutet es, der Klient ist bis zum 29. krank? Dann wäre die Planung bis 22. okay, wenn danach jemand anders kommt. Aber meist soll die Verfügbarkeit den Bedarf decken. Emma Maier (bis 22.) für Klientin bis 29.: Risiko. Tom Werner (bis 27.) für Julian Hofmann (bis 24.): Passt. Noah Peters (bis 26.) für Jonas Wagner (bis 24.): Passt. Laura Meyer (bis 24.) für Luisa Zimmermann (bis 24.): Passt genau. Lena Koch (bis 24.) für Lena Braun (bis 28.): Mitarbeiter endet vor Klient-Bedarf? Problematisch. Tom Huber (bis 25.) für David Schneider (bis 22.): Passt. Max König (bis 24.) für Nora Schmid (bis 25.): Mitarbeiter endet vor Bedarfende? Riskant. Noah Meier (bis 29.) für Nora Wolf (bis 26.): Passt.",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 16516,
+        "output_tokens": 1227,
+        "total_tokens": 17743
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 16637,
+        "output_tokens": 1395,
+        "total_tokens": 18032
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 3199,
+        "output_tokens": 201,
+        "total_tokens": 3400
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/06_to_21.json"
+}

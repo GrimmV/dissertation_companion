@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 13,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/04_to_13.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einem klaren Verlust an Erfahrungswerten für beide betroffenen Mitarbeiter ohne kompensierenden Vorteil bei der Klientenpriorität.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten verschlechtert sich die Passgenauigkeit deutlich, da sowohl Tom Werner als auch Tom Hoffmann ihre bestehende Erfahrung mit den jeweiligen Schulen verlieren und neu zugewiesen werden.",
+    "detail_level_2_assessment": "Insbesondere bei Tom Werner geht die wertvolle Vorerfahrung von 12 Tagen an der Lehmann-Schule komplett verloren, was das Risiko für einen reibungslosen Ablauf erhöht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Tom Mayer (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (12 Tage Erfahrung) -> nachher: Mayer-Schule (0) (keine explizite Erfahrungsangabe in der Liste, aber Schule wechselt)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Tom Mayer (bis 2025-03-26) -> nachher: Moritz Köhler (bis 2025-03-27)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Mayer-Schule (0) (4 Tage Erfahrung) -> nachher: Lehmann-Schule (neue Schule für ihn)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner -> Moritz Köhler: vorher: 6 Tage -> nachher: 0 Tage; Tom Hoffmann -> Tom Mayer: vorher: 4 Tage -> nachher: 0 Tage",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner -> Lehmann-Schule: vorher: 12 Tage -> nachher: 0 Tage; Tom Hoffmann -> Braun-Schule/Mayer-Schule(0): vorher: ja -> nachher: nein (für den neuen Klienten)",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4839,
+        "output_tokens": 227,
+        "total_tokens": 5066
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4960,
+        "output_tokens": 384,
+        "total_tokens": 5344
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1434,
+        "output_tokens": 156,
+        "total_tokens": 1590
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/04_to_13.json"
+}

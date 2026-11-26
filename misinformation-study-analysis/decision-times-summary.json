@@ -1,0 +1,9 @@
+{
+  "n": 14,
+  "mean_paired_difference_s": -51.17510714285714,
+  "standard_error_s": 27.848564388353108,
+  "ci95_low_s": -111.33827277489155,
+  "ci95_high_s": 8.98805848917727,
+  "ci_method": "Two-sided Student-t interval on paired differences, df=13",
+  "subtraction": "Advisor median minus Dashboard median"
+}

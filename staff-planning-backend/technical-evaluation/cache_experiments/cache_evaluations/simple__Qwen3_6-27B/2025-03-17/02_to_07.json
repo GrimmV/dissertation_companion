@@ -1,0 +1,73 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/02_to_07.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Planung durch eine positive Anpassung der Erfahrungswerte ohne negative Auswirkungen auf andere Kriterien.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergeben sich keine Verschlechterungen, da die Fahrtzeiten neutral bleiben und die Prioritätsversorgung nicht beeinträchtigt wird.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Tom Werner führt der Wechsel zu Tom Herrmann zu einer positiven Steigerung der Erfahrung (von keiner auf einen Tag), was die Passgenauigkeit erhöht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Charlotte Zimmermann -> nachher: Tom Herrmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Becker-Schule (Charlotte Zimmermann) -> nachher: Becker-Schule (Tom Herrmann)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Charlotte Zimmermann -> nachher: 1 Tag Erfahrung mit Tom Herrmann",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2653,
+        "output_tokens": 93,
+        "total_tokens": 2746
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2774,
+        "output_tokens": 213,
+        "total_tokens": 2987
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1169,
+        "output_tokens": 135,
+        "total_tokens": 1304
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/02_to_07.json"
+}

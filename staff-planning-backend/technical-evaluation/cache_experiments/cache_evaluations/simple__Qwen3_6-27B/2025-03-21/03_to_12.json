@@ -1,0 +1,185 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 12,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/03_to_12.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Planung für mehrere Mitarbeiter, da sie mit neuen Schulen oder Klienten ohne vorherige Erfahrung konfrontiert werden, was das Risiko erhöht.",
+    "detail_level_1_assessment": "Mitarbeiter wie Tom Werner und Laura Meyer erhalten Zuordnungen zu Schulen oder Klienten, bei denen sie keine spezifische Vorerfahrung haben, obwohl Alternativen mit bestehender Erfahrung verfügbar waren.",
+    "detail_level_2_assessment": "Insbesondere die Zuweisung von Tom Werner zur Braun-Schule ist problematisch, da er dort keinerlei dokumentierte Erfahrung hat, während zuvor eine etablierte Verbindung bestand.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Julian Hofmann (bis 2025-03-24) -> nachher: Luisa Zimmermann (bis 2025-03-24)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Wagner-Schule (16 Tage Erfahrung impliziert durch Zuteilung, aber explizit nur Becker/Lehmann in Liste) -> nachher: Braun-Schule (17 Tage Erfahrung im Profil, aber keine spezifische Erfahrungsliste Eintragung für Braun-Schule in klient_erfahrung/schule_erfahrung Array? Nein, schule_erfahrung hat nur Becker und Lehmann. Also neue Schule.)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Wagner (bis 2025-03-24) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Jonas Wagner -> nachher: 4 Tage Erfahrung mit Nora Wolf",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Laura Meyer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Luisa Zimmermann (bis 2025-03-24) -> nachher: Lena Krüger (bis 2025-03-29)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Braun-Schule (3 Tage Erfahrung) -> nachher: Walter-Schule (keine explizite Erfahrung in schule_erfahrung, Wert 9 in Schulen-Dict)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Lena Koch",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Braun (bis 2025-03-28) -> nachher: David Schneider (bis 2025-03-22)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Herrmann-Schule (21 Punkte in Dict, keine Erfahrungsliste) -> nachher: Schmid-Schule (21 Punkte in Dict, keine Erfahrungsliste)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Krüger (bis 2025-03-29) -> nachher: Jonas Wagner (bis 2025-03-24)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Walter-Schule (58 Punkte, keine Erfahrungsliste) -> nachher: Bauer-Schule (2 Tage Erfahrung in schule_erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tom Huber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (bis 2025-03-22) -> nachher: Nora Schmid (bis 2025-03-25)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit David Schneider -> nachher: Keine Erfahrung mit Nora Schmid",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Max König",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Schmid (bis 2025-03-25) -> nachher: Julian Hofmann (bis 2025-03-24)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Neumann-Schule (12 Punkte) -> nachher: Wagner-Schule (3 Punkte)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (bis 2025-03-26) -> nachher: Lena Braun (bis 2025-03-28)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (30 Punkte) -> nachher: Herrmann-Schule (30 Punkte)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 16516,
+        "output_tokens": 128,
+        "total_tokens": 16644
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 16637,
+        "output_tokens": 1477,
+        "total_tokens": 18114
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2195,
+        "output_tokens": 158,
+        "total_tokens": 2353
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/03_to_12.json"
+}

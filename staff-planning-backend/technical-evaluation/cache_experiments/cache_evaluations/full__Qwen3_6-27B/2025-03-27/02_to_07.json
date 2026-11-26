@@ -1,0 +1,100 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/02_to_07.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Effizienz durch reduzierte Fahrtzeiten und erhöht die Erfahrungswerte bei Lukas Köhler, während Emma Maier zwar ihre spezifische Klientenerfahrung verliert, aber keine hohen Prioritätsklienten betroffen sind.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten gibt es keine negativen Auswirkungen, da weder neue Zuordnungen ohne Erfahrung noch kritische Zeitüberschreitungen entstehen; die Stabilität bleibt gewahrt.",
+    "detail_level_2_assessment": "Emma Maier verliert ihre bisherige Erfahrung mit dem Klienten (von 3 auf 0 Tage), was eine negative Einzelzuordnung darstellt, jedoch wird dies durch die positiven Effekte bei den anderen Mitarbeitern kompensiert.",
+    "änderungen": [
+      {
+        "ma": "Lukas Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:30 -> nachher: 15:30",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 17 min -> nachher: 2 min",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: 1 Tage",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 3 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:45 -> nachher: 13:45",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit: vorher: 9:00 -> nachher: 10:00, Maximale Fahrtzeit: vorher: 17:00 -> nachher: 18:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Anzahl Mitarbeiter ohne Erfahrung (hohe Priorität): vorher: 0 -> nachher: 0, Durchschnittliche Erfahrung (niedrige Priorität): vorher: 11 -> nachher: 1",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2235,
+        "output_tokens": 184,
+        "total_tokens": 2419
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1537,
+        "output_tokens": 427,
+        "total_tokens": 1964
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1408,
+        "output_tokens": 183,
+        "total_tokens": 1591
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/02_to_07.json"
+}

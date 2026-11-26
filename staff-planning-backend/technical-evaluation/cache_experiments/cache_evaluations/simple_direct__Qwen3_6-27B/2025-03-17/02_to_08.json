@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/02_to_08.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da keine Klienten mit hoher Priorität betroffen sind und alle Zuordnungen zeitlich sowie qualifikatorisch passen. Es entstehen jedoch neue Zuordnungen ohne vorherige gemeinsame Erfahrung zwischen Mitarbeiter und Klient.",
+    "detail_level_1_assessment": "Keine Klienten mit hoher Priorität werden durch diese Rotation beeinflusst; die Versorgungssicherheit bleibt für prioritäre Fälle gewahrt.",
+    "detail_level_2_assessment": "Tom Werner übernimmt Moritz Köhler (bekannte Beziehung), aber Niklas Weber wird neu zu Niklas Hartmann und Emily Neumann zu Nora Schmid zugeordnet, wobei hier keine Vorerfahrung besteht, was das Risiko leicht erhöht.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 8201,
+        "output_tokens": 170,
+        "total_tokens": 8371
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/02_to_08.json"
+}

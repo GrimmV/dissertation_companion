@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/04_to_13.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/04_to_13.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einem klaren Verlust an Erfahrungswerten für beide betroffenen Mitarbeiter ohne kompensierenden Vorteil bei der Klientenpriorität.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten verschlechtert sich die Passgenauigkeit deutlich, da sowohl Tom Werner als auch Tom Hoffmann ihre bestehende Erfahrung mit den jeweiligen Schulen verlieren und neu zugewiesen werden.",
+    "detail_level_2_assessment": "Insbesondere bei Tom Werner geht die wertvolle Vorerfahrung von 12 Tagen an der Lehmann-Schule komplett verloren, was das Risiko für einen reibungslosen Ablauf erhöht."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Verlust an Erfahrungswerten",
+        "reason": "The explanation explicitly states a 'clear loss of experience values' (Verlust an Erfahrungswerten) and details that existing experience is lost ('Vorerfahrung ... komplett verloren'), which directly matches the semantic meaning of the fact regarding a substantial decrease in client/school familiarity.",
+        "token_usage": {
+          "input_tokens": 1086,
+          "output_tokens": 125,
+          "total_tokens": 1211
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,110 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/02_to_09.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Netto-Verschlechterung, da zwei Mitarbeiter negative Auswirkungen bei der Schule-Erfahrung erleiden, während nur eine positive Auswirkung kompensiert wird.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten bleibt die Versorgung stabil, da die Klientenerfahrung neutral bleibt und keine kritischen Verfügbarkeitslücken entstehen.",
+    "detail_level_2_assessment": "Tom Werner verliert durch den Wechsel zur Köhler-Schule (0) jegliche Vorerfahrung, was ein deutlicher Nachteil gegenüber der vorherigen Zuordnung ist.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Charlotte Zimmermann -> nachher: Niklas Hartmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Becker-Schule -> nachher: Köhler-Schule (0)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Nora Schmid -> nachher: Sarah Herrmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Neumann-Schule -> nachher: Müller-Schule",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emily Neumann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Niklas Hartmann -> nachher: Nora Schmid",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (0) -> nachher: Neumann-Schule",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 6336,
+        "output_tokens": 165,
+        "total_tokens": 6501
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 6457,
+        "output_tokens": 438,
+        "total_tokens": 6895
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1376,
+        "output_tokens": 151,
+        "total_tokens": 1527
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/02_to_09.json"
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-17/00_to_01.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/00_to_01.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten weiterhin bedient werden und keine hohen Prioritäten gefährdet sind. Es entstehen jedoch leichte Nachteile bei der Kontinuität und Schulbindung für einige Zuordnungen.",
+    "detail_level_1_assessment": "Keine Klienten mit hoher Priorität sind betroffen; die mittlere Priorität bleibt erhalten. Die Verfügbarkeit der Mitarbeiter deckt die Anforderungen der neuen Zuordnungen vollständig ab.",
+    "detail_level_2_assessment": "Tom Werner wechselt von Moritz Köhler (hohe Erfahrung) zu Tom Herrmann (niedrige Priorität), was einen Verlust an spezifischer Klientenerfahrung bedeutet. Marie Schröder verliert ihre direkte Bindung zur Müller-Schule zugunsten der Neumann-Schule, wo sie bereits Erfahrung hat, aber weniger stark repräsentiert war."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tom Werner wechselt von Moritz Köhler (hohe Erfahrung) zu Tom Herrmann (niedrige Priorität), was einen Verlust an spezifischer Klientenerfahrung bedeutet.",
+        "reason": "The explanation explicitly states that a specific assignment results in a 'loss of specific client experience' (Verlust an spezifischer Klientenerfahrung), which directly corresponds to the fact that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1131,
+          "output_tokens": 141,
+          "total_tokens": 1272
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

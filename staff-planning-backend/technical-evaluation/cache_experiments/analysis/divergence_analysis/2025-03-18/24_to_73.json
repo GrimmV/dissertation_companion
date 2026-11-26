@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/24_to_73.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/24_to_73.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "critical_omission",
+    "explanation": "Das Silver Label 'ablehnen' wird durch die Regel 'high_priority_client_unassigned' ausgelöst, da in den Diff-Daten zwei hochpriorisierte Klienten entfernt wurden (entfernt: hoch=2), während nur einer hinzugefügt wurde (hinzugefügt: hoch=1). Dies bedeutet, dass ein hochpriorisierter Klient nicht mehr bedient wird. Die LLM bewertet dies jedoch mit 'eher ablehnen', was zu positiv ist. Sie erkennt zwar den Rückgang der Hochprioritätsfälle ('weniger dieser wichtigen Fälle bedient'), klassifiziert diesen kritischen Deckungsverlust aber nicht als Ablehnungsgrund, sondern gewichtet ihn gegen positive Aspekte wie Erfahrungsgewinn ab. Der spezifische Grund für die Ablehnung (ein unversorgter Hochprioritätsklient) wird in der Begründung nicht explizit als solcher benannt, sondern allgemein als 'Reduktion der abgedeckten Hochprioritätsfälle' beschrieben."
+  }
+}

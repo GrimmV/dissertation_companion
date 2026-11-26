@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/63_to_192.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/63_to_192.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist problematisch, da Finn Zimmermann von einem hochpriorisierten Klienten zu einem mit mittlerer Priorität wechselt, während seine Schulerfahrung abnimmt. Zwar profitiert Felix Mayer durch den Wechsel zu Ben Bauer und der Bauer-Schule, dies kompensiert den Verlust bei Finn jedoch nicht vollständig.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten verschlechtert sich die Situation für Finn Zimmermann deutlich, da er einen hohen auf einen mittleren Prioritätsklienten umsteigt und gleichzeitig weniger Erfahrung an der neuen Schule hat. Bei Felix Mayer bleibt die hohe Priorität erhalten, was positiv ist, aber die Reduktion seiner Schulerfahrung ist ein negativer Aspekt.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist die Zuordnung von Finn Zimmermann: Er verliert die Betreuung des hochpriorisierten Ben Bauer zugunsten von Anna Bauer (mittlere Priorität) und wechselt zur Schwarz-Schule mit geringerer Erfahrung (2 Tage vs. 4 Tage). Dies stellt eine deutliche Verschlechterung bezüglich der wichtigsten Kriterien (Priorität und Erfahrung) dar."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Finn Zimmermann von einem hochpriorisierten Klienten zu einem mit mittlerer Priorität wechselt",
+        "reason": "The explanation states that the planner switches from a high-priority client to a medium-priority one. This implies the high-priority client is reassigned to someone else (or remains assigned), not that they become unassigned or lose coverage entirely. The fact requires the client to become unassigned/lose coverage, which is contradicted by the description of a switch to another planner.",
+        "token_usage": {
+          "input_tokens": 1204,
+          "output_tokens": 163,
+          "total_tokens": 1367
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

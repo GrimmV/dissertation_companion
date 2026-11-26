@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-21/01_to_04.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/01_to_04.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Das LLM bewertet die Änderung mit 'ablehnen', während das Silver Label 'eher ablehnen' lautet. Die Abweichung entsteht, weil das LLM den Verlust der Erfahrung (von 6 auf 0 Tage) überproportional gewichtet ('Erfahrung ... ist eine sehr wichtige Eigenschaft'), obwohl die Referenzrichtlinie betont, dass vor allem zählt, OB sich Mitarbeiter und Klient kennen (hier ja/nein), nicht wie oft. Zudem ignoriert das LLM implizit, dass der verlorene Klient nur 'mittlere' Priorität hatte und durch einen 'niedrigen' ersetzt wurde, was die Dringlichkeit des Erfahrungsverlusts relativieren sollte."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-26/02_to_09.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/02_to_09.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Die LLM bewertet die Änderung als 'eher ablehnen', weil sie den Verlust von Erfahrungswerten (insbesondere bei Tim Maier und Ben Schulz) überbewertet, obwohl die Referenzrichtlinie festlegt, dass vor allem die Bekanntschaft zwischen Mitarbeiter und Klient zählt und nicht die Häufigkeit der Zusammenarbeit. Zudem ignoriert die LLM, dass alle hochpriorisierten Klienten weiterhin versorgt werden und keine kritischen Deckungsprobleme bestehen, was laut Richtlinie für 'eher akzeptieren' spricht."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/03_to_12.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/03_to_12.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist problematisch, da ein Klient mit hoher Priorität (Ben Bauer) von einem Mitarbeiter übernommen wird, während ein anderer hochpriorisierter Klient (Max Bauer) zwar ebenfalls bedient wird, aber die Zuordnung für Finn Zimmermann sich verschlechtert.",
+    "detail_level_1_assessment": "Finn Zimmermann wechselt von einem Hochprioritäts-Klienten (Ben Bauer) zu einem Mittelprioritäts-Klienten (Anna Bauer), was eine deutliche Verschlechterung der Prioritätsabdeckung darstellt. Felix Mayer bleibt bei einer Hochprioritäts-Zuweisung (Ben Bauer), was positiv ist, kann den Verlust bei Finn jedoch nicht kompensieren.",
+    "detail_level_2_assessment": "Die kritischste Auswirkung liegt bei Finn Zimmermann: Er verliert die Betreuung eines Hochprioritäts-Klienten zugunsten eines Niedriger-priorisierten. Obwohl er mehr Schulerfahrung gewinnt (Schwarz-Schule vs. Bauer-Schule), wiegt der Verlust an Prioritätsabdeckung schwerer als der Gewinn an Erfahrung, besonders da keine neue Beziehung zum neuen Klienten besteht."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "ein Klient mit hoher Priorität (Ben Bauer) von einem Mitarbeiter übernommen wird",
+        "reason": "The explanation states that a high-priority client (Ben Bauer) is taken over by an employee, implying they remain assigned. This contradicts the required fact that a high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1196,
+          "output_tokens": 122,
+          "total_tokens": 1318
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

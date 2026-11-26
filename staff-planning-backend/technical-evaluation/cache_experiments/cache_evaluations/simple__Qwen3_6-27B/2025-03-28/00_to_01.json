@@ -1,0 +1,94 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 1,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/00_to_01.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Schul-Erfahrungswerte und bricht die Kontinuität bei Niklas Mayer, was gegen das Prinzip der bestehenden Beziehungen verstößt.",
+    "detail_level_1_assessment": "Obwohl Sophie Meyer (hohe Priorität) nun Finn Mayer zugewiesen wird, verliert Niklas Mayer seine etablierte Beziehung zur Schmitz-Schule und erhält einen Klienten mit niedrigerer Priorität, was suboptimal ist.",
+    "detail_level_2_assessment": "Niklas Mayer wechselt von der Schmitz-Schule (5 Tage Erfahrung) zur Schmid-Schule (7 Tage), wobei jedoch die spezifische Klientenzuweisung von Sophie Meyer (hoch) auf Hannah Schmidt (niedrig) fällt und damit die Prioritätsbedingung indirekt negativ beeinflusst wird.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sophie Meyer (Priorität hoch) -> nachher: Hannah Schmidt (Priorität niedrig)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmitz-Schule (5 Tage Erfahrung) -> nachher: Schmid-Schule (7 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Finn Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Hannah Schmidt (Priorität niedrig) -> nachher: Sophie Meyer (Priorität hoch)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Hannah Schmidt (1 Tag Erfahrung) -> nachher: Sophie Meyer (0 Tage Erfahrung)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (19 Tage Erfahrung) -> nachher: Schmitz-Schule (16 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung: vorher: Sophie Meyer (hoch) -> nachher: Hannah Schmidt (niedrig); Zuweisung: vorher: Hannah Schmidt (niedrig) -> nachher: Sophie Meyer (hoch)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Niklas Mayer mit Sophie Meyer: vorher: 2 Tage -> nachher: 0 Tage; Finn Mayer mit Sophie Meyer: vorher: 0 Tage -> nachher: 1 Tag (neu)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Niklas Mayer an Schmitz-Schule: vorher: 2 Tage -> nachher: 0 Tage; Finn Mayer an Schmid-Schule: vorher: 1 Tag -> nachher: 0 Tage",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4344,
+        "output_tokens": 262,
+        "total_tokens": 4606
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4465,
+        "output_tokens": 383,
+        "total_tokens": 4848
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1456,
+        "output_tokens": 206,
+        "total_tokens": 1662
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/00_to_01.json"
+}

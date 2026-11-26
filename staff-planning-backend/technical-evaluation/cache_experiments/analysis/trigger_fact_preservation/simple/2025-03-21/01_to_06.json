@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/01_to_06.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Gesamtplanung deutlich, da mehrere Mitarbeiter ihre Erfahrungswerte verlieren und Laura Meyer einen kritischen Qualitätsverlust erleidet.",
+    "detail_level_1_assessment": "Obwohl einige Zuordnungen neutral oder positiv sind, leiden Tom Werner und Laura Meyer unter dem Verlust etablierter Erfahrungen mit Klienten und Schulen, was bei hoher Priorität problematisch ist.",
+    "detail_level_2_assessment": "Laura Meyers Wechsel von Luisa Zimmermann (bekannte Schule/Klient) zu Lena Krüger (neue Schule/kein Kontakt) stellt den gravierendsten Nachteil dar, da hier sowohl die schulische als auch die klientenspezifische Kontinuität komplett verloren geht."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Laura Meyers Wechsel ... zu Lena Krüger (neue Schule/kein Kontakt) stellt den gravierendsten Nachteil dar, da hier sowohl die schulische als auch die klientenspezifische Kontinuität komplett verloren geht.",
+        "reason": "The explanation explicitly states that for Laura Meyer, both school and client continuity are completely lost ('komplett verloren geht'), which directly corresponds to a substantial decrease in familiarity.",
+        "token_usage": {
+          "input_tokens": 1103,
+          "output_tokens": 146,
+          "total_tokens": 1249
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

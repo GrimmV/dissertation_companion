@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/02_to_09.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "high_priority_früher_goes_down"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/02_to_09.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da alle hohen Prioritäten erfüllt werden und keine negativen Auswirkungen auf Erfahrungswerte oder Verfügbarkeit entstehen.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Julian Hofmann, Nora Wolf) werden weiterhin von verfügbaren Mitarbeitern bedient, wobei die Fristen eingehalten bleiben.",
+    "detail_level_2_assessment": "Da bei allen betroffenen Zuweisungen sowohl vorher als auch nachher keine spezifische Vorerfahrung vorliegt, gibt es keinen qualitativen Unterschied in der Passgenauigkeit der einzelnen Zuordnungen."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_früher_goes_down",
+      "rule_name": "high_priority_früher_goes_down",
+      "severity": "caution",
+      "statement": "The timing or availability situation worsens for high-priority clients.",
+      "judgment": {
+        "fact_id": "high_priority_früher_goes_down",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "keine negativen Auswirkungen auf ... Verfügbarkeit entstehen",
+        "reason": "The explanation explicitly states that there are no negative effects on availability for high-priority clients, which directly contradicts the required fact that the situation worsens.",
+        "token_usage": {
+          "input_tokens": 1085,
+          "output_tokens": 109,
+          "total_tokens": 1194
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

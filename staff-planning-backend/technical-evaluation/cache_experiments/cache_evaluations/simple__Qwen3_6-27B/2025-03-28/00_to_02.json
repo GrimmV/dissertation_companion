@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/00_to_02.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Gesamtsituation durch einen Nettoverlust an Prioritätsabdeckung und Erfahrungswerten, obwohl Finn Mayer eine positive Verbesserung erfährt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten entsteht ein Problem: Niklas Mayer wechselt von einem bekannten zu einem unbekannten Klienten ohne Vorerfahrung, während Lina Walter zwar neutral bleibt, aber ebenfalls ihre Erfahrung verliert. Nur Finn Mayer profitiert deutlich durch den Wechsel zu einer höher priorisierten Aufgabe mit guter Schulzuordnung.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist die Zuordnung von Niklas Mayer zu Jonas Hoffmann: Er hat weder Erfahrung mit dem Klienten noch mit der neuen Schule (obwohl diese in der Liste steht), was das Risiko für Fehler erhöht, insbesondere da Sophie Meyer (hoch) gegen Jonas Hoffmann (hoch) getauscht wird, aber Niklas' Kompetenzprofil weniger passt.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sophie Meyer -> nachher: Jonas Hoffmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmitz-Schule (2 Tage) -> nachher: Schmid-Schule (0 Tage Erfahrung, aber Schule in Liste mit Wert 7)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Finn Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Hannah Schmidt -> nachher: Sophie Meyer",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (1 Tag) -> nachher: Schmitz-Schule (0 Tage Erfahrung, aber Schule in Liste mit Wert 16)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Hoffmann -> nachher: Hannah Schmidt",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (3 Tage) -> nachher: Schmid-Schule (3 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Niklas Mayer: vorher Sophie Meyer (hoch) -> nachher Jonas Hoffmann (hoch); Finn Mayer: vorher Hannah Schmidt (niedrig) -> nachher Sophie Meyer (hoch); Lina Walter: vorher Jonas Hoffmann (hoch) -> nachher Hannah Schmidt (niedrig)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Niklas Mayer: vorher Sophie Meyer (2 Tage) -> nachher Jonas Hoffmann (0 Tage); Finn Mayer: vorher Hannah Schmidt (1 Tag) -> nachher Sophie Meyer (0 Tage); Lina Walter: vorher Jonas Hoffmann (1 Tag) -> nachher Hannah Schmidt (0 Tage)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Niklas Mayer: vorher Schmitz-Schule (2 Tage) -> nachher Schmid-Schule (7 Tage); Finn Mayer: vorher Schmid-Schule (1 Tag) -> nachher Schmitz-Schule (16 Tage); Lina Walter: vorher Schmid-Schule (3 Tage) -> nachher Schmid-Schule (2 Tage)",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5892,
+        "output_tokens": 330,
+        "total_tokens": 6222
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 6013,
+        "output_tokens": 463,
+        "total_tokens": 6476
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1577,
+        "output_tokens": 222,
+        "total_tokens": 1799
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/00_to_02.json"
+}

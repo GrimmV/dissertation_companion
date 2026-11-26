@@ -1,0 +1,84 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 199,
+  "parent_index": 66,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/66_to_199.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung ist problematisch, da ein hochpriorisierter Klient (Ben Bauer) durch einen niedriger priorisierten ersetzt wird, was gegen das wichtigste Planungskriterium verstößt.",
+    "detail_level_1_assessment": "Für Finn Zimmermann verschlechtert sich die Zuordnung deutlich, da er statt eines Hoch-Prioritäts-Klienten nun einen Niedrig-Prioritäts-Klienten betreut, obwohl dies durch vorhandene Erfahrung kompensiert wird.",
+    "detail_level_2_assessment": "Die spezifische Zuordnung von Finn Zimmermann zu Lena Richter (niedrig) anstelle von Ben Bauer (hoch) führt dazu, dass die Versorgung des hohen Bedarfs bei Ben Bauer nicht optimal gedeckt ist, während Felix Mayer weiterhin einen Hoch-Prioritäts-Klienten bedient.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (hoch) -> nachher: Lena Richter (niedrig)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: keine Erfahrung mit Ben Bauer -> nachher: 13 Tage Erfahrung mit Lena Richter",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (hoch, Schröder-Schule (0)) -> nachher: Ben Bauer (hoch, Bauer-Schule)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 22 Tage Erfahrung bei Bauer-Schule -> nachher: 22 Tage Erfahrung bei Bauer-Schule (bleibt gleich, da er jetzt dort arbeitet)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorität Finn Zimmermann: vorher: hoch (Ben Bauer) -> nachher: niedrig (Lena Richter), Priorität Felix Mayer: vorher: hoch (Max Bauer) -> nachher: hoch (Ben Bauer)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann kennt Ben Bauer nicht, Lena Richter ja; Felix Mayer kennt Max Bauer nicht, Ben Bauer ja",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 163,
+        "total_tokens": 4941
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 248,
+        "total_tokens": 5147
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1332,
+        "output_tokens": 192,
+        "total_tokens": 1524
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/66_to_199.json"
+}

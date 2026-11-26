@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/60_to_183.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/60_to_183.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' verlangt. Die Diff-Daten zeigen, dass zwar ein hochpriorisierter Klient (Ben Bauer) neu zugewiesen wird, aber insgesamt die Anzahl der bedienten hochpriorisierten Klienten von 2 auf 1 sinkt (Max Bauer bleibt unzugeteilt). Die LLM erkennt zwar den Prioritätsverlust ('Rückgang ... von 2 auf 1'), stuft diesen jedoch nicht als kritisches Problem ein, das eine Ablehnung erfordert, sondern gewichtet ihn gegen positive Aspekte wie Schulerfahrung ab."
+  }
+}

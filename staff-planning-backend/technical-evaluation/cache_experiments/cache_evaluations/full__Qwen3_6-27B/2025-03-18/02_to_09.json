@@ -1,0 +1,94 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/02_to_09.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Qualität der Planung für hochpriorisierte Klienten durch den Verlust von Erfahrungswerten und unvollständige Abdeckung, obwohl keine kritischen Ausfälle vorliegen.",
+    "detail_level_1_assessment": "Bei hochpriorisierten Klienten geht die gesamte vorhandene Schulerfahrung verloren (von 8 auf 0 Tage) und es entsteht eine neue Zuordnung ohne jegliche Vorerfahrung mit dem Klienten.",
+    "detail_level_2_assessment": "Finn Zimmermann verliert seine bisherige Erfahrung an der Schule und deckt einen längeren Zeitraum ab, was zwar positiv klingt, aber durch das Fehlen von Kontextwissen kompensiert wird; gleichzeitig muss Felix Mayer ebenfalls ohne Schul-Erfahrung arbeiten.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 9:30 -> nachher: 15:00",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 2 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:00 -> nachher: 16:00",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 8 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "ohne_erfahrung: vorher: 1 -> nachher: 2 (in hoch-Priorität)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "mit_erfahrung: vorher: 1 -> nachher: 0, durchschnittlich_erfahrung: vorher: 8 -> nachher: 0 (in hoch-Priorität)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "hoch: vorher: 1 -> nachher: 2 (hinzugefügt), entfernt: hoch: 1",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "voller_zeitraum: vorher: 1 -> nachher: 2 (in hoch-Priorität)",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2222,
+        "output_tokens": 276,
+        "total_tokens": 2498
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1391,
+        "output_tokens": 289,
+        "total_tokens": 1680
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1376,
+        "output_tokens": 181,
+        "total_tokens": 1557
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/02_to_09.json"
+}

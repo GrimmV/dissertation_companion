@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/54_to_164.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/54_to_164.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Versorgungssituation, da ein Klient mit hoher Priorität (Ben Bauer) zugunsten eines Klienten mit mittlerer Priorität zurückgestuft wird, was gegen das primäre Ziel verstößt.",
+    "detail_level_1_assessment": "Obwohl Finn Zimmermann nun mehr Schulerfahrung hat, wird der hochpriorisierte Klient Ben Bauer nicht mehr bedient, während Felix Mayer weiterhin einen Hochprioritätsklienten betreut.",
+    "detail_level_2_assessment": "Der kritische Nachteil liegt in der Degradierung von Ben Bauers Prioritätsstatus von 'hoch' auf 'mittel', wodurch dessen Bedarf an qualifizierter Betreuung durch einen unerfahrenen Mitarbeiter (Niklas Koch) unzureichend gedeckt erscheint."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "wird der hochpriorisierte Klient Ben Bauer nicht mehr bedient",
+        "reason": "The explanation explicitly states that the high-priority client Ben Bauer is no longer served ('nicht mehr bedient'), which directly confirms that a high-priority client has lost coverage.",
+        "token_usage": {
+          "input_tokens": 1124,
+          "output_tokens": 115,
+          "total_tokens": 1239
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

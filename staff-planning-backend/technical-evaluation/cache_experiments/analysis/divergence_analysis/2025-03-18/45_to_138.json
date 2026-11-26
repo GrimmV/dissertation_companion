@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/45_to_138.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/45_to_138.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' fordert. Die Ground-Truth-Daten zeigen, dass ein hochpriorisierter Klient (Max Bauer) komplett unversorgt bleibt (von 2 auf 1 hochpriorisierte Zuordnungen reduziert). Das LLM erkennt zwar den Prioritätsverlust, stuft ihn aber nicht als kritisches Problem ein, das eine sofortige Ablehnung rechtfertigt, sondern relativiert dies durch positive Aspekte wie Schulerfahrung."
+  }
+}

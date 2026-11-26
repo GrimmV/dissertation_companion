@@ -1,0 +1,473 @@
+{
+  "parent_index": 30,
+  "child_index": 92,
+  "date": "2025-03-21T00:00:00",
+  "changed_assignments": {
+    "added": [
+      {
+        "mitarbeiter": {
+          "name": "Tom Werner",
+          "id": "16c0a007-7ea8-4f56-a350-cddea523d891",
+          "verfuegbar_bis": "2025-03-27",
+          "zeitfenster": [
+            0.0,
+            13.5
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Moritz Köhler",
+              "tage": 6
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Becker-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Lehmann-Schule",
+              "tage": 12
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 53,
+            "Klein-Schule": 40,
+            "Mayer-Schule": 58,
+            "Schneider-Schule": 38,
+            "Becker-Schule": 15,
+            "Meyer-Schule": 59,
+            "Werner-Schule": 55,
+            "Krause-Schule": 34,
+            "Huber-Schule": 31,
+            "Walter-Schule": 23,
+            "Krüger-Schule": 55,
+            "Peters-Schule": 56,
+            "Schulze-Schule": 24,
+            "Hartmann-Schule": 35,
+            "Neumann-Schule": 30,
+            "Bauer-Schule": 54,
+            "Schröder-Schule": 31,
+            "Wolf-Schule": 22,
+            "Richter-Schule": 31,
+            "Zimmermann-Schule": 28,
+            "Schulz-Schule": 37,
+            "Meier-Schule": 32,
+            "Weber-Schule": 22,
+            "Hoffmann-Schule": 32,
+            "Wagner-Schule": 16,
+            "Lehmann-Schule": 8,
+            "Braun-Schule": 17
+          }
+        },
+        "klient": {
+          "name": "Charlotte Zimmermann",
+          "id": "319327b7-42de-4c03-aab2-0b2e3b821b1c",
+          "nicht_vertreten_bis": "2025-03-24",
+          "anwesenheit": [
+            8.25,
+            11.5
+          ],
+          "qualifikationen": [],
+          "schule": "Becker-Schule",
+          "prioritaet": "niedrig"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Moritz Köhler",
+            "id": "e0c70b6c-2fcc-4225-bda3-94adffe4f56b",
+            "nicht_vertreten_bis": "2025-03-27",
+            "anwesenheit": [
+              7.666666666666667,
+              8.95
+            ],
+            "qualifikationen": [],
+            "schule": "Lehmann-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Julian Hofmann",
+            "id": "dc4f6682-5418-4e69-b08e-eded0d66b060",
+            "nicht_vertreten_bis": "2025-03-24",
+            "anwesenheit": [
+              7.5,
+              14.0
+            ],
+            "qualifikationen": [],
+            "schule": "Wagner-Schule",
+            "prioritaet": "hoch"
+          },
+          {
+            "name": "Luisa Zimmermann",
+            "id": "e2c150d2-7638-4e5c-b0b4-52e2f9a44119",
+            "nicht_vertreten_bis": "2025-03-24",
+            "anwesenheit": [
+              7.666666666666667,
+              12.916666666666666
+            ],
+            "qualifikationen": [
+              "pflege"
+            ],
+            "schule": "Braun-Schule",
+            "prioritaet": "hoch"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Max König",
+          "id": "e2f3e0f3-d7c8-477b-bfee-8b2cd7552be0",
+          "verfuegbar_bis": "2025-03-24",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [],
+          "klient_erfahrung": [
+            {
+              "name": "Jakob Mayer",
+              "tage": 2
+            },
+            {
+              "name": "Johanna Krüger",
+              "tage": 1
+            },
+            {
+              "name": "Luisa Klein",
+              "tage": 1
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Hoffmann-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Schröder-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Huber-Schule",
+              "tage": 2
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 33,
+            "Klein-Schule": 35,
+            "Mayer-Schule": 40,
+            "Schneider-Schule": 27,
+            "Maier-Schule": 41,
+            "Becker-Schule": 17,
+            "Meyer-Schule": 46,
+            "Werner-Schule": 57,
+            "Krause-Schule": 30,
+            "Huber-Schule": 12,
+            "Walter-Schule": 12,
+            "Krüger-Schule": 44,
+            "Peters-Schule": 47,
+            "Schulze-Schule": 6,
+            "Hartmann-Schule": 16,
+            "Neumann-Schule": 12,
+            "Bauer-Schule": 42,
+            "Schröder-Schule": 13,
+            "Wolf-Schule": 11,
+            "Richter-Schule": 37,
+            "Zimmermann-Schule": 16,
+            "Schulz-Schule": 25,
+            "Meier-Schule": 14,
+            "Weber-Schule": 11,
+            "Hoffmann-Schule": 15,
+            "Wagner-Schule": 3,
+            "Lehmann-Schule": 18,
+            "Braun-Schule": 2
+          }
+        },
+        "klient": {
+          "name": "Julian Hofmann",
+          "id": "dc4f6682-5418-4e69-b08e-eded0d66b060",
+          "nicht_vertreten_bis": "2025-03-24",
+          "anwesenheit": [
+            7.5,
+            14.0
+          ],
+          "qualifikationen": [],
+          "schule": "Wagner-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Jakob Mayer",
+            "id": "596bee47-1da8-4f7e-acb3-566a691665f7",
+            "nicht_vertreten_bis": "2025-03-24",
+            "anwesenheit": [
+              7.5,
+              12.833333333333334
+            ],
+            "qualifikationen": [],
+            "schule": "Huber-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Johanna Krüger",
+            "id": "a29858e5-994d-4841-b038-ef5d6eecece7",
+            "nicht_vertreten_bis": "2025-03-24",
+            "anwesenheit": [
+              7.583333333333333,
+              12.166666666666666
+            ],
+            "qualifikationen": [],
+            "schule": "Schröder-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Luisa Klein",
+            "id": "d995288f-10a8-4cdb-b4d7-94042b13d130",
+            "nicht_vertreten_bis": "2025-03-25",
+            "anwesenheit": [
+              7.666666666666667,
+              12.916666666666666
+            ],
+            "qualifikationen": [],
+            "schule": "Hoffmann-Schule",
+            "prioritaet": "niedrig"
+          }
+        ]
+      }
+    ],
+    "removed": [
+      {
+        "mitarbeiter": {
+          "name": "Tom Werner",
+          "id": "16c0a007-7ea8-4f56-a350-cddea523d891",
+          "verfuegbar_bis": "2025-03-27",
+          "zeitfenster": [
+            0.0,
+            13.5
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Moritz Köhler",
+              "tage": 6
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Becker-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Lehmann-Schule",
+              "tage": 12
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 53,
+            "Klein-Schule": 40,
+            "Mayer-Schule": 58,
+            "Schneider-Schule": 38,
+            "Becker-Schule": 15,
+            "Meyer-Schule": 59,
+            "Werner-Schule": 55,
+            "Krause-Schule": 34,
+            "Huber-Schule": 31,
+            "Walter-Schule": 23,
+            "Krüger-Schule": 55,
+            "Peters-Schule": 56,
+            "Schulze-Schule": 24,
+            "Hartmann-Schule": 35,
+            "Neumann-Schule": 30,
+            "Bauer-Schule": 54,
+            "Schröder-Schule": 31,
+            "Wolf-Schule": 22,
+            "Richter-Schule": 31,
+            "Zimmermann-Schule": 28,
+            "Schulz-Schule": 37,
+            "Meier-Schule": 32,
+            "Weber-Schule": 22,
+            "Hoffmann-Schule": 32,
+            "Wagner-Schule": 16,
+            "Lehmann-Schule": 8,
+            "Braun-Schule": 17
+          }
+        },
+        "klient": {
+          "name": "Julian Hofmann",
+          "id": "dc4f6682-5418-4e69-b08e-eded0d66b060",
+          "nicht_vertreten_bis": "2025-03-24",
+          "anwesenheit": [
+            7.5,
+            14.0
+          ],
+          "qualifikationen": [],
+          "schule": "Wagner-Schule",
+          "prioritaet": "hoch"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Moritz Köhler",
+            "id": "e0c70b6c-2fcc-4225-bda3-94adffe4f56b",
+            "nicht_vertreten_bis": "2025-03-27",
+            "anwesenheit": [
+              7.666666666666667,
+              8.95
+            ],
+            "qualifikationen": [],
+            "schule": "Lehmann-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Charlotte Zimmermann",
+            "id": "319327b7-42de-4c03-aab2-0b2e3b821b1c",
+            "nicht_vertreten_bis": "2025-03-24",
+            "anwesenheit": [
+              8.25,
+              11.5
+            ],
+            "qualifikationen": [],
+            "schule": "Becker-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Luisa Zimmermann",
+            "id": "e2c150d2-7638-4e5c-b0b4-52e2f9a44119",
+            "nicht_vertreten_bis": "2025-03-24",
+            "anwesenheit": [
+              7.666666666666667,
+              12.916666666666666
+            ],
+            "qualifikationen": [
+              "pflege"
+            ],
+            "schule": "Braun-Schule",
+            "prioritaet": "hoch"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Max König",
+          "id": "e2f3e0f3-d7c8-477b-bfee-8b2cd7552be0",
+          "verfuegbar_bis": "2025-03-24",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [],
+          "klient_erfahrung": [
+            {
+              "name": "Jakob Mayer",
+              "tage": 2
+            },
+            {
+              "name": "Johanna Krüger",
+              "tage": 1
+            },
+            {
+              "name": "Luisa Klein",
+              "tage": 1
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Hoffmann-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Schröder-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Huber-Schule",
+              "tage": 2
+            }
+          ],
+          "schulen": {
+            "Koch-Schule": 33,
+            "Klein-Schule": 35,
+            "Mayer-Schule": 40,
+            "Schneider-Schule": 27,
+            "Maier-Schule": 41,
+            "Becker-Schule": 17,
+            "Meyer-Schule": 46,
+            "Werner-Schule": 57,
+            "Krause-Schule": 30,
+            "Huber-Schule": 12,
+            "Walter-Schule": 12,
+            "Krüger-Schule": 44,
+            "Peters-Schule": 47,
+            "Schulze-Schule": 6,
+            "Hartmann-Schule": 16,
+            "Neumann-Schule": 12,
+            "Bauer-Schule": 42,
+            "Schröder-Schule": 13,
+            "Wolf-Schule": 11,
+            "Richter-Schule": 37,
+            "Zimmermann-Schule": 16,
+            "Schulz-Schule": 25,
+            "Meier-Schule": 14,
+            "Weber-Schule": 11,
+            "Hoffmann-Schule": 15,
+            "Wagner-Schule": 3,
+            "Lehmann-Schule": 18,
+            "Braun-Schule": 2
+          }
+        },
+        "klient": {
+          "name": "Nora Schmid",
+          "id": "9dca3ec6-d7a6-44cd-9022-a64e6c6649eb",
+          "nicht_vertreten_bis": "2025-03-25",
+          "anwesenheit": [
+            8.0,
+            12.583333333333334
+          ],
+          "qualifikationen": [],
+          "schule": "Neumann-Schule",
+          "prioritaet": "mittel"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Jakob Mayer",
+            "id": "596bee47-1da8-4f7e-acb3-566a691665f7",
+            "nicht_vertreten_bis": "2025-03-24",
+            "anwesenheit": [
+              7.5,
+              12.833333333333334
+            ],
+            "qualifikationen": [],
+            "schule": "Huber-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Johanna Krüger",
+            "id": "a29858e5-994d-4841-b038-ef5d6eecece7",
+            "nicht_vertreten_bis": "2025-03-24",
+            "anwesenheit": [
+              7.583333333333333,
+              12.166666666666666
+            ],
+            "qualifikationen": [],
+            "schule": "Schröder-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Luisa Klein",
+            "id": "d995288f-10a8-4cdb-b4d7-94042b13d130",
+            "nicht_vertreten_bis": "2025-03-25",
+            "anwesenheit": [
+              7.666666666666667,
+              12.916666666666666
+            ],
+            "qualifikationen": [],
+            "schule": "Hoffmann-Schule",
+            "prioritaet": "niedrig"
+          }
+        ]
+      }
+    ]
+  }
+}

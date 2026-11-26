@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/33_to_102.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/33_to_102.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Das Silver Label verlangt 'ablehnen', da ein hochpriorisierter Klient (Max Bauer) unversorgt bleibt ('high_priority_client_unassigned'). Die LLM bewertet dies jedoch nur mit 'eher ablehnen'. Obwohl die LLM den Rückgang der bedienten Hochprioritätsklienten korrekt identifiziert, stuft sie das Ergebnis nicht als kritisch genug ein, um die strengere Ablehnung zu rechtfertigen. Dies stellt eine Form von schädlichem Optimismus dar, da die Schwere des Deckungsverlusts bei einem Hochprioritätsfall unterschätzt wird."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/63_to_190.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/63_to_190.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Versorgungssicherheit, da Finn Zimmermann einen Klienten mit hoher Priorität zugunsten eines niedriger priorisierten Klienten verliert. Zwar verbessert sich die Erfahrungslage für Finn, doch geht dies zulasten der prioritären Bedarfsdeckung.",
+    "detail_level_1_assessment": "Für den hochpriorisierten Klienten Ben Bauer bleibt zwar eine Zuordnung (durch Felix Mayer), jedoch hat Finn Zimmermann nun weniger relevante Erfahrung mit diesem spezifischen Kontext im Vergleich zum ursprünglichen Plan oder anderen Optionen, während er stattdessen einen niedrig prioritären Klienten übernimmt. Dies stellt ein Risiko für die Qualität der Betreuung des Hochprioritäts-Klienten dar.",
+    "detail_level_2_assessment": "Finn Zimmermann wechselt von einem hochprioritären Klienten (Ben Bauer) zu einem niedrig prioritären (Lena Richter). Obwohl seine Schulerfahrung zunimmt, ist der Verlust der direkten Verbindung zum Hochprioritätsfall kritischer als der Gewinn an Schulroutine."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Für den hochpriorisierten Klienten Ben Bauer bleibt zwar eine Zuordnung (durch Felix Mayer)",
+        "reason": "The explanation explicitly states that the high-priority client remains assigned ('bleibt zwar eine Zuordnung'), which directly contradicts the required fact that the client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1177,
+          "output_tokens": 119,
+          "total_tokens": 1296
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

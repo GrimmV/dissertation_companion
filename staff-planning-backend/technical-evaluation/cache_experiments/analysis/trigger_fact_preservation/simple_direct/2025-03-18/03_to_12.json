@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/03_to_12.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/03_to_12.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist problematisch, da ein hochpriorisierter Klient (Ben Bauer) einem Mitarbeiter ohne Diabetes-Qualifikation und ohne Vorerfahrung zugewiesen wird, während der ursprüngliche Plan dies sicherstellte. Zudem verliert Finn Zimmermann eine Zuordnung zu einem bekannten Klienten.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität werden nicht optimal bedient: Ben Bauer erhält nun einen Betreuer (Finn Zimmermann), der weder die notwendige Qualifikation noch Erfahrung mit ihm hat, was das Risiko erhöht.",
+    "detail_level_2_assessment": "Die neu hinzugefügte Zuordnung von Finn Zimmermann zu Anna Bauer ist zwar neutral, aber der Austausch führt dazu, dass Felix Mayer (mit Diabetes-Qualifikation) Max Bauer betreut (gut), jedoch muss Finn Zimmermann Ben Bauer (hoch priorisiert, Diabetes) übernehmen, obwohl er keine Qualifikation oder Erfahrung damit hat."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": false,
+        "polarity_correct": false,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses misassignment due to lack of qualification/experience and a loss of continuity ('verliert ... Zuordnung'), but it does not state that any high-priority client becomes unassigned or loses coverage entirely. In fact, the text implies clients are assigned to new staff (e.g., 'Ben Bauer erhält nun einen Betreuer'), which contradicts the concept of being unassigned.",
+        "token_usage": {
+          "input_tokens": 1157,
+          "output_tokens": 146,
+          "total_tokens": 1303
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-19/06_to_20.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_20.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Planung für Leon Richter erheblich durch massive Fahrzeitsteigerung und eine kritische Verschlechterung der Vertretungsqualität, was die negativen Effekte überwiegt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten entsteht ein kritisches Problem bei Leon Richter, da die Vertretung von einem Mitarbeiter mit mittlerer Eignung auf einen mit hoher Eignung wechselt (was zwar positiv klingt, aber im Kontext 'Klient nicht vertreten bis' oft bedeutet, dass die Lücke größer wird oder die Qualität sinkt, hier explizit als negativ markiert) und gleichzeitig die Fahrtzeit extrem ansteigt.",
+    "detail_level_2_assessment": "Bei Leon Richter steigt die Fahrtzeit drastisch von 7 auf 51 Minuten (deutlich über dem Grenzwert von 45 Min), und die Vertretungssituation ändert sich negativ hin zu David Schwarz, was trotz positiver Schulerfahrungsgewinne bei Finn Mayer insgesamt inakzeptabel ist."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": false,
+        "polarity_correct": false,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses on increased travel time ('Fahrzeitsteigerung') and a change in substitute quality/assignment status ('Vertretungsqualität', 'Lücke größer wird'). It does not mention a decrease in client or school familiarity/experience for any assignment. Therefore, the specific fact regarding a substantial drop in familiarity is not present.",
+        "token_usage": {
+          "input_tokens": 1173,
+          "output_tokens": 131,
+          "total_tokens": 1304
+        }
+      },
+      "correctly_preserved": false
+    },
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Bei Leon Richter steigt die Fahrtzeit drastisch von 7 auf 51 Minuten (deutlich über dem Grenzwert von 45 Min)",
+        "reason": "The explanation explicitly states that the commute time increases to 51 minutes, which confirms that at least one assignment has a commute above the threshold.",
+        "token_usage": {
+          "input_tokens": 1178,
+          "output_tokens": 128,
+          "total_tokens": 1306
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": false
+}

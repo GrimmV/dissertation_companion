@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-19/06_to_19.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_19.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Versorgungssicherheit für hochpriorisierte Klienten, da Julian Köhler aufgrund seiner begrenzten Verfügbarkeit (bis 13:00 Uhr) nicht ideal für den neuen Einsatz geeignet ist und Leon Richter einen hohen Prioritäts-Klienten ohne spezifische Erfahrung übernimmt.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität sind betroffen: Nora Wolf wird nun von Finn Mayer betreut (was akzeptabel ist), aber David Schwarz wird von Leon Richter übernommen, der keine Vorerfahrung mit diesem Klienten oder der Hofmann-Schule hat. Zudem verliert Julian Köhler seinen ursprünglichen Hoch-Prioritäten-Klienten Nora Wolf zugunsten eines Mittel-Prioritäten-Klienten, obwohl er zeitlich stark eingeschränkt ist.",
+    "detail_level_2_assessment": "Die Zuordnung von Leon Richter zu David Schwarz (hohe Priorität) ist problematisch, da Leon Richter weder Klient- noch Schule-Erfahrung mit dieser Kombination hat, während er zuvor Noah Huber (mittlere Priorität) mit guter Passform betreute. Gleichzeitig wird Julian Köhler, dessen Zeitfenster bis 13:00 endet, Sarah Herrmann zugeordnet; dies ist zwar machbar, aber die Verlagerung der Verantwortung für den Hoch-Risiko-Klienten Nora Wolf auf Finn Mayer ist nur bedingt besser, da auch Finn Mayer keine direkte Erfahrung mit Nora Wolf hat."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Leon Richter übernimmt ... ohne spezifische Erfahrung",
+        "reason": "The explanation explicitly states that Leon Richter takes over a high-priority client without specific prior experience with that client or school, which directly confirms the substantial decrease in familiarity.",
+        "token_usage": {
+          "input_tokens": 1262,
+          "output_tokens": 106,
+          "total_tokens": 1368
+        }
+      },
+      "correctly_preserved": true
+    },
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses entirely on client priority, staff experience, and availability constraints. It does not mention commute times or travel duration thresholds.",
+        "token_usage": {
+          "input_tokens": 1267,
+          "output_tokens": 94,
+          "total_tokens": 1361
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": false
+}

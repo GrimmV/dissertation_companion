@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 21,
+  "parent_index": 6,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_21.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer signifikanten Verschlechterung der Planung durch das Entfernen mehrerer hochpriorisierter Zuordnungen und deren Ersatz durch Zuordnungen mit niedrigerer Priorität oder schlechterer Passgenauigkeit.",
+    "detail_level_1_assessment": "Mehrere Klienten mit hoher Priorität (Luisa Zimmermann, Nora Wolf, Lena Krüger, David Schneider, Jonas Wagner, Julian Hofmann) verlieren ihre ursprünglichen Zuordnungen. Besonders problematisch ist, dass einige dieser Klienten nun entweder nicht bedient werden oder von Mitarbeitern ohne spezifische Qualifikationen oder Erfahrung übernommen werden müssen.",
+    "detail_level_2_assessment": "Die Zuordnung von Tom Werner anstatt Luisa Zimmermann (hoch) an Julian Hofmann (hoch) ist zwar prioritätsneutral, aber Tom Werner hatte keine Erfahrung mit Julian Hofmann. Noch gravierender ist die Umstellung bei Noah Peters: Er verlässt Nora Wolf (hoch) für Jonas Wagner (hoch), wobei beide hohe Priorität haben, aber die alternative Liste zeigt, dass Nora Wolf dringend vertreten werden muss ('nicht_vertreten_bis' 2025-03-26 vs verfügbar bis 2025-03-26). Zudem wird Emma Maier, die Pflege-Qualifikation hat, von Jonas Wagner (pflege) abgezogen und stattdessen Lena Krüger (pflege) zugeordnet, was gut ist, aber die Kette der Vertretungen destabilisiert andere Bereiche. Die kritischste Einzelzuordnung ist die Entfernung von Laura Meyer von Lena Krüger (hoch) hin zu Luisa Zimmermann (hoch); hier bleibt Lena Krüger zunächst unbedeckt, bis Emma Maier sie übernimmt. Allerdings hat Emma Maier nur wenig Erfahrung mit Walter-Schule (Schule von Lena Krüger). Die größte Schwachstelle ist jedoch, dass Max König von Julian Hofmann (hoch) zu Nora Schmid (mittel) wechselt, wodurch Julian Hofmann einen neuen Mitarbeiter (Tom Werner) bekommt, der dort keine Erfahrung hat.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 16618,
+        "output_tokens": 452,
+        "total_tokens": 17070
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/06_to_21.json"
+}

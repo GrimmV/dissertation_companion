@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 156,
+  "parent_index": 51,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/51_to_156.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Versorgungssituation für einen hochpriorisierten Klienten, da dieser nun von einem Mitarbeiter ohne spezifische Diabetes-Qualifikation betreut wird.",
+    "detail_level_1_assessment": "Klient Ben Bauer (hohe Priorität) verliert seinen qualifizierten Betreuer Felix Mayer und wird stattdessen von Finn Zimmermann übernommen, der weder die nötige Qualifikation noch Vorerfahrung mit diesem Klienten besitzt.",
+    "detail_level_2_assessment": "Finn Zimmermann hat keine 'diabetes'-Qualifikation und keine Erfahrung mit Ben Bauer, während er zuvor Max Bauer (ebenfalls hohe Priorität/Diabetes) hätte übernehmen können; dies stellt ein kritisches Risiko für die fachgerechte Betreuung dar.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 182,
+        "total_tokens": 5062
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/51_to_156.json"
+}

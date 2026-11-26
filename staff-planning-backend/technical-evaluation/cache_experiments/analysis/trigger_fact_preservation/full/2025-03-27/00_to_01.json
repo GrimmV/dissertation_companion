@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-27/00_to_01.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/00_to_01.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Gesamteffizienz durch reduzierte Fahrtzeiten und erhöht die Erfahrungswerte bei den meisten Beteiligten, was positive Effekte überwiegt.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergibt sich kein Nachteil; im Gegenteil, die Zuordnungserfahrung wird bei mehreren Mitarbeitern positiv beeinflusst oder bleibt neutral.",
+    "detail_level_2_assessment": "Bei Emma Maier geht zwar die Klientenerfahrung verloren (von 3 auf 0 Tage), da jedoch keine neuen negativen Faktoren wie lange Fahrtzeiten oder fehlende Vertretung entstehen und andere Mitarbeiter profitieren, ist dieser Einzelfall nicht kritisch."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Bei Emma Maier geht zwar die Klientenerfahrung verloren (von 3 auf 0 Tage)",
+        "reason": "The explanation explicitly states that client experience is lost for a specific individual (Emma Maier) dropping from 3 to 0 days, which directly confirms the fact that familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1093,
+          "output_tokens": 121,
+          "total_tokens": 1214
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

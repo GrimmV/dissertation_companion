@@ -1,0 +1,437 @@
+{
+  "parent_index": 3,
+  "child_index": 11,
+  "date": "2025-03-17T00:00:00",
+  "changed_assignments": {
+    "added": [
+      {
+        "mitarbeiter": {
+          "name": "Tom Werner",
+          "id": "16c0a007-7ea8-4f56-a350-cddea523d891",
+          "verfuegbar_bis": "2025-03-17",
+          "zeitfenster": [
+            0.0,
+            13.5
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Tom Herrmann",
+              "tage": 1
+            },
+            {
+              "name": "Moritz Köhler",
+              "tage": 6
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Becker-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Lehmann-Schule",
+              "tage": 12
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 38,
+            "Koch-Schule": 53,
+            "Klein-Schule": 40,
+            "Mayer-Schule": 58,
+            "Schneider-Schule": 38,
+            "Köhler-Schule": 26,
+            "König-Schule": 29,
+            "Becker-Schule": 15,
+            "Meyer-Schule": 59,
+            "Krause-Schule": 34,
+            "Lange-Schule": 28,
+            "Huber-Schule": 31,
+            "Köhler-Schule (0)": 22,
+            "Schröder-Schule (0)": 36,
+            "Schulze-Schule": 24,
+            "Neumann-Schule": 30,
+            "Bauer-Schule": 54,
+            "Schröder-Schule": 31,
+            "Zimmermann-Schule": 28,
+            "Weber-Schule": 22,
+            "Lehmann-Schule": 8
+          }
+        },
+        "klient": {
+          "name": "Moritz Köhler",
+          "id": "e0c70b6c-2fcc-4225-bda3-94adffe4f56b",
+          "nicht_vertreten_bis": "2025-03-17",
+          "anwesenheit": [
+            7.666666666666667,
+            9.866666666666667
+          ],
+          "qualifikationen": [],
+          "schule": "Lehmann-Schule",
+          "prioritaet": "mittel"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Tom Herrmann",
+            "id": "ba82911e-c686-4bbc-b041-d7720367b910",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              8.25,
+              11.5
+            ],
+            "qualifikationen": [],
+            "schule": "Becker-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Charlotte Zimmermann",
+            "id": "319327b7-42de-4c03-aab2-0b2e3b821b1c",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              8.25,
+              15.25
+            ],
+            "qualifikationen": [],
+            "schule": "Becker-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Niklas Hartmann",
+            "id": "6e9ad97d-2bb0-454a-a0e9-101f882bf6e7",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              7.916666666666667,
+              13.0
+            ],
+            "qualifikationen": [],
+            "schule": "Köhler-Schule (0)",
+            "prioritaet": "mittel"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Niklas Weber",
+          "id": "9729bf59-ae9f-4017-b842-59cc01725b93",
+          "verfuegbar_bis": "2025-03-17",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [
+            "diabetes",
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Tom Herrmann",
+              "tage": 2
+            },
+            {
+              "name": "Moritz Köhler",
+              "tage": 1
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Becker-Schule",
+              "tage": 2
+            },
+            {
+              "name": "Lehmann-Schule",
+              "tage": 1
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 39,
+            "Koch-Schule": 51,
+            "Klein-Schule": 51,
+            "Schneider-Schule": 46,
+            "Köhler-Schule": 22,
+            "König-Schule": 40,
+            "Becker-Schule": 4,
+            "Meyer-Schule": 48,
+            "Krause-Schule": 21,
+            "Lange-Schule": 39,
+            "Huber-Schule": 29,
+            "Köhler-Schule (0)": 15,
+            "Schröder-Schule (0)": 49,
+            "Schulze-Schule": 21,
+            "Neumann-Schule": 33,
+            "Schröder-Schule": 26,
+            "Zimmermann-Schule": 34,
+            "Weber-Schule": 14,
+            "Lehmann-Schule": 4
+          }
+        },
+        "klient": {
+          "name": "Niklas Hartmann",
+          "id": "6e9ad97d-2bb0-454a-a0e9-101f882bf6e7",
+          "nicht_vertreten_bis": "2025-03-17",
+          "anwesenheit": [
+            7.916666666666667,
+            13.0
+          ],
+          "qualifikationen": [],
+          "schule": "Köhler-Schule (0)",
+          "prioritaet": "mittel"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Tom Herrmann",
+            "id": "ba82911e-c686-4bbc-b041-d7720367b910",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              8.25,
+              11.5
+            ],
+            "qualifikationen": [],
+            "schule": "Becker-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Moritz Köhler",
+            "id": "e0c70b6c-2fcc-4225-bda3-94adffe4f56b",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              7.666666666666667,
+              9.866666666666667
+            ],
+            "qualifikationen": [],
+            "schule": "Lehmann-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Charlotte Zimmermann",
+            "id": "319327b7-42de-4c03-aab2-0b2e3b821b1c",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              8.25,
+              15.25
+            ],
+            "qualifikationen": [],
+            "schule": "Becker-Schule",
+            "prioritaet": "niedrig"
+          }
+        ]
+      }
+    ],
+    "removed": [
+      {
+        "mitarbeiter": {
+          "name": "Tom Werner",
+          "id": "16c0a007-7ea8-4f56-a350-cddea523d891",
+          "verfuegbar_bis": "2025-03-17",
+          "zeitfenster": [
+            0.0,
+            13.5
+          ],
+          "qualifikationen": [
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Tom Herrmann",
+              "tage": 1
+            },
+            {
+              "name": "Moritz Köhler",
+              "tage": 6
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Becker-Schule",
+              "tage": 1
+            },
+            {
+              "name": "Lehmann-Schule",
+              "tage": 12
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 38,
+            "Koch-Schule": 53,
+            "Klein-Schule": 40,
+            "Mayer-Schule": 58,
+            "Schneider-Schule": 38,
+            "Köhler-Schule": 26,
+            "König-Schule": 29,
+            "Becker-Schule": 15,
+            "Meyer-Schule": 59,
+            "Krause-Schule": 34,
+            "Lange-Schule": 28,
+            "Huber-Schule": 31,
+            "Köhler-Schule (0)": 22,
+            "Schröder-Schule (0)": 36,
+            "Schulze-Schule": 24,
+            "Neumann-Schule": 30,
+            "Bauer-Schule": 54,
+            "Schröder-Schule": 31,
+            "Zimmermann-Schule": 28,
+            "Weber-Schule": 22,
+            "Lehmann-Schule": 8
+          }
+        },
+        "klient": {
+          "name": "Niklas Hartmann",
+          "id": "6e9ad97d-2bb0-454a-a0e9-101f882bf6e7",
+          "nicht_vertreten_bis": "2025-03-17",
+          "anwesenheit": [
+            7.916666666666667,
+            13.0
+          ],
+          "qualifikationen": [],
+          "schule": "Köhler-Schule (0)",
+          "prioritaet": "mittel"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Tom Herrmann",
+            "id": "ba82911e-c686-4bbc-b041-d7720367b910",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              8.25,
+              11.5
+            ],
+            "qualifikationen": [],
+            "schule": "Becker-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Moritz Köhler",
+            "id": "e0c70b6c-2fcc-4225-bda3-94adffe4f56b",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              7.666666666666667,
+              9.866666666666667
+            ],
+            "qualifikationen": [],
+            "schule": "Lehmann-Schule",
+            "prioritaet": "mittel"
+          },
+          {
+            "name": "Charlotte Zimmermann",
+            "id": "319327b7-42de-4c03-aab2-0b2e3b821b1c",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              8.25,
+              15.25
+            ],
+            "qualifikationen": [],
+            "schule": "Becker-Schule",
+            "prioritaet": "niedrig"
+          }
+        ]
+      },
+      {
+        "mitarbeiter": {
+          "name": "Niklas Weber",
+          "id": "9729bf59-ae9f-4017-b842-59cc01725b93",
+          "verfuegbar_bis": "2025-03-17",
+          "zeitfenster": [
+            0.0,
+            23.983333333333334
+          ],
+          "qualifikationen": [
+            "diabetes",
+            "pflege"
+          ],
+          "klient_erfahrung": [
+            {
+              "name": "Tom Herrmann",
+              "tage": 2
+            },
+            {
+              "name": "Moritz Köhler",
+              "tage": 1
+            }
+          ],
+          "schule_erfahrung": [
+            {
+              "name": "Becker-Schule",
+              "tage": 2
+            },
+            {
+              "name": "Lehmann-Schule",
+              "tage": 1
+            }
+          ],
+          "schulen": {
+            "Schmidt-Schule": 39,
+            "Koch-Schule": 51,
+            "Klein-Schule": 51,
+            "Schneider-Schule": 46,
+            "Köhler-Schule": 22,
+            "König-Schule": 40,
+            "Becker-Schule": 4,
+            "Meyer-Schule": 48,
+            "Krause-Schule": 21,
+            "Lange-Schule": 39,
+            "Huber-Schule": 29,
+            "Köhler-Schule (0)": 15,
+            "Schröder-Schule (0)": 49,
+            "Schulze-Schule": 21,
+            "Neumann-Schule": 33,
+            "Schröder-Schule": 26,
+            "Zimmermann-Schule": 34,
+            "Weber-Schule": 14,
+            "Lehmann-Schule": 4
+          }
+        },
+        "klient": {
+          "name": "Moritz Köhler",
+          "id": "e0c70b6c-2fcc-4225-bda3-94adffe4f56b",
+          "nicht_vertreten_bis": "2025-03-17",
+          "anwesenheit": [
+            7.666666666666667,
+            9.866666666666667
+          ],
+          "qualifikationen": [],
+          "schule": "Lehmann-Schule",
+          "prioritaet": "mittel"
+        },
+        "alternativeKlienten": [
+          {
+            "name": "Tom Herrmann",
+            "id": "ba82911e-c686-4bbc-b041-d7720367b910",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              8.25,
+              11.5
+            ],
+            "qualifikationen": [],
+            "schule": "Becker-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Charlotte Zimmermann",
+            "id": "319327b7-42de-4c03-aab2-0b2e3b821b1c",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              8.25,
+              15.25
+            ],
+            "qualifikationen": [],
+            "schule": "Becker-Schule",
+            "prioritaet": "niedrig"
+          },
+          {
+            "name": "Lukas Neumann",
+            "id": "d61b9175-e50e-4c74-9da6-7387fca01711",
+            "nicht_vertreten_bis": "2025-03-17",
+            "anwesenheit": [
+              8.0,
+              13.166666666666666
+            ],
+            "qualifikationen": [],
+            "schule": "Weber-Schule",
+            "prioritaet": "mittel"
+          }
+        ]
+      }
+    ]
+  }
+}

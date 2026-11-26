@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/33_to_102.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/33_to_102.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Schul-Erfahrung für Felix Mayer, während Finn Zimmermann einen leichten Verlust an Schulerfahrung hinnehmen muss; da keine hohen Prioritäten betroffen sind und die Fahrtzeiten neutral bleiben, ist dies vertretbar.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergeben sich keine negativen Auswirkungen, da die Prioritätszuordnung unverändert bleibt und alle Zuordnungen weiterhin deckungsgleich oder besser in Bezug auf Verfügbarkeit sind.",
+    "detail_level_2_assessment": "Finn Zimmermann verliert zwar etwas Erfahrungswissen (von Bauer- zu Schwarz-Schule), aber da er weder mit dem alten noch neuen Klienten Vorerfahrung hatte und die Fahrtzeit neutral ist, ist dieser Nachteil geringfügig."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "da keine hohen Prioritäten betroffen sind",
+        "reason": "The explanation explicitly states that no high priorities are affected ('keine hohen Prioritäten betroffen'), which directly contradicts the required fact that at least one high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1125,
+          "output_tokens": 110,
+          "total_tokens": 1235
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

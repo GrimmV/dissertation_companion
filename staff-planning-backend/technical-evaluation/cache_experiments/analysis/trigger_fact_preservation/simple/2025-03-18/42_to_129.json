@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/42_to_129.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/42_to_129.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer negativen Auswirkung bei Finn Zimmermann, da er einen hochpriorisierten Klienten gegen einen mittelpriorisierten tauscht und dabei Schul-Erfahrung verliert. Dies wird jedoch durch die deutliche Verbesserung der Zuordnung für Felix Mayer ausgeglichen, der nun einen hochpriorisierten Klienten mit viel mehr Schulerfahrung betreut.",
+    "detail_level_1_assessment": "Für hohe Prioritäten ergibt sich ein Trade-off: Finn Zimmermann verliert eine Hochprioritäts-Zuordnung, während Felix Mayer eine solche gewinnt. Da die Gesamtanzahl der Hochprioritäts-Betreuungen stabil bleibt, ist dies vertretbar, solange keine anderen kritischen Kriterien verletzt werden.",
+    "detail_level_2_assessment": "Die stärkste negative Einzelwirkung betrifft Finn Zimmermann, der von Ben Bauer (hoch) auf Anna Bauer (mittel) wechselt und seine Erfahrung an der Bauer-Schule (4 Tage) durch weniger Erfahrung an der Schwarz-Schule (2 Tage) ersetzt. Dies verschlechtert sowohl die Prioritätsabdeckung als auch die Kontinuität."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Da die Gesamtanzahl der Hochprioritäts-Betreuungen stabil bleibt",
+        "reason": "The explanation explicitly states that the total number of high-priority assignments remains stable ('Gesamtanzahl ... stabil bleibt') and describes a trade-off where one planner loses a high-priority client while another gains one. This directly contradicts the fact that a high-priority client becomes unassigned or loses coverage.",
+        "token_usage": {
+          "input_tokens": 1196,
+          "output_tokens": 143,
+          "total_tokens": 1339
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

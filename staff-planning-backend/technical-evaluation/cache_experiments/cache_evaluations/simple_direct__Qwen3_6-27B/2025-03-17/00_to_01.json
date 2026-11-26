@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 1,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/00_to_01.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten weiterhin bedient werden und keine hohen Prioritäten gefährdet sind. Es entstehen jedoch leichte Nachteile bei der Kontinuität und Schulbindung für einige Zuordnungen.",
+    "detail_level_1_assessment": "Keine Klienten mit hoher Priorität sind betroffen; die mittlere Priorität bleibt erhalten. Die Verfügbarkeit der Mitarbeiter deckt die Anforderungen der neuen Zuordnungen vollständig ab.",
+    "detail_level_2_assessment": "Tom Werner wechselt von Moritz Köhler (hohe Erfahrung) zu Tom Herrmann (niedrige Priorität), was einen Verlust an spezifischer Klientenerfahrung bedeutet. Marie Schröder verliert ihre direkte Bindung zur Müller-Schule zugunsten der Neumann-Schule, wo sie bereits Erfahrung hat, aber weniger stark repräsentiert war.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 8201,
+        "output_tokens": 201,
+        "total_tokens": 8402
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/00_to_01.json"
+}

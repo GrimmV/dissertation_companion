@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/01_to_06.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung tauscht zwei Zuordnungen aus, wobei die Prioritäten der Klienten (niedrig und mittel) gleich bleiben. Allerdings wird ein Mitarbeiter mit spezifischer Pflege-Qualifikation (Jonas Weber) einem Klienten ohne Qualifikationsbedarf zugewiesen, während er zuvor einen Klienten betreute, bei dem diese Erfahrung möglicherweise relevanter war oder zumindest vorhanden war.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten gibt es keine direkten negativen Auswirkungen durch diese spezifische Änderung, da weder Hannah Schmidt noch Anton Peters als 'hoch' priorisiert sind. Die Versorgung der Hochprioritätsklienten bleibt somit unberührt.",
+    "detail_level_2_assessment": "Bei der neu hinzugefügten Zuordnung von Jonas Weber zu Hannah Schmidt ist zu beachten, dass Weber zwar die Pflege-Qualifikation besitzt, diese aber nicht benötigt wird. Im Gegenzug verliert Niklas Mayer seine Zuordnung zu Hannah Schmidt, was neutral ist. Der Hauptnachteil liegt in der Ineffizienz: Jonas Weber hatte bereits 3 Tage Erfahrung mit Anton Peters, nun wechselt er zu Hannah Schmidt (keine explizite Erfahrung genannt), während Niklas Mayer zu Anton Peters geht (auch keine direkte Erfahrung). Dies bricht eine bestehende Routine auf, ohne klare Vorteile für die Qualität oder Sicherheit zu bieten."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Jonas Weber hatte bereits 3 Tage Erfahrung mit Anton Peters, nun wechselt er zu Hannah Schmidt (keine explizite Erfahrung genannt)",
+        "reason": "The explanation explicitly states that an employee (Jonas Weber) who had existing experience with a client is reassigned to a new client where no such experience exists, thereby communicating that familiarity decreases substantially for that assignment.",
+        "token_usage": {
+          "input_tokens": 1233,
+          "output_tokens": 135,
+          "total_tokens": 1368
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

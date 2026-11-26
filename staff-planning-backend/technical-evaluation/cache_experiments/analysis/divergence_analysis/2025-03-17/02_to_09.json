@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-17/02_to_09.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/02_to_09.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "over_caution",
+    "explanation": "Das Silver Label 'eher akzeptieren' wird korrekt angewendet, da keine kritischen Probleme (wie unversorgte Hochprioritäten oder extreme Fahrtzeiten >45 Min) vorliegen. Die LLM bewertet jedoch mit 'eher ablehnen', weil sie den Verlust von Erfahrungstagen bei Marie Schröder (von 2 auf 1 Tag) überbewertet. Gemäß der Richtlinie ist die reine Häufigkeit der Zusammenarbeit weniger wichtig als die Tatsache, ob sich Mitarbeiter und Klient kennen ('mit Erfahrung'). Da Marie Schröder weiterhin 'mit Erfahrung' eingestuft wird (Wert > 0), ist dies kein kritisches Risiko. Die LLM interpretiert diesen quantitativen Rückgang fälschlicherweise als signifikanten Qualitätsverlust, was zu einer unnötig vorsichtigen Ablehnung führt."
+  }
+}

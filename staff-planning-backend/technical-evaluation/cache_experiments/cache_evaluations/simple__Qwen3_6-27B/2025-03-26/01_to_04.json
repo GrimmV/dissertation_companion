@@ -1,0 +1,99 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 4,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/01_to_04.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Planung durch erhöhte Erfahrungswerte bei beiden betroffenen Mitarbeitern ohne negative Auswirkungen auf hoch priorisierte Klienten.",
+    "detail_level_1_assessment": "Da keine Klienten mit hoher Priorität betroffen sind, stehen der Verbesserung der Passgenauigkeit durch mehr Erfahrung keine kritischen Nachteile gegenüber.",
+    "detail_level_2_assessment": "Insbesondere für Tom Werner ist die Umstellung vorteilhaft, da er statt einer neuen Zuordnung nun einen bekannten Klienten (Moritz Köhler) und eine bekannte Schule betreut.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Tom Mayer (bis 2025-03-26) -> nachher: Moritz Köhler (bis 2025-03-27)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Mayer-Schule (0) (keine explizite Erfahrungseintragung in der Liste, aber Schule bekannt) -> nachher: Lehmann-Schule (12 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Tom Mayer (neue Zuordnung, keine Erfahrung) -> nachher: Moritz Köhler (6 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Tom Mayer (bis 2025-03-26)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (keine Erfahrung) -> nachher: Mayer-Schule (0) (4 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Moritz Köhler (keine Erfahrung) -> nachher: Tom Mayer (4 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: Moritz Köhler (vorher: unbekannt/neu -> nachher: 6 Tage), Tom Hoffmann: Tom Mayer (vorher: 4 Tage -> nachher: 4 Tage)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: Lehmann-Schule (vorher: unbekannt/neu -> nachher: 12 Tage), Tom Hoffmann: Mayer-Schule (0) (vorher: 4 Tage -> nachher: 4 Tage)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zugeordnete Klienten: Tom Werner (Moritz Köhler, mittel), Tom Hoffmann (Tom Mayer, niedrig). Keine hoch priorisierten Klienten betroffen.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4839,
+        "output_tokens": 262,
+        "total_tokens": 5101
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4960,
+        "output_tokens": 397,
+        "total_tokens": 5357
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1568,
+        "output_tokens": 140,
+        "total_tokens": 1708
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/01_to_04.json"
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/01_to_05.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/01_to_05.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Planung durch reduzierte maximale Fahrtzeiten und erhöhte Erfahrungswerte bei den Zuordnungen, ohne kritische Nachteile zu erzeugen.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität bleibt die Versorgung sicher gewährleistet, da keine negativen Auswirkungen auf deren spezifische Parameter erkennbar sind.",
+    "detail_level_2_assessment": "Besonders positiv ist der Anstieg der durchschnittlichen Erfahrung für Mitarbeiter mit hohem Anforderungsprofil von 2 auf 6,5 Tage sowie die Reduktion der maximalen Fahrtzeit von 30 auf 18 Minuten."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation highlights an increase in average experience (from 2 to 6.5 days) and states that critical disadvantages are avoided. It does not mention any substantial decrease in client or school familiarity for any assignment.",
+        "token_usage": {
+          "input_tokens": 1083,
+          "output_tokens": 108,
+          "total_tokens": 1191
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/06_to_20.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/06_to_20.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' fordert. Die Diff-Daten zeigen, dass zwar ein hochpriorisierter Klient (Max Bauer) neu zugeordnet wird, aber insgesamt die Anzahl der versorgten Hochprioritätsklienten von 2 auf 1 sinkt (ein anderer bleibt unzugeteilt oder wird durch eine niedrigere Priorität ersetzt, was im Kontext der Gesamtplanung als Verlust gilt). Die LLM erkennt zwar den Rückgang der Hochprioritätsklienten, stuft diesen jedoch nicht als kritisches Problem ein, sondern relativiert ihn durch positive Aspekte wie reduzierte Fahrtzeiten und gewonnene Schulerfahrung ab. Dies stellt eine Fehlbewertung der Priorität dar: Der Schutz der Hochprioritätsversorgung hat Vorrang vor allen anderen Optimierungen."
+  }
+}

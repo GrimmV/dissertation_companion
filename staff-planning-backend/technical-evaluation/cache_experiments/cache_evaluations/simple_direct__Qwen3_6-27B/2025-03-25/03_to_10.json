@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/03_to_10.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass ein Klient mit hoher Priorität (Julian Hofmann) einem Mitarbeiter (Clara Peters) zugeordnet wird, der weder Erfahrung an dieser Schule noch spezifische Qualifikationen für diesen Fall besitzt, was das Risiko erhöht.",
+    "detail_level_1_assessment": "Der hoch priorisierte Klient Julian Hofmann verliert die Zuordnung zu Tom Werner und erhält stattdessen Clara Peters, was aufgrund fehlender Schul- und Klientenerfahrung sowie mangelnder passender Qualifikationen problematisch ist.",
+    "detail_level_2_assessment": "Clara Peters hat nur eine Tag Erfahrung an der Braun-Schule und keine an der Wagner-Schule; zudem fehlt ihr die 'pflege'-Qualifikation, während Tom Werner zwar auch keine Pflege-Qualifikation hatte, aber durch seine allgemeine Verfügbarkeit und andere Erfahrungen flexibler war – hier wird jedoch primär die fehlende Passung bei Clara Peters kritisch.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 6960,
+        "output_tokens": 218,
+        "total_tokens": 7178
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/03_to_10.json"
+}

@@ -1,0 +1,121 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 13,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_13.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Erfahrungswerte bei mehreren Mitarbeitern und einem kritischen Risiko für die Vertretungsqualität, was die Stabilität der Planung gefährdet.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung zwar gesichert, jedoch wird Clara Peters eine Vertretung zugewiesen, deren Kompetenzniveau (mittel) unter dem vorherigen (hoch) liegt, was das Risiko für diesen wichtigen Bereich erhöht.",
+    "detail_level_2_assessment": "Tom Hoffmann erhält einen Klienten mit hoher Priorität ohne jegliche Vorerfahrung, während Finn Bauer seine Schulzuweisung verliert; diese Kombination aus neuem Kontakt bei hohem Anspruch und Verlust etablierter Routinen ist negativ.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-25",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (12 Tage) -> nachher: Mayer-Schule (0) (keine explizite Erfahrungseintragung, aber Schulscore vorhanden)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Clara Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: Julian Hofmann (hoch, bis 2025-03-25) -> nachher: Max Lehmann (mittel, bis 2025-03-25)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine direkte Erfahrung mit Julian Hofmann -> nachher: Keine direkte Erfahrung mit Max Lehmann",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Finn Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-25 -> nachher: 2025-03-27",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (1) (Score 4) -> nachher: Lehmann-Schule (Score 14)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Tom Mayer (niedrig, bis 2025-03-25) -> nachher: Julian Hofmann (hoch, bis 2025-03-25)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 4 Tage Erfahrung mit Tom Mayer -> nachher: Keine Erfahrung mit Julian Hofmann",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 8904,
+        "output_tokens": 131,
+        "total_tokens": 9035
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 9025,
+        "output_tokens": 705,
+        "total_tokens": 9730
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1581,
+        "output_tokens": 184,
+        "total_tokens": 1765
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/04_to_13.json"
+}

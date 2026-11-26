@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 164,
+  "parent_index": 54,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/54_to_164.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Versorgungssituation, da ein Klient mit hoher Priorität (Ben Bauer) zugunsten eines Klienten mit mittlerer Priorität zurückgestuft wird, was gegen das primäre Ziel verstößt.",
+    "detail_level_1_assessment": "Obwohl Finn Zimmermann nun mehr Schulerfahrung hat, wird der hochpriorisierte Klient Ben Bauer nicht mehr bedient, während Felix Mayer weiterhin einen Hochprioritätsklienten betreut.",
+    "detail_level_2_assessment": "Der kritische Nachteil liegt in der Degradierung von Ben Bauers Prioritätsstatus von 'hoch' auf 'mittel', wodurch dessen Bedarf an qualifizierter Betreuung durch einen unerfahrenen Mitarbeiter (Niklas Koch) unzureichend gedeckt erscheint.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Ben Bauer (0 Tage) -> nachher: Niklas Koch (2 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (hoch, diabetes) -> nachher: Niklas Koch (mittel, keine speziellen Qualifikationen)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (0 Tage Erfahrung) -> nachher: Bauer-Schule (8 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Max Bauer (0 Tage) -> nachher: Ben Bauer (0 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorität Finn Zimmermann: vorher: hoch (Ben Bauer) -> nachher: mittel (Niklas Koch); Priorität Felix Mayer: vorher: hoch (Max Bauer) -> nachher: hoch (Ben Bauer)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher: keine Erfahrung mit Ben Bauer -> nachher: keine Erfahrung mit Niklas Koch; Felix Mayer: vorher: keine Erfahrung mit Max Bauer -> nachher: keine Erfahrung mit Ben Bauer",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher: Bauer-Schule (4 Tage) -> nachher: Schwarz-Schule (19 Tage); Felix Mayer: vorher: Schröder-Schule (0) (29 Tage) -> nachher: Bauer-Schule (22 Tage)",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 278,
+        "total_tokens": 5056
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 322,
+        "total_tokens": 5221
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1423,
+        "output_tokens": 186,
+        "total_tokens": 1609
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/54_to_164.json"
+}

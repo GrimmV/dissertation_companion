@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-20/01_to_05.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/01_to_05.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung als 'eher ablehnen', weil sie den Verlust der Erfahrung von Lena Walter mit dem Klienten und der Schule überbewertet. Die Referenzrichtlinie stellt jedoch klar, dass Erfahrung eine untergeordnete Rolle spielt im Vergleich zur Versorgung hochpriorisierter Klienten und der Verfügbarkeit. Da keine kritischen Probleme (wie unversorgte Hochprioritätsklienten oder extreme Fahrtzeiten) vorliegen und das Silver Label 'eher akzeptieren' lautet, ist die negative Bewertung durch die Überbewertung des Erfahrungsaspekts begründet."
+  }
+}

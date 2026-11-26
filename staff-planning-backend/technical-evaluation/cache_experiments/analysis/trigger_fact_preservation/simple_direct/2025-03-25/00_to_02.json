@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/00_to_02.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/00_to_02.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung stellt einen neutralen Tausch zwischen zwei mittelprioritären Klienten dar, wobei die Kontinuität für Moritz Köhler leicht verbessert wird.",
+    "detail_level_1_assessment": "Keine hochpriorisierten Klienten sind betroffen; beide involvierten Klienten haben eine mittlere Priorität und werden weiterhin bedient.",
+    "detail_level_2_assessment": "Tom Werner erhält nun Max Lehmann zugewiesen, obwohl er bereits Erfahrung mit Moritz Köhler hat; Finn Bauer übernimmt Moritz Köhler, was seine Schul- und Klientenerfahrung reduziert, aber da keine kritischen Kriterien verletzt werden, ist dies vertretbar."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Finn Bauer übernimmt Moritz Köhler, was seine Schul- und Klientenerfahrung reduziert",
+        "reason": "The explanation explicitly states that Finn Bauer's school and client experience is reduced ('reduziert') by taking over Moritz Köhler. This aligns with the fact that familiarity/experience decreases.",
+        "token_usage": {
+          "input_tokens": 1098,
+          "output_tokens": 124,
+          "total_tokens": 1222
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

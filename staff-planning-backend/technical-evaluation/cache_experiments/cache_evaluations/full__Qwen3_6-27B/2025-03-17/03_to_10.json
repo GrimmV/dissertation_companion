@@ -1,0 +1,115 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/03_to_10.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Effizienz durch reduzierte Fahrtzeiten und erhöht die Erfahrungswerte, während kritische Konflikte vermieden werden.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten wird die Abdeckung stabil gehalten, da Marie Schröder trotz verlängerter Einsatzzeit weiterhin verfügbar bleibt und keine neuen Verfügbarkeitslücken entstehen.",
+    "detail_level_2_assessment": "Marie Schröder hat eine leicht verlängerte Einsatzdauer und minimal längere Fahrtzeit, was jedoch vertretbar ist, da sie damit ihre fehlende Erfahrung ausgleicht und der Gesamtkontext positiv bewertet wird.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:00 -> nachher: 11:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:30 -> nachher: 14:50",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 26 min -> nachher: 28 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emily Neumann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 14:50 -> nachher: 13:00",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 14 min -> nachher: 11 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit: vorher: 20:40 -> nachher: 19:30, Maximale Fahrtzeit: vorher: 26:00 -> nachher: 28:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Anzahl Mitarbeiter ohne Erfahrung: vorher: 2 -> nachher: 1",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Anzahl Mitarbeiter ohne Erfahrung: vorher: 2 -> nachher: 1",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Voller Zeitraum (vollständig abgedeckt): vorher: 3 -> nachher: 2",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Voller Zeitraum (Konflikt): vorher: 3 -> nachher: 2",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2222,
+        "output_tokens": 328,
+        "total_tokens": 2550
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1526,
+        "output_tokens": 431,
+        "total_tokens": 1957
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1520,
+        "output_tokens": 156,
+        "total_tokens": 1676
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/03_to_10.json"
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 5,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/01_to_05.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einem Verlust an Erfahrungswissen bei Lina Walter, da sie von einer bekannten Zuordnung (Jonas Hoffmann) auf eine unbekannte (Hannah Schmidt) wechselt. Zwar verbessert sich die Qualifikationspassung für den Klienten, doch der Mangel an Vorerfahrung ist ein negatives Kriterium.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung stabil, jedoch verliert das Team durch den Wechsel von Jonas Hoffmann zu Hannah Schmidt bei Lina Walter wertvolle Kontinuität und Vertrautheit mit dem Klienten.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Lina Walter verschlechtert sich die Erfahrungskomponente signifikant: Sie geht von 1 Tag Erfahrung mit Jonas Hoffmann auf 0 Tage mit Hannah Schmidt zurück, was das Risiko erhöht, dass unerwartete Situationen nicht optimal bewältigt werden können.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Hannah Schmidt (0 Tage) -> nachher: Jonas Hoffmann (0 Tage)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (7 Tage) -> nachher: Schmid-Schule (7 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Jonas Hoffmann (1 Tag) -> nachher: Hannah Schmidt (0 Tage)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Hoffmann (hoch, pflege-Qualifikation passt) -> nachher: Hannah Schmidt (niedrig, keine Qualifikation nötig)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Niklas Mayer: vorher: keine Erfahrung mit Jonas Hoffmann -> nachher: keine Erfahrung mit Jonas Hoffmann; Lina Walter: vorher: 1 Tag Erfahrung mit Jonas Hoffmann -> nachher: keine Erfahrung mit Hannah Schmidt",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Niklas Mayer: vorher: keine spezifische Schul-Erfahrung für Schmid-Schule (allgemein 7 Tage) -> nachher: keine spezifische Schul-Erfahrung für Schmid-Schule (allgemein 7 Tage); Lina Walter: vorher: 3 Tage Erfahrung mit Schmid-Schule -> nachher: keine spezifische Schul-Erfahrung für Schmid-Schule (allgemein 2 Tage)",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 3993,
+        "output_tokens": 268,
+        "total_tokens": 4261
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4114,
+        "output_tokens": 322,
+        "total_tokens": 4436
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1413,
+        "output_tokens": 221,
+        "total_tokens": 1634
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/01_to_05.json"
+}

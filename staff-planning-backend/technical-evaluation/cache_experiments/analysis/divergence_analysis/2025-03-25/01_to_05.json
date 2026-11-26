@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-25/01_to_05.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/01_to_05.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label 'eher akzeptieren' lautet, da keine kritischen Regeln (wie unversorgte Hochprioritätsklienten oder extreme Fahrtzeiten >45 Min) ausgelöst werden. Die LLM überschätzt die negativen Auswirkungen von leichten Planungsanpassungen (z.B. kleine Verschiebungen der Tagesenden) und gewichtet den Verlust von Erfahrung bei einzelnen Klienten stärker als die Referenzrichtlinie, die betont, dass die reine Bekanntheit wichtiger ist als die Häufigkeit der Zusammenarbeit."
+  }
+}

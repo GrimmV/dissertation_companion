@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/02_to_09.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/02_to_09.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Qualität der Planung für hochpriorisierte Klienten durch den Verlust von Erfahrungswerten und unvollständige Abdeckung, obwohl keine kritischen Ausfälle vorliegen.",
+    "detail_level_1_assessment": "Bei hochpriorisierten Klienten geht die gesamte vorhandene Schulerfahrung verloren (von 8 auf 0 Tage) und es entsteht eine neue Zuordnung ohne jegliche Vorerfahrung mit dem Klienten.",
+    "detail_level_2_assessment": "Finn Zimmermann verliert seine bisherige Erfahrung an der Schule und deckt einen längeren Zeitraum ab, was zwar positiv klingt, aber durch das Fehlen von Kontextwissen kompensiert wird; gleichzeitig muss Felix Mayer ebenfalls ohne Schul-Erfahrung arbeiten."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Bei hochpriorisierten Klienten geht die gesamte vorhandene Schulerfahrung verloren (von 8 auf 0 Tage)",
+        "reason": "The explanation explicitly states that school experience is lost entirely (from 8 to 0 days) for high-priority clients, which directly confirms a substantial decrease in client/school familiarity.",
+        "token_usage": {
+          "input_tokens": 1111,
+          "output_tokens": 126,
+          "total_tokens": 1237
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/00_to_03.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/00_to_03.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Planungslage durch den Verlust bestehender Klientenkenntnisse bei zwei Mitarbeitern, obwohl die Priorisierung der Klienten insgesamt neutral bleibt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten gibt es keine kritischen Ausfälle, da Sophie Meyer weiterhin bedient wird, jedoch ändert sich der zuständige Mitarbeiter ohne vorherige Erfahrung.",
+    "detail_level_2_assessment": "Besonders negativ ist der Wechsel von Niklas Mayer, der seine Kenntnis von Sophie Meyer verliert und stattdessen Anton Peters betreut, dessen Schulzugehörigkeit zwar bekannter ist, aber die fehlende persönliche Beziehung zum neuen Klienten das Risiko erhöht."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Verlust bestehender Klientenkenntnisse bei zwei Mitarbeitern",
+        "reason": "The explanation explicitly states the loss of existing client knowledge ('Verlust bestehender Klientenkenntnisse') for two employees, which directly corresponds to the fact that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1097,
+          "output_tokens": 110,
+          "total_tokens": 1207
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

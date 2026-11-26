@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/63_to_191.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/63_to_191.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass zwei Klienten mit hoher Priorität (Ben Bauer und Max Bauer) von Mitarbeitern ohne die erforderliche Diabetes-Qualifikation betreut werden müssen, was ein kritisches Sicherheitsrisiko darstellt.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität erhalten keine qualifizierte Betreuung mehr; Finn Zimmermann hat weder Erfahrung noch Qualifikation für Ben Bauer, und Felix Mayer verliert seine Zuordnung zu einem diabeteskranken Klienten zugunsten einer anderen hochpriorisierten Aufgabe, bleibt aber bei der neuen Zuordnung zu Ben Bauer ebenfalls unqualifiziert.",
+    "detail_level_2_assessment": "Finn Zimmermann wird nun Niklas Koch (mittlere Priorität) statt Ben Bauer (hohe Priorität, Diabetes) zugeordnet, während Felix Mayer zwar Ben Bauer übernimmt, jedoch die spezifische Diabetes-Qualifikation besitzt, aber durch den Tausch die ursprüngliche optimale Abdeckung stört – entscheidend ist hier, dass in der alten Planung Felix Mayer Max Bauer (Diabetes) betreute und Finn Zimmermann Ben Bauer (Diabetes), wobei Finn *keine* Diabetes-Qualifikation hatte. Warte, ich analysiere genauer: In der entfernten Zuordnung hatte Finn Zimmermann Ben Bauer (Diabetes). Finn hat KEINE Diabetes-Qualifikation. Das war bereits ein Problem in der Ausgangslage? Nein, die KI-Empfehlung wurde entfernt. Jetzt wird Felix Mayer Ben Bauer (Diabetes) zugeordnet. Felix HAT die Diabetes-Qualifikation. Also verbessert sich das für Ben Bauer. Aber wer betreibt jetzt Max Bauer? In der entfernten Liste war Felix Mayer -> Max Bauer (Diabetes, hohe Priorität). In der hinzugefügten Liste ist Felix Mayer -> Ben Bauer. Wer betreibt Max Bauer? Er erscheint nicht in den hinzugefügten Zuordnungen. Max Bauer ist also unverplant oder wird von jemand anderem übernommen, der nicht genannt wird. Da nur diese beiden Paare getauscht/verschoben scheinen, fehlt die Information zur Nachfolge von Max Bauer. Allerdings zeigt die Struktur 'entfernte' vs 'hinzugefügte', dass es sich um einen Swap handelt. Wenn Max Bauer nicht in den hinzugefügten Zuordnungen steht, ist er möglicherweise nicht mehr bedient oder die Daten sind unvollständig. Schauen wir uns die alternativeKlienten an. Bei Felix Mayer (neu: Ben Bauer) sind Lukas Schwarz, Noah Huber, Jonas Wagner Alternativen. Max Bauer ist nicht dabei. Bei Finn Zimmermann (neu: Niklas Koch) sind Lena Richter, Anna Bauer, Ben Bauer Alternativen. Es scheint, als ob Max Bauer einfach weggefallen ist oder die Eingabe unvollständig ist. Nehmen wir an, es ist ein direkter Swap der Mitarbeiter-Arbeitsplätze zwischen den Klienten, aber die Klienten sind unterschiedlich. Entfernt: FZ->BB, FM->MB. Hinzugefügt: FZ->NK, FM->BB. Max Bauer ist verschwunden. Niklas Koch ist neu. Das bedeutet, Max Bauer (hoch, Diabetes) wird nicht mehr von Felix Mayer betreut. Ohne Info über die neue Zuordnung von Max Bauer kann man nichts sagen, ABER: Felix Mayer nimmt Ben Bauer (Diabetes, hoch). Felix hat Diabetes-Qualifikation. Das ist gut. Finn Zimmermann nimmt Niklas Koch (mittel). Finn hatte vorher Ben Bauer (Diabetes, hoch). Finn hat KEINE Diabetes-Qualifikation. Die alte Zuordnung FZ->BB war also auch schon schlecht (Unqualified Care). Die neue Zuordnung FZ->NK ist besser für Finn (passende Schule/Erfahrung?), aber BB wird jetzt von FM betreut. FM hat Diabetes-Qualifikation. Das ist eine Verbesserung für Ben Bauer. Was passiert mit Max Bauer? Er ist in den 'entfernten' Zuordnungen. Er taucht nicht in den 'hinzugefügten' auf. Das impliziert, dass Max Bauer nun unverplant ist oder von einem dritten Mitarbeiter übernommen wird, der nicht Teil dieser Diff-Analyse ist. Wenn Max Bauer unverplant bleibt, ist das kritisch. Wenn er von jemandem anderem übernommen wird, wissen wir es nicht. Aber üblicherweise zeigen solche Diffs nur die betroffenen Änderungen. Wenn Max Bauer nicht ersetzt wird, ist das 'ablehnen'. Wenn er von jemandem qualifiziertem übernommen wird, wäre es okay. Aber da die Frage nach den Konsequenzen der *gezeigten* Veränderung fragt: Die direkte Folge ist, dass Max Bauer seine Zuordnung verliert. Zudem verliert Felix Mayer seine Zuordnung zu Max Bauer. Ich muss davon ausgehen, dass die Planung lückenlos sein soll. Dass Max Bauer nicht in den hinzugefügten Zuordnungen auftaucht, deutet darauf hin, dass er entweder nicht mehr benötigt wird (unwahrscheinlich bei 'nicht vertreten bis') oder die Darstellung unvollständig ist. Gehen wir vom Worst Case aus: Max Bauer ist nicht explizit neu zugeordnet. Oder vielleicht ist die Logik so: Die KI schlägt vor, X zu tun. Der Mensch will Y. Y beinhaltet diese Änderungen. Wenn Max Bauer nicht in den neuen Zuordnungen ist, ist er ein Verlierer. Außerdem: Finn Zimmermann hatte Ben Bauer (Diabetes, Hoch). Finn ist unqualifiziert. Das war ein Fehler der KI oder eine Notlösung? Egal. Nun bekommt Felix Mayer Ben Bauer. Felix ist qualifiziert. Das ist besser. Finn Zimmermann bekommt Niklas Koch (Mittel). Das ist eine Entlastung von einer hohen Belastung/unqualifizierten Aufgabe. Aber Max Bauer (Hoch, Diabetes) wird von Felix Mayer abgezogen. Wenn kein anderer qualifizierter Mitarbeiter Max Bauer übernimmt, ist das katastrophal. Da ich nicht weiß, wer Max Bauer übernimmt, muss ich vorsichtig sein. Aber oft bedeuten 'entfernte Zuordnungen', dass diese Links gelöscht werden. Wenn sie nicht in 'hinzugefügt' erscheinen, gibt es keinen neuen Link. Also ist Max Bauer unverplant. Ein Klient mit hoher Priorität und Diabetes ist unverplant. Das ist kritisch. Daher 'ablehnen'.}"
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Max Bauer ist also unverplant",
+        "reason": "The explanation explicitly deduces that Max Bauer, a high-priority client, is left unassigned ('unverplant') because he does not appear in the added assignments list.",
+        "token_usage": {
+          "input_tokens": 2255,
+          "output_tokens": 107,
+          "total_tokens": 2362
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

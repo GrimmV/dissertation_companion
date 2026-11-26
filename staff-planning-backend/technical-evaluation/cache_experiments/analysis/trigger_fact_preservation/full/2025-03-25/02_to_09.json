@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/02_to_09.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "high_priority_früher_goes_down"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/02_to_09.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer kritischen Verschlechterung bei der Erfahrung mit der Schule für hochpriorisierte Klienten, was die Qualität der Betreuung gefährdet. Obwohl die Fahrtzeiten sich verbessern, überwiegen die negativen Auswirkungen auf das Fachwissen und die Kontinuität.",
+    "detail_level_1_assessment": "Bei Klienten mit hoher Priorität nimmt die Anzahl der Zuweisungen ohne schulische Erfahrung von 1 auf 2 zu, während der durchschnittliche Erfahrungsindex sinkt. Dies stellt ein deutliches Risiko für die Versorgungsqualität dieser sensiblen Gruppe dar.",
+    "detail_level_2_assessment": "Tom Werner erhält eine Verlängerung seines Einsatzes bis 15:00 Uhr trotz fehlender spezifischer Schul-Erfahrung, was im Gegensatz zur KI-Empfehlung steht und die negative Auswirkung auf den Erfahrungsparameter verstärkt."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_früher_goes_down",
+      "rule_name": "high_priority_früher_goes_down",
+      "severity": "caution",
+      "statement": "The timing or availability situation worsens for high-priority clients.",
+      "judgment": {
+        "fact_id": "high_priority_früher_goes_down",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Die Änderung führt zu einer kritischen Verschlechterung bei der Erfahrung mit der Schule für hochpriorisierte Klienten",
+        "reason": "The explanation explicitly states that the change leads to a critical deterioration ('kritischen Verschlechterung') for high-priority clients, which aligns with the fact that the situation worsens.",
+        "token_usage": {
+          "input_tokens": 1143,
+          "output_tokens": 129,
+          "total_tokens": 1272
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

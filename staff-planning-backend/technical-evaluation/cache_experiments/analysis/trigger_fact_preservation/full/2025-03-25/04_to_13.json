@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/04_to_13.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_13.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einem signifikanten Verlust an Erfahrungswerten bei Klienten mit mittlerer und niedriger Priorität, was die Qualität der Betreuung mindert. Zwar verbessert sich die Verfügbarkeit für Finn Bauer leicht, doch dies kompensiert nicht den negativen Effekt auf das Gesamtsystem durch den fehlenden Erfahrungsbezug.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität gibt es keine direkten negativen Auswirkungen auf die Versorgungssicherheit oder Tagesplanungslänge, da diese Kriterien hier nicht betroffen sind. Allerdings verschlechtert sich die Situation für mittel- und niedrigpriorisierte Klienten deutlich, da bestehende Erfahrungszuordnungen entfernt werden.",
+    "detail_level_2_assessment": "Besonders kritisch ist der Fall von Tom Werner, der seine gesamte Klientenerfahrung verliert (von 6 Tagen auf Keine), sowie die allgemeine Statistiken zeigen, dass sowohl bei Klienten als auch Schulen die Anzahl der Mitarbeiter mit Vorerfahrung auf null sinkt."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tom Werner, der seine gesamte Klientenerfahrung verliert (von 6 Tagen auf Keine)",
+        "reason": "The explanation explicitly states that client experience is lost entirely for a specific case (Tom Werner) and generally drops to zero, which directly confirms the substantial decrease in familiarity/experience.",
+        "token_usage": {
+          "input_tokens": 1162,
+          "output_tokens": 119,
+          "total_tokens": 1281
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

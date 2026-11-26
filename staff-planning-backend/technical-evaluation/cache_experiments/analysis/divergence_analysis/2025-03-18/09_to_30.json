@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/09_to_30.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/09_to_30.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Das Silver Label gibt 'ablehnen' vor, da ein hochpriorisierter Klient (Max Bauer) nicht mehr versorgt wird ('high_priority_client_unassigned'). Die LLM bewertet dies jedoch nur mit 'eher ablehnen'. Obwohl die LLM den Rückgang der bedienten Hochprioritätsklienten korrekt identifiziert, stuft sie das Risiko als weniger kritisch ein als die Referenzrichtlinie, die einen solchen Deckungsverlust als kritisches Problem definiert."
+  }
+}

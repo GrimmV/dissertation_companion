@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/01_to_05.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/01_to_05.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einem Verlust an Erfahrungswissen bei Lina Walter, da sie von einer bekannten Zuordnung (Jonas Hoffmann) auf eine unbekannte (Hannah Schmidt) wechselt. Zwar verbessert sich die Qualifikationspassung für den Klienten, doch der Mangel an Vorerfahrung ist ein negatives Kriterium.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung stabil, jedoch verliert das Team durch den Wechsel von Jonas Hoffmann zu Hannah Schmidt bei Lina Walter wertvolle Kontinuität und Vertrautheit mit dem Klienten.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Lina Walter verschlechtert sich die Erfahrungskomponente signifikant: Sie geht von 1 Tag Erfahrung mit Jonas Hoffmann auf 0 Tage mit Hannah Schmidt zurück, was das Risiko erhöht, dass unerwartete Situationen nicht optimal bewältigt werden können."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Sie geht von 1 Tag Erfahrung mit Jonas Hoffmann auf 0 Tage mit Hannah Schmidt zurück",
+        "reason": "The explanation explicitly states that experience drops from 1 day to 0 days for the assignment, which directly confirms a substantial decrease in client familiarity.",
+        "token_usage": {
+          "input_tokens": 1151,
+          "output_tokens": 113,
+          "total_tokens": 1264
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

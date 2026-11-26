@@ -1,0 +1,13 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 117,
+  "parent_index": 38,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/38_to_117.json",
+  "components": {
+    "number_added": 5,
+    "added_removed_difference": 0,
+    "high_priority_clients_affected": 2,
+    "priority_changes": 2
+  },
+  "complexity": 9
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/02_to_09.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Effizienz durch reduzierte Fahrtzeiten bei hohen Prioritäten, während die Erfahrungswerte sich nur neutral verschieben und keine kritischen Lücken entstehen.",
+    "detail_level_1_assessment": "Bei Klienten mit hoher Priorität sinkt die durchschnittliche Fahrtzeit deutlich von 7 auf 2 Minuten, was positiv ist, da sie weit unter der kritischen Schwelle von 45 Minuten liegt; gleichzeitig wird auch hier Erfahrung vorhanden statt fehlend.",
+    "detail_level_2_assessment": "Jonas Weber verliert zwar seine Vorerfahrung bei einem mittleren Klienten (von 3 Tagen auf keine), gewinnt aber an Zeitflexibilität (Endzeit früher); da Erfahrung primär binär (Vorhandensein) bewertet wird und er nun ohnehin keine mehr hat, ist dieser Verlust weniger gravierend als der systemische Gewinn.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 12:45",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Jonas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:45 -> nachher: 12:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 3 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 12:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "<Prio hoch>: durchschnitt: 7:00 -> 2:00, <Prio mittel>: durchschnitt: 3:00 -> 7:00, <Prio niedrig>: durchschnitt: 2:00 -> 3:00",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "<Prio hoch>: ohne_erfahrung: 1 -> 0, mit_erfahrung: 0 -> 1; <Prio mittel>: mit_erfahrung: 1 -> 0, ohne_erfahrung: 0 -> 1",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "<Prio hoch>: ohne_erfahrung: 1 -> 0, mit_erfahrung: 0 -> 1; <Prio mittel>: mit_erfahrung: 1 -> 0, ohne_erfahrung: 0 -> 1",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2251,
+        "output_tokens": 283,
+        "total_tokens": 2534
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1517,
+        "output_tokens": 425,
+        "total_tokens": 1942
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1492,
+        "output_tokens": 207,
+        "total_tokens": 1699
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/02_to_09.json"
+}

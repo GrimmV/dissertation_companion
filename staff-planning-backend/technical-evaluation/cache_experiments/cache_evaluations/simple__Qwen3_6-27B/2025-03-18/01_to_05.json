@@ -1,0 +1,78 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 5,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/01_to_05.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Planungslage durch den Verlust wertvoller Erfahrungswerte bei Finn Zimmermann, ohne dass dies durch andere Vorteile ausgeglichen wird.",
+    "detail_level_1_assessment": "Für den Klienten bedeutet der Wechsel von Lena Richter zu Anna Bauer einen kompletten Verlust der bisherigen Kontinuität und Beziehungspflege, was das Risiko für Missverständnisse erhöht.",
+    "detail_level_2_assessment": "Der spezifische Effekt auf die Zuordnung Finn Zimmermann ist negativ, da er sowohl seine langjährige Erfahrung mit dem Klienten (von 13 auf 0 Tage) als auch mit der Schule (von 13 auf 2 Tage) verliert.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Lena Richter (13 Tage) -> nachher: Anna Bauer (0 Tage)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Klein-Schule (13 Tage) -> nachher: Schwarz-Schule (2 Tage)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-18 -> nachher: 2025-03-18",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorität: vorher: niedrig -> nachher: mittel",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tage: vorher: 13 -> nachher: 0",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tage: vorher: 13 -> nachher: 2",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2725,
+        "output_tokens": 174,
+        "total_tokens": 2899
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2846,
+        "output_tokens": 232,
+        "total_tokens": 3078
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1256,
+        "output_tokens": 170,
+        "total_tokens": 1426
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/01_to_05.json"
+}

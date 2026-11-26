@@ -1,0 +1,136 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/02_to_08.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Planungsqualität für zwei Mitarbeiter (Niklas Weber und Emily Neumann), da deren Arbeitsende später liegt als das des Klienten, was gegen die Anforderung verstößt, dass der Mitarbeiterplan kürzer sein sollte. Zwar verbessert sich die Erfahrungssituation für Tom Werner positiv, doch dies kann die negativen Auswirkungen auf die anderen Zuordnungen nicht vollständig kompensieren.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten gibt es keine direkten negativen Auswirkungen, da keine hohen Prioritäten betroffen sind. Allerdings verschlechtern sich die Bedingungen für mittelpriorisierte Klienten durch die verlängerten Arbeitszeiten der Mitarbeiter Niklas Weber und Emily Neumann im Verhältnis zum Klientenbedarf.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Niklas Weber endet der Arbeitstag nun erst um 13:00 Uhr, während der Klient bereits um 9:52 Uhr fertig ist; dieser Mismatch ist kritisch, da der Mitarbeiter länger verfügbar sein muss als benötigt. Ähnliches gilt für Emily Neumann, deren Tag bis 14:50 Uhr reicht, obwohl der Klient nur bis 13:00 Uhr betreut wird.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:15 -> nachher: 9:52",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 6 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 14:50 -> nachher: 13:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 28 min -> nachher: 26 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Niklas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 9:52 -> nachher: 13:00",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 4 min -> nachher: 15 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emily Neumann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:00 -> nachher: 14:50",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 11 min -> nachher: 14 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "durchschnitt: vorher: 14:20 -> nachher: 15:45, max: vorher: 28:00 -> nachher: 26:00, min: vorher: 4:00 -> nachher: 8:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "mit_erfahrung: vorher: 2 -> nachher: 2, ohne_erfahrung: vorher: 1 -> nachher: 2, durchschnittlich_erfahrung: vorher: 1.5 -> nachher: 3.5",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "mit_erfahrung: vorher: 2 -> nachher: 2, ohne_erfahrung: vorher: 1 -> nachher: 2, durchschnittlich_erfahrung: vorher: 1.5 -> nachher: 6.5",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "hoch: vorher: 0 -> nachher: 0, mittel: vorher: 3 -> nachher: 4, niedrig: vorher: 1 -> nachher: 0",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "voller_zeitraum: vorher: 3 -> nachher: 4, teilweiser_zeitraum: vorher: 0 -> nachher: 0, durchschnittlich_fehlend: vorher: 0 -> nachher: 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "voller_zeitraum: vorher: 3 -> nachher: 4, teilweiser_zeitraum: vorher: 0 -> nachher: 0",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2243,
+        "output_tokens": 527,
+        "total_tokens": 2770
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1655,
+        "output_tokens": 565,
+        "total_tokens": 2220
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1802,
+        "output_tokens": 281,
+        "total_tokens": 2083
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/02_to_08.json"
+}

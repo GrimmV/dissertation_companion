@@ -1,0 +1,153 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/02_to_08.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Qualifikationserfahrung für hochpriorisierte Klienten, was die Kontinuität gefährdet. Zwar verbessern sich einige Fahrtzeiten, dies kann den Verlust an fachlicher Passgenauigkeit jedoch nicht kompensieren.",
+    "detail_level_1_assessment": "Bei Klienten mit hoher Priorität nimmt die Anzahl der Zuordnungen mit Erfahrung ab (von 3 auf 2), während unerfahrene Zuordnungen zunehmen. Dies stellt ein Risiko für die Versorgungsqualität bei diesen sensiblen Fällen dar.",
+    "detail_level_2_assessment": "Tom Lehmann verliert seine erfahrene Zuordnung zugunsten einer neuen ohne Erfahrung und hat gleichzeitig eine längere Fahrtzeit, obwohl diese noch unter der kritischen Schwelle liegt. Der Qualitätsverlust durch fehlende Vorerfahrung wiegt schwerer als der neutrale Effekt der moderaten Fahrtdauer.",
+    "änderungen": [
+      {
+        "ma": "Lukas Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 1 min -> nachher: 1 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: 1 Tage",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 17 min -> nachher: 2 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tom Lehmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 10 min -> nachher: 25 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: 1 Tage",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 2 min -> nachher: 2 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emily Herrmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 18 min -> nachher: 1 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 45 min -> nachher: 30 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "durchschnittliche Fahrtzeit hoch: vorher: 9:30 -> nachher: 14:45, durchschnittliche Fahrtzeit mittel: vorher: 45:00 -> nachher: 1:00, durchschnittliche Fahrtzeit niedrig: vorher: 10:00 -> nachher: 1:00",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "mit Erfahrung (hoch): vorher: 3 -> nachher: 2, ohne Erfahrung (hoch): vorher: 1 -> nachher: 2",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "mit Erfahrung (hoch): vorher: 4 -> nachher: 2, ohne Erfahrung (hoch): vorher: 0 -> nachher: 2, durchschnittlich Erfahrung (hoch): vorher: 3.75 -> nachher: 3",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2263,
+        "output_tokens": 288,
+        "total_tokens": 2551
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1901,
+        "output_tokens": 806,
+        "total_tokens": 2707
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1761,
+        "output_tokens": 218,
+        "total_tokens": 1979
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/02_to_08.json"
+}

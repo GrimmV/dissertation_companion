@@ -1,0 +1,68 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/02_to_07.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Planung durch den Einsatz eines erfahrenen Mitarbeiters, was ein starkes positives Kriterium ist. Der Nachteil des früheren Abgangs wird durch den neutralen Effekt auf das Ende der Klientenbetreuung und die Wichtigkeit der Erfahrung relativiert.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist sichergestellt, dass nun ein Mitarbeiter mit direkter Vorerfahrung eingesetzt wird, was die Qualität der Betreuung signifikant steigert und Risiken minimiert.",
+    "detail_level_2_assessment": "Obwohl Tom Werner früher (um ca. 4 Stunden) gehen muss als zuvor geplant, bleibt dies im Rahmen einer vertretbaren Anpassung, da die neutrale Auswirkung auf den Klienten-Zeitpunkt zeigt, dass die Kernbedürfnisse weiterhin gedeckt sind.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:15 -> nachher: 11:30",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "mit_erfahrung: vorher: 0 -> nachher: 1, ohne_erfahrung: vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "voller_zeitraum: vorher: 0 -> nachher: 1, teilweiser_zeitraum: vorher: 1 -> nachher: 0",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2221,
+        "output_tokens": 162,
+        "total_tokens": 2383
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1276,
+        "output_tokens": 151,
+        "total_tokens": 1427
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1188,
+        "output_tokens": 194,
+        "total_tokens": 1382
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/02_to_07.json"
+}

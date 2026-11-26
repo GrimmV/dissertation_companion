@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-27/01_to_05.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/01_to_05.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung als 'eher ablehnen', primär aufgrund des Verlusts von Erfahrungswerten (insbesondere bei Tom Lehmann und Lukas Köhler). Dies widerspricht der Referenzrichtlinie, die festlegt, dass Erfahrung zwar wichtig ist, aber vor allem zählt, ob Mitarbeiter und Klient sich kennen, und dass keine kritischen Probleme (wie unversorgte Hochprioritäts-Klienten oder extreme Fahrtzeiten) vorliegen. Da alle Hochprioritäts-Klienten weiterhin versorgt sind und die Fahrtzeiten im akzeptablen Bereich bleiben (<45 Min), wäre laut Silver Label 'eher akzeptieren' korrekt. Die LLM überschätzt den negativen Effekt des Erfahrungsverlusts."
+  }
+}

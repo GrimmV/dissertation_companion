@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 56,
+  "parent_index": 18,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/18_to_56.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Versorgungssituation für hoch priorisierte Klienten, da Finn Zimmermann einen solchen Klienten gegen einen mittelpriorisierten austauscht. Dies ist ein kritischer Nachteil, der die positiven Effekte bei Felix Mayer nicht vollständig kompensiert.",
+    "detail_level_1_assessment": "Für hoch priorisierte Klienten ergibt sich ein klarer Nachteil: Finn Zimmermann übernimmt keinen hoch priorisierten Klienten mehr, sondern einen mit mittlerer Priorität. Da die Versorgung hoch priorisierter Klienten das wichtigste Kriterium ist, stellt dies eine deutliche Verschlechterung dar.",
+    "detail_level_2_assessment": "Bei der einzelnen Zuordnung von Finn Zimmermann wird der hoch priorisierte Klient Ben Bauer (mit Diabetes) durch den mittelpriorisierten Niklas Koch ersetzt. Obwohl Finn dadurch mehr Erfahrung mit der neuen Schule und dem neuen Klienten gewinnt, wiegt die Reduktion der Prioritätsabdeckung schwerer.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Ben Bauer (0 Tage) -> nachher: Niklas Koch (2 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (hoch priorisiert, diabetes) -> nachher: Niklas Koch (mittel priorisiert)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (0 Tage Erfahrung*) -> nachher: Bauer-Schule (8 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (hoch priorisiert, diabetes) -> nachher: Ben Bauer (hoch priorisiert, diabetes)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Finn Zimmermann: vorher Klient Ben Bauer (Priorität: hoch) -> nachher Klient Niklas Koch (Priorität: mittel), Felix Mayer: vorher Klient Max Bauer (Priorität: hoch) -> nachher Klient Ben Bauer (Priorität: hoch)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher kein Eintrag für Ben Bauer -> nachher Erfahrung mit Niklas Koch (2 Tage), Felix Mayer: vorher kein Eintrag für Max Bauer -> nachher kein Eintrag für Ben Bauer",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher Bauer-Schule (4 Tage) -> nachher Schwarz-Schule (19 Tage), Felix Mayer: vorher Schröder-Schule (0) (44 Tage) -> nachher Bauer-Schule (22 Tage)",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 283,
+        "total_tokens": 5061
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 325,
+        "total_tokens": 5224
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1431,
+        "output_tokens": 231,
+        "total_tokens": 1662
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/18_to_56.json"
+}

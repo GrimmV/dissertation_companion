@@ -1,0 +1,287 @@
+{
+  "parent_index": 13,
+  "child_index": 42,
+  "date": "2025-03-28T00:00:00",
+  "new_mas": [
+    "196cb86a-bb7b-47e7-8c4e-c2c2e885f807",
+    "1afaeba1-bd3c-4b8c-91a7-ec46a222c129",
+    "1ed618d3-52df-473c-b36c-84b766ae006d",
+    "2855d778-1ca7-4ee1-8765-98e4e85d53c8",
+    "29df0d1c-9248-4fb1-a201-153fc8eea8b1",
+    "3c770c52-837c-414b-988f-00f1326a87c3",
+    "4af7502d-beac-4eaf-bf5e-75362fae959e",
+    "4e26737f-776f-458d-930e-20adadf81a0b",
+    "5921c529-52c6-4fcb-b759-52f616c8d030",
+    "5bf211f0-93e9-4a1b-987b-6292f97a73e4",
+    "5e1da862-3ada-4818-8c48-99fede44cc04",
+    "61fa122d-5602-4987-b0b2-81eec06bb0e1",
+    "64642ca8-fa90-4220-ac86-f85517e39cdb",
+    "65a0e173-c549-4aba-b31d-47a651497abd",
+    "67d11508-8396-42a7-817c-dc660a3aff8d",
+    "67f26aac-fc8b-4ba9-89ac-d2959b094f97",
+    "75364a56-bed9-42f5-9812-6c0e30d4f45e",
+    "839e7daa-a0ff-41b3-81a5-8a8f3e2e6d5f",
+    "857195bf-d609-4025-87fb-9ea57bce8938",
+    "8728bdf4-ab58-475d-b3c0-3971399d9a09",
+    "9ca8dee2-2e96-45f6-9561-d05ba37744ad",
+    "a00f838c-fd81-4d1c-8068-0e54a41b6972",
+    "a6824315-f7c2-4311-af2c-196524823048",
+    "b6dbaa80-b900-436f-b8ed-f8ddb42371be",
+    "c425830d-7665-42b7-8612-6c4260a6fe3c",
+    "c542e866-957f-4151-a9b7-fcffba57757b",
+    "c6c47d3d-9442-40ba-8e4a-3243c5e324e1",
+    "d35ebab7-4a01-4aff-9ac7-b14746e5ca68",
+    "d672b6a9-28a9-4921-b54e-c6a607bc95c5",
+    "d6cf0a13-f518-4298-a250-d6dae25a26ca",
+    "deb28a6f-54b6-4b0a-a490-a9bf5fa68492",
+    "f1b70a1b-d174-469a-909a-3a8c6623b8d5",
+    "f43f0fe9-625b-45dd-8898-8ee7f10931c9",
+    "f8e03a0b-4744-4e47-bcd1-8725a885b319"
+  ],
+  "diff": {
+    "stats": {
+      "anzahl": {
+        "gesamt_vorher": 34,
+        "gesamt_nachher": 34,
+        "hinzugefügt": 2,
+        "entfernt": 2
+      },
+      "hoch": {
+        "felder": {
+          "Fahrtzeit in Minuten": {
+            "hinzugefügt": {
+              "durchschnitt": null,
+              "max": null,
+              "min": null
+            },
+            "entfernt": {
+              "durchschnitt": null,
+              "max": null,
+              "min": null
+            }
+          },
+          "Erfahrung mit dem Klienten": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 0
+            }
+          },
+          "Erfahrung mit der Schule": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 0
+            }
+          },
+          "Klienten-Priorität": {
+            "hinzugefügt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 0,
+                "niedrig": 0
+              }
+            },
+            "entfernt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 0,
+                "niedrig": 0
+              }
+            }
+          },
+          "Mitarbeiterverfügbarkeit in Tagen": {
+            "hinzugefügt": {
+              "voller_zeitraum": 0,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 0,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            }
+          },
+          "Mitarbeiter muss früher gehen als der Klient": {
+            "hinzugefügt": {
+              "voller_zeitraum": 0,
+              "teilweiser_zeitraum": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 0,
+              "teilweiser_zeitraum": 0
+            }
+          }
+        }
+      },
+      "mittel": {
+        "felder": {
+          "Fahrtzeit in Minuten": {
+            "hinzugefügt": {
+              "durchschnitt": "7:00",
+              "max": "7:00",
+              "min": "7:00"
+            },
+            "entfernt": {
+              "durchschnitt": "3:00",
+              "max": "3:00",
+              "min": "3:00"
+            }
+          },
+          "Erfahrung mit dem Klienten": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 1,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 1,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 3
+            }
+          },
+          "Erfahrung mit der Schule": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 1,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 1,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 3
+            }
+          },
+          "Klienten-Priorität": {
+            "hinzugefügt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 1,
+                "niedrig": 0
+              }
+            },
+            "entfernt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 1,
+                "niedrig": 0
+              }
+            }
+          },
+          "Mitarbeiterverfügbarkeit in Tagen": {
+            "hinzugefügt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            }
+          },
+          "Mitarbeiter muss früher gehen als der Klient": {
+            "hinzugefügt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0
+            }
+          }
+        }
+      },
+      "niedrig": {
+        "felder": {
+          "Fahrtzeit in Minuten": {
+            "hinzugefügt": {
+              "durchschnitt": "3:00",
+              "max": "3:00",
+              "min": "3:00"
+            },
+            "entfernt": {
+              "durchschnitt": "7:00",
+              "max": "7:00",
+              "min": "7:00"
+            }
+          },
+          "Erfahrung mit dem Klienten": {
+            "hinzugefügt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 1,
+              "durchschnittlich_erfahrung": 0
+            },
+            "entfernt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 1,
+              "durchschnittlich_erfahrung": 0
+            }
+          },
+          "Erfahrung mit der Schule": {
+            "hinzugefügt": {
+              "mit_erfahrung": 1,
+              "ohne_erfahrung": 0,
+              "durchschnittlich_erfahrung": 3
+            },
+            "entfernt": {
+              "mit_erfahrung": 0,
+              "ohne_erfahrung": 1,
+              "durchschnittlich_erfahrung": 0
+            }
+          },
+          "Klienten-Priorität": {
+            "hinzugefügt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 0,
+                "niedrig": 1
+              }
+            },
+            "entfernt": {
+              "aufteilung": {
+                "hoch": 0,
+                "mittel": 0,
+                "niedrig": 1
+              }
+            }
+          },
+          "Mitarbeiterverfügbarkeit in Tagen": {
+            "hinzugefügt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0,
+              "durchschnittlich_fehlend": 0
+            }
+          },
+          "Mitarbeiter muss früher gehen als der Klient": {
+            "hinzugefügt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0
+            },
+            "entfernt": {
+              "voller_zeitraum": 1,
+              "teilweiser_zeitraum": 0
+            }
+          }
+        }
+      }
+    },
+    "vorher": "| Mitarbeiter | Klient | Priorität | Klient Tag bis | Mitarbeiter Tag bis | Quali-Fit | Fahrtzeit | Erfahrung (Klient) | Erfahrung (Schule) | Klient nicht vertreten bis | Mitarbeiter kann vertreten bis |\n| ----------- | ------ | --------- | -------------- | ------------------- | --------- | --------- | ------------------ | ------------------ | -------------------------- | ------------------------------ |\n| Niklas Mayer | Hannah Schmidt | niedrig | 12:30 | 23:59 | ✅ | 7 min ✅ | Keine | Keine | 2025-03-28 | 2025-03-28 \n| Jonas Weber | Anton Peters | mittel | 12:45 | 23:59 | ✅ | 3 min ✅ | 3 Tage | 3 Tage | 2025-03-28 | 2025-03-28 ",
+    "nachher": "| Mitarbeiter | Klient | Priorität | Klient Tag bis | Mitarbeiter Tag bis | Quali-Fit | Fahrtzeit | Erfahrung (Klient) | Erfahrung (Schule) | Klient nicht vertreten bis | Mitarbeiter kann vertreten bis |\n| ----------- | ------ | --------- | -------------- | ------------------- | --------- | --------- | ------------------ | ------------------ | -------------------------- | ------------------------------ |\n| Niklas Mayer | Anton Peters | mittel | 12:45 | 23:59 | ✅ | 7 min ✅ | Keine | Keine | 2025-03-28 | 2025-03-28 \n| Jonas Weber | Hannah Schmidt | niedrig | 12:30 | 23:59 | ✅ | 3 min ✅ | Keine | 3 Tage | 2025-03-28 | 2025-03-28 "
+  }
+}

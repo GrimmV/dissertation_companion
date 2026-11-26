@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/02_to_08.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung tauscht zwei Klienten mittlerer Priorität aus, wobei die neuen Zuordnungen aufgrund bestehender Erfahrungen sowohl mit dem Klienten als auch der Schule qualitativ hochwertiger sind.",
+    "detail_level_1_assessment": "Da keine Klienten hoher Priorität betroffen sind und die Verfügbarkeit des Mitarbeiters für beide Szenarien ausreichend ist, gibt es keine kritischen negativen Auswirkungen auf die Versorgungssicherheit.",
+    "detail_level_2_assessment": "Die neue Zuordnung zu Niklas Koch ist deutlich besser, da Finn Zimmermann bereits Erfahrung mit diesem Klienten (2 Tage) und der Schwarz-Schule (2 Tage) hat, während er bei Anna Bauer weder Klient- noch Schulerfahrung hatte.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 2827,
+        "output_tokens": 172,
+        "total_tokens": 2999
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/02_to_08.json"
+}

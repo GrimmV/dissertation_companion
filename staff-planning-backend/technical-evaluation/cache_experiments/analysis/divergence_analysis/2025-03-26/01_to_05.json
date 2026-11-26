@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-26/01_to_05.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/01_to_05.json",
+  "divergence": {
+    "primary_divergence_type": "abstraction_drift",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM-Bewertung leidet unter Abstraktionsdrift, da sie in den Zusammenfassungen ('statistiken') aggregierte Durchschnittswerte (z.B. steigende Schulerfahrung von 2 auf 6,5 Tage) als primären positiven Indikator nutzt, während die kritischen Einzelzuordnungen ignoriert werden. Konkret wird der massive Verlust an Klientenerfahrung für hochpriorisierte Fälle (z.B. Samuel Meier verliert seine 2 Tage Erfahrung mit David Schneider zugunsten einer neuen Zuordnung ohne Erfahrung) durch die statistische Glättung ausgeblendet. Dies führt zu einem übermäßig optimistischen Score ('eher akzeptieren'), obwohl das Silver Label aufgrund des substanziellen Erfahrungsverlusts ('experience_drop_substantial') 'eher ablehnen' vorsieht."
+  }
+}

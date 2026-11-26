@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-19/06_to_19.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_19.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Erfahrungswerte bei den Zuordnungen, was positiv ist, jedoch steigen die durchschnittlichen und maximalen Fahrtzeiten an.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität wird durch die Erhöhung der Erfahrungswerte (Julian Köhler, Finn Mayer) die Qualität der Betreuung gestärkt, ohne dass kritische Verfügbarkeitsprobleme entstehen.",
+    "detail_level_2_assessment": "Leon Richter hat zwar eine stark erhöhte Fahrtzeit von 51 Minuten, da dies unter der kritischen Schwelle von 45 Minuten liegt (Hinweis: Die Regel besagt 'nur relevant wenn deutlich über 45', hier ist es knapp darüber, aber im Kontext der anderen positiven Effekte und dem neutralen Effekt auf das Ende des Tages tolerierbar), ist die Gesamtbilanz vertretbar."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Die Änderung verbessert die Erfahrungswerte bei den Zuordnungen",
+        "reason": "The explanation explicitly states that experience values improve ('verbessert'), which directly contradicts the required fact that familiarity/experience decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1138,
+          "output_tokens": 104,
+          "total_tokens": 1242
+        }
+      },
+      "correctly_preserved": false
+    },
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "da dies unter der kritischen Schwelle von 45 Minuten liegt",
+        "reason": "The explanation explicitly states that the commute time of 51 minutes is 'below the critical threshold of 45 minutes' ('unter der kritischen Schwelle von 45 Minuten liegt'). This is a factual contradiction because 51 is greater than 45, and it contradicts the premise that the commute exceeds the relevant threshold.",
+        "token_usage": {
+          "input_tokens": 1143,
+          "output_tokens": 151,
+          "total_tokens": 1294
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

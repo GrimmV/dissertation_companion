@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/18_to_56.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/18_to_56.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' verlangt. Die Diff-Daten zeigen, dass von zwei hochpriorisierten Klienten einer (Max Bauer) nicht mehr zugewiesen ist ('entfernt': hoch: 2 vs 'hinzugefügt': hoch: 1). Dies stellt ein kritisches Problem dar, welches laut Richtlinie eine Ablehnung erzwingt. Die LLM gewichtet diesen kritischen Prioritätsverlust jedoch zu leicht und lässt sich durch positive Nebeneffekte (Fahrtzeit, Erfahrung) beeinflussen, was zu einem zu positiven Score führt."
+  }
+}

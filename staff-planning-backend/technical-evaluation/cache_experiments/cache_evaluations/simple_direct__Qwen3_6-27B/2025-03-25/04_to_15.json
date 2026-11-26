@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 15,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_15.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Planung, da ein Klient mit hoher Priorität (Julian Hofmann) einem Mitarbeiter ohne spezifische Qualifikation oder Erfahrung zugewiesen wird, während zuvor eine qualifizierte Betreuung bestand. Zudem wird die Kontinuität für den mittelprioritären Klienten Moritz Köhler unterbrochen.",
+    "detail_level_1_assessment": "Der hochpriorisierte Klient Julian Hofmann verliert seine bisherige Betreuerin Clara Peters, die zwar keine direkte Pflegequalifikation hatte, aber bereits Erfahrung mit ihm besaß. Stattdessen erhält er Tom Werner, der weder Erfahrung mit diesem Klienten noch mit dessen Schule hat und zudem nicht die spezifischen Anforderungen des Tagesplans optimal erfüllt (langer Zeitplan bei begrenzter Verfügbarkeit).",
+    "detail_level_2_assessment": "Besonders kritisch ist die neue Zuordnung von Julian Hofmann (Priorität: hoch) an Tom Werner. Werner hat keinerlei Erfahrung mit Hofmann oder der Wagner-Schule. Da der Tagesplan von Hofmann sehr lang ist ([7.5, 15.0]), stellt dies eine hohe Belastung und ein Risiko dar, insbesondere weil Werners verfügbares Fenster nur bis 13.5 Uhr reicht, was einen Konflikt mit dem Ende der Anwesenheit um 15.0 Uhr bedeutet, wenn nicht klar ist, ob andere Aufgaben entfallen. Die ursprüngliche Zuordnung war hier stabiler.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 6960,
+        "output_tokens": 331,
+        "total_tokens": 7291
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/04_to_15.json"
+}

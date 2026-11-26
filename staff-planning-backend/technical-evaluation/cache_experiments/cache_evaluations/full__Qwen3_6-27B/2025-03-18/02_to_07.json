@@ -1,0 +1,73 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/02_to_07.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Erfahrungswerte für Finn Zimmermann deutlich, was positiv ist, führt jedoch zu einem neuen Zeitkonflikt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist der Gewinn an Erfahrung (von keiner auf 13 Tage) vorteilhaft, da die Existenz von Erfahrung wichtiger ist als deren Häufigkeit.",
+    "detail_level_2_assessment": "Der neu entstandene Konflikt, dass der Mitarbeiter früher gehen muss als der Klient, stellt einen negativen Effekt dar, der jedoch durch den klaren Vorteil in der Fachkenntnis und Beziehungspflege überwogen wird.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 13 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 2 Tage -> nachher: 13 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "mit_erfahrung: vorher: 0 -> nachher: 1, ohne_erfahrung: vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "mit_erfahrung: vorher: 1 -> nachher: 2, durchschnittlich_erfahrung: vorher: 2 -> nachher: 13 (im Kontext des hinzugefügten Eintrags)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "voller_zeitraum: vorher: 1 -> nachher: 2 (ein neuer Konflikt entsteht im niedrigen Bereich, einer wurde im mittleren Bereich entfernt)",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2209,
+        "output_tokens": 242,
+        "total_tokens": 2451
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1277,
+        "output_tokens": 152,
+        "total_tokens": 1429
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1257,
+        "output_tokens": 156,
+        "total_tokens": 1413
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/02_to_07.json"
+}

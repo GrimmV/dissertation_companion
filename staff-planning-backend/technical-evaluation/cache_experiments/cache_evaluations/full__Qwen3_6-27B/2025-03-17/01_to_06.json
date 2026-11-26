@@ -1,0 +1,135 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 6,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/01_to_06.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Erfahrungswerte bei Klient und Schule, was negative Auswirkungen auf die Dienstqualität hat. Zwar verbessert sich die Mitarbeiterverfügbarkeit leicht, dies kompensiert jedoch den Verlust an Kontinuität nicht.",
+    "detail_level_1_assessment": "Keine hochpriorisierten Klienten sind betroffen, sodass das wichtigste Kriterium erfüllt bleibt. Die mittelpriorisierten Klienten nehmen netto um einen zu, was neutral ist.",
+    "detail_level_2_assessment": "Tom Werner wird einem Klienten zugewiesen, mit dem er keine Vorerfahrung hat (von 1 Tag auf Keine), während Marie Schröder ihre Erfahrung von 2 auf 1 Tag reduziert. Da das Kennenlernen zwischen Mitarbeiter und Klient entscheidend ist, stellt diese Reduktion der Erfahrung eine klare Negativeffekt dar.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 11:30 -> nachher: 13:00",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 15 min -> nachher: 22 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 14:50 -> nachher: 13:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 28 min -> nachher: 26 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage -> nachher: 1 Tage",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emily Neumann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:00 -> nachher: 14:50",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 11 min -> nachher: 14 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit hinzugefügt: 20:40 -> entfernt: 19:30; Maximalwert hinzugefügt: 26:00 -> entfernt: 28:00; Minimalwert hinzugefügt: 14:00 -> entfernt: 11:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Hinzugefügt (mit Erfahrung): 1, ohne Erfahrung: 2; Entfernt (mit Erfahrung): 1, ohne Erfahrung: 1. Durchschnittliche Erfahrung gesunken von 2 auf 1.",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Hinzugefügt (mit Erfahrung): 1, ohne Erfahrung: 2; Entfernt (mit Erfahrung): 1, ohne Erfahrung: 1. Durchschnittliche Erfahrung gesunken von 2 auf 1.",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Keine hochpriorisierten Klienten betroffen. Mittel-priorisierte Klienten: Hinzugefügt 3, Entfernt 2. Netto-Zuwachs an mittel-priorisierten Klienten um 1.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Voller Zeitraum hinzugefügt: 3, teilweiser Zeitraum: 0; Voller Zeitraum entfernt: 2, teilweiser Zeitraum: 0. Mehr Mitarbeiter sind jetzt vollständig verfügbar.",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Voller Zeitraum hinzugefügt: 3, teilweiser Zeitraum: 0; Voller Zeitraum entfernt: 2, teilweiser Zeitraum: 0. Es gibt nun einen zusätzlichen Fall, wo der Mitarbeiter früher gehen muss als der Klient.",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2223,
+        "output_tokens": 546,
+        "total_tokens": 2769
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1526,
+        "output_tokens": 572,
+        "total_tokens": 2098
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1830,
+        "output_tokens": 202,
+        "total_tokens": 2032
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/01_to_06.json"
+}

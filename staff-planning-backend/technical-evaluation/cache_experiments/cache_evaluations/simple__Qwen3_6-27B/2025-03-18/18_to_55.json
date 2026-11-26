@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 55,
+  "parent_index": 18,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/18_to_55.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die schulische Erfahrung für Finn Zimmermann signifikant, während andere Kennzahlen neutral bleiben oder leicht negativ sind, aber keine kritischen Prioritätskriterien verletzen.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergeben sich keine negativen Auswirkungen auf die Versorgungssicherheit oder Tagesplanungslänge, da diese Kriterien nicht beeinträchtigt werden.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Finn Zimmermann steigt die Schulerfahrung von 4 auf 17 Tage (bzw. Wechsel zu Klein-Schule mit 13 Tagen), was positiv ist; die neutrale Wirkung bei Felix Mayer und der leichte negative Effekt bei der allgemeinen Klientenerfahrung wiegen dies nicht auf.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (bis 2025-03-18) -> nachher: Lena Richter (bis 2025-03-18)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (4 Tage Erfahrung) -> nachher: Klein-Schule (13 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (bis 2025-03-18) -> nachher: Ben Bauer (bis 2025-03-18)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (44 Tage Erfahrung) -> nachher: Bauer-Schule (22 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann -> Ben Bauer: vorher: 0 Tage -> nachher: 0 Tage; Felix Mayer -> Max Bauer: vorher: 0 Tage -> nachher: 0 Tage; Finn Zimmermann -> Lena Richter: vorher: 13 Tage -> nachher: 13 Tage; Felix Mayer -> Ben Bauer: vorher: 0 Tage -> nachher: 0 Tage",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann -> Bauer-Schule: vorher: 4 Tage -> nachher: 17 Tage (Klein-Schule); Felix Mayer -> Schröder-Schule (0): vorher: 29 Tage -> nachher: 22 Tage (Bauer-Schule)",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 274,
+        "total_tokens": 5052
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 360,
+        "total_tokens": 5259
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1457,
+        "output_tokens": 183,
+        "total_tokens": 1640
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/18_to_55.json"
+}

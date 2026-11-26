@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/00_to_02.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/00_to_02.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Gesamtsituation durch einen Nettoverlust an Prioritätsabdeckung und Erfahrungswerten, obwohl Finn Mayer eine positive Verbesserung erfährt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten entsteht ein Problem: Niklas Mayer wechselt von einem bekannten zu einem unbekannten Klienten ohne Vorerfahrung, während Lina Walter zwar neutral bleibt, aber ebenfalls ihre Erfahrung verliert. Nur Finn Mayer profitiert deutlich durch den Wechsel zu einer höher priorisierten Aufgabe mit guter Schulzuordnung.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist die Zuordnung von Niklas Mayer zu Jonas Hoffmann: Er hat weder Erfahrung mit dem Klienten noch mit der neuen Schule (obwohl diese in der Liste steht), was das Risiko für Fehler erhöht, insbesondere da Sophie Meyer (hoch) gegen Jonas Hoffmann (hoch) getauscht wird, aber Niklas' Kompetenzprofil weniger passt."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Niklas Mayer wechselt von einem bekannten zu einem unbekannten Klienten ohne Vorerfahrung",
+        "reason": "The explanation explicitly states that Niklas Mayer moves from a known client to an unknown one without prior experience, which directly corresponds to the fact that client familiarity decreases substantially for a relevant assignment.",
+        "token_usage": {
+          "input_tokens": 1152,
+          "output_tokens": 122,
+          "total_tokens": 1274
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

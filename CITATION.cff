@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this companion software when you use it."
+type: software
+title: "Dissertation companion to XAI-Seeking Interaction: LLM-Mediated XAI for Practical and Low-Barrier Decision Support"
+authors:
+  - family-names: Grimm
+    given-names: Valentin

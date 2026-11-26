@@ -1,0 +1,110 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 1,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_01.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da der Verlust einer hochpriorisierten Zuordnung für Lena Walter durch die Verbesserung bei Lina Walter und neutrale Effekte bei Emma Maier ausgeglichen wird.",
+    "detail_level_1_assessment": "Bei den hochpriorisierten Klienten bleibt die Versorgung insgesamt stabil: Während Lena Walter einen hochwertigen Einsatz verliert, gewinnt Lina Walter einen solchen hinzu, was die Gesamtqualität auf diesem Niveau erhält.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist der Wechsel bei Lena Walter von David Schneider (hoch) zu Sarah Herrmann (mittel), welcher negativ gewertet wird; dies wird jedoch kompensiert, da Lina Walter nun Jonas König (hoch) betreut und somit kein Nettoverlust an Hochprioritäts-Kapazität entsteht.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (Priorität hoch) -> nachher: Sarah Herrmann (Priorität mittel)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (5 Tage Erfahrung) -> nachher: Müller-Schule (10 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas König (Priorität hoch, Pflege-Qualifikation benötigt) -> nachher: David Schneider (Priorität hoch, keine Qualifikation benötigt)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Jonas König (2 Tage Erfahrung) -> nachher: David Schneider (2 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (Priorität mittel) -> nachher: Jonas König (Priorität hoch, Pflege-Qualifikation benötigt)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (3 Tage Erfahrung) -> nachher: Schmid-Schule (3 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Lena Walter -> Sarah Herrmann: vorher: unbekannt -> nachher: ja (2 Tage), Emma Maier -> David Schneider: vorher: ja (2 Tage) -> nachher: ja (2 Tage), Lina Walter -> Jonas König: vorher: nein -> nachher: nein",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Lena Walter -> Müller-Schule: vorher: ja (10 Tage) -> nachher: ja (10 Tage), Emma Maier -> Schmid-Schule: vorher: ja (18 Tage) -> nachher: ja (18 Tage), Lina Walter -> Schmid-Schule: vorher: ja (2 Tage) -> nachher: ja (2 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5579,
+        "output_tokens": 303,
+        "total_tokens": 5882
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 5700,
+        "output_tokens": 486,
+        "total_tokens": 6186
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1561,
+        "output_tokens": 190,
+        "total_tokens": 1751
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/00_to_01.json"
+}

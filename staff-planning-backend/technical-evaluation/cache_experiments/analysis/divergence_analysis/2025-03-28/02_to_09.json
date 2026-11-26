@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-28/02_to_09.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/02_to_09.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM bewertet die Änderung als 'eher akzeptieren', obwohl das Silver Label aufgrund eines substantiellen Erfahrungsverlusts ('experience_drop_substantial') 'eher ablehnen' empfiehlt. Die LLM überschätzt den Nutzen der reduzierten Fahrtzeit bei hohen Prioritäten und unterschätzt den negativen Effekt des kompletten Verlusts der Klientenerfahrung bei Jonas Weber (von 3 auf 0 Tage). Zudem interpretiert die LLM den Erfahrungsgewinn bei Lina Walter (1 Tag) fälschlicherweise als Ausgleich für den Verlust bei Jonas Weber, ignoriert dabei jedoch, dass Erfahrung primär binär (Vorhandensein) gewichtet wird und der Verlust bei einem etablierten Paar schwerer wiegt als der Gewinn bei einem neuen."
+  }
+}

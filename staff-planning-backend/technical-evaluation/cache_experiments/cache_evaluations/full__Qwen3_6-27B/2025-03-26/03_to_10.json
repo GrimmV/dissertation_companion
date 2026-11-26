@@ -1,0 +1,110 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_10.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die personellen Ressourcen durch mehr Erfahrung und höhere Verfügbarkeit, wobei der Anstieg der hohen Fahrtzeiten zwar negativ ist, aber unter dem kritischen Schwellenwert bleibt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ergibt sich ein positiver Effekt, da zwei Mitarbeiter nun Erfahrung mit den Klienten sammeln, was die Qualität der Betreuung steigert, ohne dass kritische Verfügbarkeitslücken entstehen.",
+    "detail_level_2_assessment": "Obwohl Tom Werner und Tim Maier ihre Erfahrung positiv erhöhen, steigt die durchschnittliche Fahrtzeit für die Kategorie 'hoch' auf 30 Minuten; dies ist jedoch unkritisch, solange keine einzelnen Fahrten 45 Minuten überschreiten.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 6 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 22 min -> nachher: 8 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tim Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 4 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 19 min -> nachher: 10 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit (hoch): vorher: 18:00 -> nachher: 30:00; Durchschnittliche Fahrtzeit (mittel): vorher: 23:40 -> nachher: 12:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Mitte - Mit Erfahrung: vorher: 0 -> nachher: 2; Ohne Erfahrung: vorher: 3 -> nachher: 1",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Hoch - Mit Erfahrung: vorher: 1 -> nachher: 0; Mittel - Mit Erfahrung: vorher: 0 -> nachher: 3; Durchschnittliche Erfahrung (mittel): vorher: 0 -> nachher: 9",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Mittel - Voller Zeitraum: vorher: 2 -> nachher: 3; Teilweiser Zeitraum: vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2238,
+        "output_tokens": 336,
+        "total_tokens": 2574
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1654,
+        "output_tokens": 392,
+        "total_tokens": 2046
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1500,
+        "output_tokens": 178,
+        "total_tokens": 1678
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/03_to_10.json"
+}

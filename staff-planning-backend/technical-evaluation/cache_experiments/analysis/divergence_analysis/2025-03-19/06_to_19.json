@@ -1,0 +1,19 @@
+{
+  "diff_key": "2025-03-19/06_to_19.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_19.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "distance_over_weighting",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher akzeptieren', während das Silver Label aufgrund der Fahrtzeit > 50 Minuten und des Erfahrungsverlusts 'eher ablehnen' vorsieht. Dies stellt einen schädlichen Optimismus dar, da die LLM die kritische Fahrtzeit von 51 Minuten für Leon Richter (hohe Priorität) fälschlicherweise als tolerabel einstuft ('knapp darüber ... tolerierbar'), obwohl die Richtlinie explizit angibt, dass Fahrtzeiten deutlich über 45 Minuten relevant sind. Zudem wird der massive Verlust an Erfahrungswerten bei Leon Richter (von 10 auf 0 Tage) ignoriert oder zugunsten der neuen Zuordnungen anderer Mitarbeiter relativiert."
+  }
+}

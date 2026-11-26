@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-26/03_to_11.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_11.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Die LLM bewertet die Änderung als 'eher akzeptieren', obwohl das Silver Label 'eher ablehnen' aufgrund eines substanziellen Erfahrungsverlustes ('experience_drop_substantial') vorgibt. Die LLM erkennt zwar den Verlust der Schulerfahrung für den hochprioritären Klienten Nora Wolf (von 11 Tagen auf 0), stuft diesen jedoch fälschlicherweise als nicht kritisch ein und gewichtet stattdessen die positiven Effekte bei mittlerer Priorität (z.B. neue Klientenerfahrung für Tim Maier) höher. Dies widerspricht der Richtlinie, wonach Erfahrung vor allem relevant ist, ob Mitarbeiter und Klient sich kennen, und insbesondere bei hoher Priorität strengere Kriterien gelten sollten."
+  }
+}

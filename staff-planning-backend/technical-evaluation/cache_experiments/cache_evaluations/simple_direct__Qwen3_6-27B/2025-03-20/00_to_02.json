@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_02.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Versorgungssituation, da ein Klient mit niedriger Priorität zugunsten eines hochpriorisierten Klienten einem Mitarbeiter zugeordnet wird, während dieser zuvor einen anderen bediente. Zudem entsteht eine neue Zuordnung ohne bestehende Beziehung zwischen Mitarbeiter und Klient.",
+    "detail_level_1_assessment": "Der hochpriorisierte Klient David Schneider bleibt weiterhin versorgt (jetzt durch Lina Walter), was positiv ist. Allerdings wird Lena Walter nun Emily König (niedrige Priorität) statt David Schneider (hohe Priorität) betreuen, was zwar akzeptabel ist, aber die Effizienz der Ressourcenallokation verringert, da Lena Walter keine Erfahrung mit Emily König hat.",
+    "detail_level_2_assessment": "Besonders kritisch ist die neue Zuordnung von Lena Walter zu Emily König: Es gibt keinerlei vorherige Erfahrung ('klient_erfahrung' fehlt für diesen Namen in Lenas Profil im Gegensatz zu Sarah Herrmann oder Amelie Werner bei den anderen), was das Risiko erhöht. Gleichzeitig verliert Lina Walter ihre bekannte Bindung zu Amelie Werner (1 Tag Erfahrung) zugunsten von David Schneider, wobei auch hier keine direkte Vorerfahrung besteht, obwohl sie die Schule kennt.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 3901,
+        "output_tokens": 286,
+        "total_tokens": 4187
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/00_to_02.json"
+}

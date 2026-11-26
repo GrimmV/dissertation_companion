@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-27/02_to_09.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/02_to_09.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert zwar die durchschnittliche Fahrtzeit, führt jedoch zu einem massiven Verlust an Erfahrungswerten bei Klienten und Schulen, was die Qualität der Betreuung gefährdet.",
+    "detail_level_1_assessment": "Bei mehreren Mitarbeitern (Tom Lehmann, Leon Herrmann, Emily Herrmann) geht die vorhandene Klientenerfahrung komplett verloren ('vorher: X Tage -> nachher: Keine'), obwohl diese Erfahrung für eine gute Versorgung prioritär ist.",
+    "detail_level_2_assessment": "Besonders kritisch ist der Fall von Emma Köhler, deren Schulerfahrung von 10 auf 3 Tage sinkt, sowie Tom Lehmann und Leon Herrmann, die ihre spezifische Klientenerfahrung vollständig verlieren, während die Fahrzeiten unter dem kritischen Limit von 45 Minuten bleiben."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "führt jedoch zu einem massiven Verlust an Erfahrungswerten bei Klienten und Schulen",
+        "reason": "The explanation explicitly states that there is a 'massive loss of experience values for clients and schools,' which directly corresponds to the fact that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1122,
+          "output_tokens": 115,
+          "total_tokens": 1237
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

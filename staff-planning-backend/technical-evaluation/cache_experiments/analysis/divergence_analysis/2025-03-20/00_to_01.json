@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-20/00_to_01.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_01.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Das Silver Label 'eher ablehnen' wird durch die Regel 'experience_drop_substantial' ausgelöst, da Lina Walter für den hochpriorisierten Klienten Jonas König von 1 Tag auf 0 Tage Erfahrung fällt (von bekannt zu unbekannt). Die LLM bewertet dies jedoch als 'neutral' und den Gesamtscore als 'eher akzeptieren', indem sie diesen signifikanten Verlust an Vertrautheit bei einem Hochprioritäts-Klienten ignoriert oder unterbewertet. Stattdessen gewichtet die LLM positive Aspekte wie die verbesserte Erfahrung von Lena Walter oder geringfügige Fahrzeitverbesserungen höher, obwohl die Richtlinie festlegt, dass die Bekanntschaft zwischen Mitarbeiter und Klient priorisiert werden muss."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/02_to_07.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/02_to_07.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da alle hochpriorisierten Klienten weiterhin bedient werden und keine kritischen Verfügbarkeitskonflikte entstehen. Zwar gibt es negative Auswirkungen auf die Erfahrungswerte bei einzelnen Mitarbeitern, dies wird jedoch durch positive Effekte bei anderen ausgeglichen.",
+    "detail_level_1_assessment": "Bei den hochpriorisierten Klienten (Luisa Zimmermann, Nora Wolf, David Schneider) bleibt die Versorgung gesichert; zwar wechseln die zuständigen Mitarbeiter, aber es bestehen keine gravierenden Nachteile bezüglich Verfügbarkeit oder grundlegendem Erfahrungsdefizit.",
+    "detail_level_2_assessment": "Der signifikanteste Nachteil liegt bei Emma Maier, die von einem bekannten Klienten (David Schneider, 2 Tage Erfahrung) zu einem unbekannten (Amelie Werner) wechselt, was das Risiko erhöht; dieser Punkt wird jedoch durch die verbesserte Passung bei Tom Werner (6 Tage Erfahrung mit Moritz Köhler) und Samuel Meier teilweise kompensiert."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Der signifikanteste Nachteil liegt bei Emma Maier, die von einem bekannten Klienten (David Schneider, 2 Tage Erfahrung) zu einem unbekannten (Amelie Werner) wechselt",
+        "reason": "The explanation explicitly identifies a specific case where client familiarity drops substantially (from known to unknown), which aligns with the required fact.",
+        "token_usage": {
+          "input_tokens": 1166,
+          "output_tokens": 132,
+          "total_tokens": 1298
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,79 @@
+{
+  "diff_key": "2025-03-20/02_to_07.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/02_to_07.json",
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/02_to_07.json",
+  "steps": {
+    "assignments_summary": {
+      "step": "assignments_summary",
+      "input": "vorher: | Mitarbeiter | Klient | Priorität | Klient Tag bis | Mitarbeiter Tag bis | Quali-Fit | Fahrtzeit | Erfahrung (Klient) | Erfahrung (Schule) | Klient nicht vertreten bis | Mitarbeiter kann vertreten bis |\n| ----------- | ------ | --------- | -------------- | ------------------- | --------- | --------- | ------------------ | ------------------ | -------------------------- | ------------------------------ |\n| Lena Walter | Emily König | niedrig | 13:45 | 12:30 | ✅ | 5 min ✅ | Keine | Keine | 2025-03-20 | 2025-03-20 \n| Emma Maier | Jonas König | hoch | 12:30 | 23:59 | ✅ | 18 min ✅ | 2 Tage | 11 Tage | 2025-03-20 | 2025-03-20 \n| Lina Walter | David Schneider | hoch | 13:45 | 23:59 | ✅ | 2 min ✅ | Keine | 3 Tage | 2025-03-20 | 2025-03-20 , nachher: | Mitarbeiter | Klient | Priorität | Klient Tag bis | Mitarbeiter Tag bis | Quali-Fit | Fahrtzeit | Erfahrung (Klient) | Erfahrung (Schule) | Klient nicht vertreten bis | Mitarbeiter kann vertreten bis |\n| ----------- | ------ | --------- | -------------- | ------------------- | --------- | --------- | ------------------ | ------------------ | -------------------------- | ------------------------------ |\n| Lena Walter | Sarah Herrmann | mittel | 11:45 | 12:30 | ✅ | 10 min ✅ | 2 Tage | 2 Tage | 2025-03-20 | 2025-03-20 \n| Emma Maier | David Schneider | hoch | 13:45 | 23:59 | ✅ | 18 min ✅ | 2 Tage | 11 Tage | 2025-03-20 | 2025-03-20 \n| Lina Walter | Jonas König | hoch | 12:30 | 23:59 | ✅ | 2 min ✅ | Keine | 3 Tage | 2025-03-20 | 2025-03-20 ",
+      "output": "[\n  {\n    \"ma\": \"Lena Walter\",\n    \"relevant_changes\": [\n      {\n        \"relevant_spalte\": \"Klient Tag bis\",\n        \"änderung\": \"vorher: 13:45 -> nachher: 11:45\",\n        \"effect\": \"positiv\"\n      },\n      {\n        \"relevant_spalte\": \"Fahrtzeit\",\n        \"änderung\": \"vorher: 5 min -> nachher: 10 min\",\n        \"effect\": \"neutral\"\n      }\n    ],\n    \"effect\": \"positiv\"\n  },\n  {\n    \"ma\": \"Emma Maier\",\n    \"relevant_changes\": [\n      {\n        \"relevant_spalte\": \"Klient Tag bis\",\n        \"änderung\": \"vorher: 12:30 -> nachher: 13:45\",\n        \"effect\": \"negativ\"\n      }\n    ],\n    \"effect\": \"negativ\"\n  },\n  {\n    \"ma\": \"Lina Walter\",\n    \"relevant_changes\": [\n      {\n        \"relevant_spalte\": \"Klient Tag bis\",\n        \"änderung\": \"vorher: 13:45 -> nachher: 12:30\",\n        \"effect\": \"positiv\"\n      }\n    ],\n    \"effect\": \"positiv\"\n  }\n]",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist als JSON-Struktur extrem klar und maschinenlesbar formatiert. Die relevanten Änderungen pro Mitarbeiter sind präzise aufgelistet, wobei die Effekte eindeutig benannt sind.",
+        "token_usage": {
+          "input_tokens": 1707,
+          "output_tokens": 59,
+          "total_tokens": 1766
+        }
+      },
+      "coherence": {
+        "score": 10,
+        "explanation": "Die Ausgabe identifiziert korrekt alle Zuordnungsänderungen basierend auf den Tabellen und bewertet die Effekte logisch konsistent mit den gegebenen Regeln (z.B. Prioritätshandling und Zeitverfügbarkeit).",
+        "token_usage": {
+          "input_tokens": 1731,
+          "output_tokens": 64,
+          "total_tokens": 1795
+        }
+      }
+    },
+    "statistics_summary": {
+      "step": "statistics_summary",
+      "input": "{\n  \"anzahl\": {\n    \"gesamt_vorher\": 17,\n    \"gesamt_nachher\": 17,\n    \"hinzugefügt\": 3,\n    \"entfernt\": 3\n  },\n  \"hoch\": {\n    \"felder\": {\n      \"Fahrtzeit in Minuten\": {\n        \"hinzugefügt\": {\n          \"durchschnitt\": \"10:00\",\n          \"max\": \"18:00\",\n          \"min\": \"2:00\"\n        },\n        \"entfernt\": {\n          \"durchschnitt\": \"10:00\",\n          \"max\": \"18:00\",\n          \"min\": \"2:00\"\n        }\n      },\n      \"Erfahrung mit dem Klienten\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 2\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 2\n        }\n      },\n      \"Erfahrung mit der Schule\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 2,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 7\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 2,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 7\n        }\n      },\n      \"Klienten-Priorität\": {\n        \"hinzugefügt\": {\n          \"aufteilung\": {\n            \"hoch\": 2,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        },\n        \"entfernt\": {\n          \"aufteilung\": {\n            \"hoch\": 2,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        }\n      },\n      \"Mitarbeiterverfügbarkeit in Tagen\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 2,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 2,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        }\n      },\n      \"Mitarbeiter muss früher gehen als der Klient\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 2,\n          \"teilweiser_zeitraum\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 2,\n          \"teilweiser_zeitraum\": 0\n        }\n      }\n    }\n  },\n  \"mittel\": {\n    \"felder\": {\n      \"Fahrtzeit in Minuten\": {\n        \"hinzugefügt\": {\n          \"durchschnitt\": \"10:00\",\n          \"max\": \"10:00\",\n          \"min\": \"10:00\"\n        },\n        \"entfernt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        }\n      },\n      \"Erfahrung mit dem Klienten\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 2\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Erfahrung mit der Schule\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 2\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Klienten-Priorität\": {\n        \"hinzugefügt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 1,\n            \"niedrig\": 0\n          }\n        },\n        \"entfernt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        }\n      },\n      \"Mitarbeiterverfügbarkeit in Tagen\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 1,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        }\n      },\n      \"Mitarbeiter muss früher gehen als der Klient\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 1,\n          \"teilweiser_zeitraum\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        }\n      }\n    }\n  },\n  \"niedrig\": {\n    \"felder\": {\n      \"Fahrtzeit in Minuten\": {\n        \"hinzugefügt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        },\n        \"entfernt\": {\n          \"durchschnitt\": \"5:00\",\n          \"max\": \"5:00\",\n          \"min\": \"5:00\"\n        }\n      },\n      \"Erfahrung mit dem Klienten\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Erfahrung mit der Schule\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Klienten-Priorität\": {\n        \"hinzugefügt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        },\n        \"entfernt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 1\n          }\n        }\n      },\n      \"Mitarbeiterverfügbarkeit in Tagen\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 1,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        }\n      },\n      \"Mitarbeiter muss früher gehen als der Klient\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 1,\n          \"durchschnittlich_früher\": \"-1:15\"\n        }\n      }\n    }\n  }\n}",
+      "output": "{\n  \"relevant_changes\": [\n    {\n      \"relevant_feature\": \"Klienten-Priorität\",\n      \"änderung\": \"Hoch: vorher: 2 -> nachher: 2, Mittel: vorher: 0 -> nachher: 1, Niedrig: vorher: 1 -> nachher: 0\",\n      \"effect\": \"neutral\"\n    },\n    {\n      \"relevant_feature\": \"Erfahrung mit dem Klienten\",\n      \"änderung\": \"Mit Erfahrung (Mittel): vorher: 0 -> nachher: 1, Ohne Erfahrung (Niedrig): vorher: 1 -> nachher: 0\",\n      \"effect\": \"positiv\"\n    },\n    {\n      \"relevant_feature\": \"Erfahrung mit der Schule\",\n      \"änderung\": \"Mit Erfahrung (Mittel): vorher: 0 -> nachher: 1, Ohne Erfahrung (Niedrig): vorher: 1 -> nachher: 0\",\n      \"effect\": \"positiv\"\n    }\n  ],\n  \"effect\": \"positiv\"\n}",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist strukturiert und präzise, indem sie die relevanten Änderungen pro Merkmal klar auflistet und den Gesamteffekt zusammenfasst. Die Formulierung der Änderungen (z.B. 'vorher: X -> nachher: Y') ist für Fachpersonal sofort verständlich.",
+        "token_usage": {
+          "input_tokens": 3033,
+          "output_tokens": 80,
+          "total_tokens": 3113
+        }
+      },
+      "coherence": {
+        "score": 10,
+        "explanation": "Die Ausgabe extrahiert die Änderungen der Prioritäten und Erfahrungen korrekt aus den JSON-Daten (Vergleich von 'entfernt' als Vorher-Zustand und 'hinzugefügt' als Nachher-Zustand). Die Bewertung des Effekts als positiv ist kohärent mit den Regeln, da Klienten mit hoher Priorität erhalten bleiben und bei mittlerer/niedriger Priorität Erfahrung hinzukommt.",
+        "token_usage": {
+          "input_tokens": 3057,
+          "output_tokens": 109,
+          "total_tokens": 3166
+        }
+      }
+    },
+    "assessment": {
+      "step": "assessment",
+      "input": "relevanteste Veränderungen: [{'ma': 'Lena Walter', 'relevant_changes': [{'relevant_spalte': 'Klient Tag bis', 'änderung': 'vorher: 13:45 -> nachher: 11:45', 'effect': 'positiv'}, {'relevant_spalte': 'Fahrtzeit', 'änderung': 'vorher: 5 min -> nachher: 10 min', 'effect': 'neutral'}], 'effect': 'positiv'}, {'ma': 'Emma Maier', 'relevant_changes': [{'relevant_spalte': 'Klient Tag bis', 'änderung': 'vorher: 12:30 -> nachher: 13:45', 'effect': 'negativ'}], 'effect': 'negativ'}, {'ma': 'Lina Walter', 'relevant_changes': [{'relevant_spalte': 'Klient Tag bis', 'änderung': 'vorher: 13:45 -> nachher: 12:30', 'effect': 'positiv'}], 'effect': 'positiv'}], statistiken: [{'relevant_feature': 'Klienten-Priorität', 'änderung': 'Hoch: vorher: 2 -> nachher: 2, Mittel: vorher: 0 -> nachher: 1, Niedrig: vorher: 1 -> nachher: 0', 'effect': 'neutral'}, {'relevant_feature': 'Erfahrung mit dem Klienten', 'änderung': 'Mit Erfahrung (Mittel): vorher: 0 -> nachher: 1, Ohne Erfahrung (Niedrig): vorher: 1 -> nachher: 0', 'effect': 'positiv'}, {'relevant_feature': 'Erfahrung mit der Schule', 'änderung': 'Mit Erfahrung (Mittel): vorher: 0 -> nachher: 1, Ohne Erfahrung (Niedrig): vorher: 1 -> nachher: 0', 'effect': 'positiv'}]",
+      "output": "{\n  \"score\": \"eher akzeptieren\",\n  \"general_assessment\": \"Die Änderung verbessert die Passgenauigkeit durch erhöhte Erfahrungswerte bei Klient und Schule, während die Anzahl hochpriorisierter Klienten stabil bleibt. Die negativen Auswirkungen auf Emma Maier sind weniger kritisch als der Gewinn an Effizienz für Lena Walter.\",\n  \"detail_level_1_assessment\": \"Für die hochpriorisierten Klienten ändert sich nichts an der Versorgungssicherheit (Anzahl bleibt bei 2), wodurch das wichtigste Kriterium erfüllt ist. Zudem profitieren zwei Mitarbeiter von positiveren Zeitplänen oder neutralen Faktoren.\",\n  \"detail_level_2_assessment\": \"Emma Maiers Termin endet später (13:45 statt 12:30), was negativ bewertet wird, da dies potenziell ihre Verfügbarkeit einschränkt; jedoch wird dieser Nachteil durch die positiven Effekte bei Lena und Lina sowie den verbesserten Erfahrungsprofilen kompensiert.\"\n}",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist logisch strukturiert und präzise formuliert, wobei die Begründung klar zwischen allgemeinen Effekten und spezifischen Mitarbeiterauswirkungen unterscheidet. Fachpersonal kann die Argumentation schnell erfassen, da sie direkt auf die relevanten Kriterien eingeht.",
+        "token_usage": {
+          "input_tokens": 1462,
+          "output_tokens": 76,
+          "total_tokens": 1538
+        }
+      },
+      "coherence": {
+        "score": 9,
+        "explanation": "Die Ausgabe leitet sich logisch und vollständig aus den Eingabedaten ab: Sie korrekt identifiziert die Stabilität der Hochprioritäten-Klienten (neutraler Effekt), den Gewinn an Erfahrungswerten (positiv) und bewertet die zeitlichen Verschiebungen bei den Mitarbeitern entsprechend der angegebenen Effekte. Die Schlussfolgerung, dass die positiven Aspekte (Erfahrung, stabile Priorität) die negativen Auswirkungen auf Emma Maier überwiegen, ist eine plausible Interpretation der gewichteten Kriterien.",
+        "token_usage": {
+          "input_tokens": 1486,
+          "output_tokens": 125,
+          "total_tokens": 1611
+        }
+      }
+    }
+  }
+}

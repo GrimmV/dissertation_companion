@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/02_to_08.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/02_to_08.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einem Swap der Klienten zwischen Niklas Mayer und Lina Walter, wobei die hohe Priorität von Jonas Hoffmann weiterhin gedeckt ist. Da Lina Walter über die nötige Pflege-Qualifikation verfügt, ist dies fachlich vertretbar, auch wenn sie weniger spezifische Erfahrung mit diesem Klienten hat als zuvor geplant.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Jonas Hoffmann) werden weiterhin bedient. Die Zuordnung zu Hannah Schmidt (niedrige Priorität) erfolgt durch einen Mitarbeiter ohne spezifische Qualifikationsanforderungen, was unproblematisch ist.",
+    "detail_level_2_assessment": "Lina Walter übernimmt Jonas Hoffmann; obwohl sie nur 1 Tag Erfahrung hat, besitzt sie die erforderliche 'pflege'-Qualifikation und kennt die Schule gut. Niklas Mayer übernimmt Hannah Schmidt, für den keine speziellen Qualifikationen nötig sind."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "obwohl sie nur 1 Tag Erfahrung hat",
+        "reason": "The explanation explicitly states that Lina Walter has only 1 day of experience with the client Jonas Hoffmann, which directly communicates a substantial decrease in familiarity/experience compared to a standard or previous assignment.",
+        "token_usage": {
+          "input_tokens": 1146,
+          "output_tokens": 114,
+          "total_tokens": 1260
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

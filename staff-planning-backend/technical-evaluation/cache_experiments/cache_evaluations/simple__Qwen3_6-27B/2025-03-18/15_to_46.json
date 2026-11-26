@@ -1,0 +1,99 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 46,
+  "parent_index": 15,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/15_to_46.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung ist problematisch, da Finn Zimmermann von einem hochpriorisierten Klienten zu einem niedrigpriorisierten gewechselt wird, was gegen das wichtigste Kriterium verstößt. Zwar verbessert sich seine Erfahrungssituation, doch die Prioritätsverschlechterung überwiegt.",
+    "detail_level_1_assessment": "Für Mitarbeiter mit hoher Verantwortung wie Finn Zimmermann führt der Wechsel vom hochpriorisierten Ben Bauer zum niedrigpriorisierten Lena Richter zu einer deutlichen Verschlechterung der Versorgungssicherheit für kritische Fälle.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Finn Zimmermann geht die Bedienung eines Hochrisiko-Klienten verloren; obwohl er nun bekannte Erfahrung mit Lena Richter hat, ist die Nichtversorgung des hohen Bedarfs bei Ben Bauer (der stattdessen von Felix Mayer übernommen wird) ein signifikanter Nachteil.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (hoch) -> nachher: Lena Richter (niedrig)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Ben Bauer -> nachher: 13 Tage Erfahrung mit Lena Richter",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (hoch, Schröder-Schule (0)) -> nachher: Ben Bauer (hoch, Bauer-Schule)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 0 Tage Erfahrung in Schröder-Schule (0) -> nachher: 8 Tage Erfahrung in Bauer-Schule",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Max Bauer -> nachher: Keine Erfahrung mit Ben Bauer",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Finn Zimmermann: vorher Klient Ben Bauer (Priorität: hoch) -> nachher Klient Lena Richter (Priorität: niedrig), Felix Mayer: vorher Klient Max Bauer (Priorität: hoch) -> nachher Klient Ben Bauer (Priorität: hoch)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher kein Erfahrungswert für Ben Bauer in der Liste (implizit neu/unbekannt oder gering basierend auf fehlendem Eintrag) -> nachher Klient Lena Richter (Erfahrung: 13 Tage). Felix Mayer: vorher kein Erfahrungswert für Max Bauer -> nachher Klient Ben Bauer (kein expliziter Erfahrungs-Eintrag für Ben Bauer in seiner Liste, aber er hat Diabetes-Qualifikation). Hinweis: Finn hatte Erfahrung mit Lena Richter.",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher Bauer-Schule (4 Tage Erfahrung laut 'schulen' Dict? Nein, dict zeigt Werte, experience list zeigt Schwarz/Klein. Im removed war Klient Ben Bauer bei Bauer-Schule. Finn hat Bauer-Schule Wert 4 im Dict. Nachher Klein-Schule (17 Tage im Dict, 13 Tage in Experience-Liste). Felix Mayer: vorher Schröder-Schule (0) (Wert 44 im Dict, keine explizite Experience-Liste Eintragung dafür, aber Mayer-Schule/Bauer-Schule/Koch-Schule sind gelistet) -> nachher Bauer-Schule (22 Tage im Dict, 8 Tage in Experience-Liste).",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Finn Zimmermann: vorher Ben Bauer endet um 15.0 Uhr, Finn verfügbar bis 23.98h. Nachher Lena Richter endet um 13.16h, Finn verfügbar bis 23.98h. Beide Fälle erfüllen die Bedingung 'Tagesplan kürzer als Verfügbarkeit'. Felix Mayer: vorher Max Bauer endet um 16.0 Uhr, Felix verfügbar bis 23.98h. Nachher Ben Bauer endet um 15.0 Uhr, Felix verfügbar bis 23.98h. Beide Fälle erfüllen die Bedingung.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 602,
+        "total_tokens": 5380
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 382,
+        "total_tokens": 5281
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1783,
+        "output_tokens": 206,
+        "total_tokens": 1989
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/15_to_46.json"
+}

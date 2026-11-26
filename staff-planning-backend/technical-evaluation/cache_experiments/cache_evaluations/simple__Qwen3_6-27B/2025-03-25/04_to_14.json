@@ -1,0 +1,141 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 14,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_14.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verbessert zwar die Zuweisung des hochpriorisierten Klienten Nora Wolf, führt aber zu kritischen Verfügbarkeitskonflikten bei Marie Schröder und Finn Bauer sowie einem Verlust wertvoller Erfahrungswerte.",
+    "detail_level_1_assessment": "Während Mia Klein eine optimierte Planung erhält und der hochpriorisierte Klient Nora Wolf bedient wird, entstehen bei Marie Schröder und Finnbauer Situationen, in denen der Klient länger vertreten werden muss, als der Mitarbeiter verfügbar ist. Dies stellt ein operatives Risiko dar, das durch die positiven Effekte nicht ausgeglichen wird.",
+    "detail_level_2_assessment": "Der schwerwiegendste Effekt betrifft Finn Bauer: Er übernimmt Moritz Köhler bis zum 27.03., obwohl er nur bis zum 25.03. verfügbar ist. Zudem verliert Tom Werner seine spezifische 6-Tage-Erfahrung mit diesem Klienten zugunsten einer neuen Zuweisung ohne Vorkenntnisse.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Max Lehmann (bis 2025-03-25)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 6 Tage Erfahrung mit Moritz Köhler -> nachher: 0 Tage Erfahrung mit Max Lehmann",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (12 Tage) -> nachher: Köhler-Schule (1) (keine explizite Erfahrungseintrag, aber Schule ist neu im Kontext der direkten Zuweisung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (bis 2025-03-25) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-25 (gleich Verfügbarkeit) -> nachher: 2025-03-26 (länger als Verfügbarkeit des Mitarbeiters bis 2025-03-25)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine direkte Erfahrung mit Amelie Werner in der Liste -> nachher: Keine direkte Erfahrung mit Nora Wolf in der Liste",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Mia Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (bis 2025-03-26) -> nachher: Amelie Werner (bis 2025-03-25)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-26 (länger als Verfügbarkeit bis 2025-03-25) -> nachher: 2025-03-25 (gleich Verfügbarkeit)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Nora Wolf -> nachher: Keine Erfahrung mit Amelie Werner",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Finn Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Lehmann (bis 2025-03-25) -> nachher: Moritz Köhler (bis 2025-03-27)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-25 (gleich Verfügbarkeit) -> nachher: 2025-03-27 (deutlich länger als Verfügbarkeit bis 2025-03-25)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Max Lehmann -> nachher: Keine Erfahrung mit Moritz Köhler",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Nora Wolf (Priorität: hoch) an Marie Schröder; Zuweisung Max Lehmann (Priorität: mittel) an Tom Werner; Zuweisung Moritz Köhler (Priorität: mittel) an Finn Bauer",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner hat Erfahrung mit Moritz Köhler (6 Tage), aber jetzt Max Lehmann (keine explizite Erfahrung gelistet). Marie Schröder hatte keine Erfahrung mit Amelie Werner, hat nun auch keine mit Nora Wolf. Mia Klein hatte Erfahrung mit Niklas Koch, hat nun Amelie Werner (keine Erfahrung). Finn Bauer hatte Erfahrung mit Jakob Mayer, hat nun Moritz Köhler (keine Erfahrung).",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Marie Schröder wechselt von Schmid-Schule (1 Tag Erfahrung) zu Schmid-Schule (bei Nora Wolf) -> bleibt bei gleicher Schule? Nein, Amelie war bei Schmid-Schule, Nora Wolf ist auch bei Schmid-Schule. Also neutral/schwach positiv da gleiche Schule. Tom Werner wechselt von Lehmann-Schule (12 Tage) zu Köhler-Schule (1) (4 Tage Erfahrung in Schulen-Map? Nein, Map zeigt Köhler-Schule(1): 16). Mia Klein wechselt von Schwarz-Schule (3 Tage) zu Schmid-Schule (2 Tage). Finn Bauer wechselt von Huber-Schule (1 Tag) zu Lehmann-Schule (14 Tage).",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 8602,
+        "output_tokens": 431,
+        "total_tokens": 9033
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 8723,
+        "output_tokens": 1051,
+        "total_tokens": 9774
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2179,
+        "output_tokens": 231,
+        "total_tokens": 2410
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/04_to_14.json"
+}

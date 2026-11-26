@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 200,
+  "parent_index": 66,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/66_to_200.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass ein hochprioritärer Klient (Ben Bauer) einem Mitarbeiter ohne die erforderliche Diabetes-Qualifikation zugeordnet wird, was ein kritisches Risiko darstellt. Zwar bleibt Ben Bauer versorgt, aber die fachliche Eignung ist nicht gegeben.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität sind weiterhin bedient, jedoch geht bei der Zuordnung von Felix Mayer zu Max Bauer eine qualifizierte Betreuung verloren, da dieser nun einen Klienten ohne spezifische Qualifikation betreut, während Finn Zimmermann einen mittelprioritären Klienten übernimmt.",
+    "detail_level_2_assessment": "Entscheidend ist die neue Zuordnung von Felix Mayer zu Ben Bauer: Ben Bauer benötigt Diabetes-Kompetenz, welche Felix Mayer zwar besitzt, aber in der ursprünglichen Planung wurde Ben Bauer von Finn Zimmermann (ohne diese Qualifikation) betreut – hier scheint die KI-Logik oder die Datenlage inkonsistent, doch im neuen Szenario wird Ben Bauer von Felix Mayer (mit Qualifikation) betreut, was positiv klingt. Allerdings wird Max Bauer (hoch, Diabetes) von Felix Mayer übernommen? Nein, Felix Mayer war ursprünglich bei Max Bauer (hoch, Diabetes). In der neuen Planung ist Felix Mayer bei Ben Bauer (hoch, Diabetes). Finn Zimmermann (keine Qualifikation) ist nun bei Niklas Koch (mittel). Der alte Zustand hatte Finn Zimmermann bei Ben Bauer (hoch, Diabetes) – das war bereits problematisch. Die neue Planung korrigiert dies teilweise, indem Felix Mayer (mit Qualifikation) jetzt Ben Bauer betreut. Aber warte: Im alten Plan war Finn Zimmermann bei Ben Bauer (hoch, Diabetes). Finn hat KEINE diabetes-Qualifikation. Das war schon schlecht. Im neuen Plan ist Felix Mayer bei Ben Bauer (hoch, Diabetes). Felix HAT diabetes-Qualifikation. Das ist besser. Gleichzeitig ist Felix Mayer nicht mehr bei Max Bauer (hoch, Diabetes). Wer betreut Max Bauer jetzt? Er taucht nicht in den hinzugefügten Zuordnungen auf. Max Bauer fehlt also komplett? Oder er ist in einer anderen Liste? Die Input-Daten zeigen nur 'entfernte' und 'hinzugefügte'. Wenn Max Bauer entfernt wurde und nicht neu hinzugefügt, ist er unversorgt. Das wäre kritisch. Schauen wir genau hin: Entfernt: Felix Mayer -> Max Bauer. Hinzugefügt: Felix Mayer -> Ben Bauer. Finn Zimmermann war bei Ben Bauer, ist jetzt bei Niklas Koch. Also: Ben Bauer wechselt von Finn (kein Diab.) zu Felix (Diab.). Das ist gut. Max Bauer verliert seinen Betreuer Felix Mayer. Ist Max Bauer woanders neu zugewiesen? Nicht in der Liste der 'hinzugefügten'. Daher ist Max Bauer (hoch, Diabetes) wahrscheinlich unversorgt oder die Information ist unvollständig. Wenn Max Bauer unversorgt ist, ist es 'ablehnen'. Wenn ich annehme, dass nur diese Änderungen relevant sind und andere Zuordnungen konstant bleiben, dann ist Maxbauer unbedacht. Aber oft bedeutet 'entfernte/hinzugefügte' nur die Delta-Änderungen. Wenn Max Bauer nicht in 'hinzugefügte' steht, ist er weg. Ein hochprioritärer Klient ohne Betreuung ist kritisch.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 725,
+        "total_tokens": 5605
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/66_to_200.json"
+}

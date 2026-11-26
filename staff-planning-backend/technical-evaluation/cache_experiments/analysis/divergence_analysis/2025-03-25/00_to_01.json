@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-25/00_to_01.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/00_to_01.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Das Silver Label bewertet die Änderung als 'eher ablehnen', basierend auf dem Verlust von Erfahrungswerten ('experience_drop_substantial'). Die LLM bewertet jedoch mit 'ablehnen', was einer kritischen Ablehnung entspricht. Dies ist eine Über-Vorsicht (over_caution), da keine kritischen Probleme wie unversorgte Hochprioritäts-Klienten oder schwerer Deckungsverlust vorliegen. Die LLM überschätzt dabei die Bedeutung des Erfahrungsverlusts (experience_over_weighting) und stuft ihn fälschlicherweise als kritisches Risiko ein, obwohl die Referenzrichtlinie Erfahrung nur als wichtigen, aber nicht prioritären Faktor im Vergleich zur Versorgungssicherheit ansieht."
+  }
+}

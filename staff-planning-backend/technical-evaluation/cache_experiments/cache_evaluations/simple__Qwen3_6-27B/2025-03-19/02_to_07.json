@@ -1,0 +1,78 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/02_to_07.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Passgenauigkeit durch den Aufbau einer neuen Beziehung zwischen Mitarbeiter und Klient sowie eine erhöhte Schulefahrung, ohne kritische Nachteile wie lange Fahrtzeiten zu verursachen.",
+    "detail_level_1_assessment": "Für den betroffenen Mitarbeiter Julian Köhler entsteht ein positiver Effekt, da er nun einen Klienten betreut, den er bereits kennt, was die Zusammenarbeit erleichtert.",
+    "detail_level_2_assessment": "Die Zuordnung von Julian Köhler zu Sarah Herrmann ist vorteilhafter als die vorherige Planung, da das Kennenlernen des Klienten priorisiert wird und die leicht längere, aber kurze Fahrtzeit sowie der Wechsel der Schule keine negativen Auswirkungen haben.",
+    "änderungen": [
+      {
+        "ma": "Julian Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: kennt Niklas Koch nicht -> nachher: kennt Sarah Herrmann (1 Tag Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schwarz-Schule (2 Tage Erfahrung) -> nachher: Müller-Schule (1 Tag Erfahrung)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Fahrt zur Schwarz-Schule -> nachher: Fahrt zur Müller-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Mitarbeiter Julian Köhler hat vorher keine Erfahrung mit Niklas Koch -> nachher: 1 Tag Erfahrung mit Sarah Herrmann",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mitarbeiter Julian Köhler hatte vorher 2 Tage Erfahrung mit Schwarz-Schule (Niklas Koch) -> nachher: 9 Tage Erfahrung mit Müller-Schule (Sarah Herrmann)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Fahrtzeit zu Schwarz-Schule (ca. 2 Min.) -> Fahrtzeit zu Müller-Schule (ca. 9 Min.)",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2349,
+        "output_tokens": 231,
+        "total_tokens": 2580
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2470,
+        "output_tokens": 164,
+        "total_tokens": 2634
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1304,
+        "output_tokens": 173,
+        "total_tokens": 1477
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/02_to_07.json"
+}

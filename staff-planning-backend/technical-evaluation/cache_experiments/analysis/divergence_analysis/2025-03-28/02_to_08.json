@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-28/02_to_08.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/02_to_08.json",
+  "divergence": {
+    "primary_divergence_type": "abstraction_drift",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM-Bewertung leidet unter Abstraktionsdrift, da sie in den Statistiken fälschlicherweise einen neutralen Effekt für die Erfahrung feststellt ('mit_erfahrung: vorher: 1 -> nachher: 1'), obwohl im Detail ein signifikanter Verlust bei der hochprioritären Zuordnung stattfindet (Niklas Mayer verliert seine Schul-Erfahrung). Zudem wird dieser kritische Erfahrungsverlust durch eine Überbewertung des geringen Gewinns bei Lina Walter ausgeglichen, was zu einer zu positiven Einschätzung führt."
+  }
+}

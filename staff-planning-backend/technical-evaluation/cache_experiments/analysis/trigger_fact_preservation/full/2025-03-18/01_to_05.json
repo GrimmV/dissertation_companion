@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/01_to_05.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/01_to_05.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Planungslage leicht, da Finn Zimmermann einen Klienten ohne jegliche Vorerfahrung betreut, was das Risiko erhöht. Dies wird durch die positive Anpassung der Schul-Erfahrung und den verkürzten Arbeitszeitraum nur teilweise kompensiert.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ergibt sich kein direkter Nachteil, da die Prioritätsverschiebung neutral ist und keine kritischen Engpässe entstehen. Allerdings fehlt nun die etablierte Beziehung zum spezifischen Klienten, was die Qualität der Betreuung beeinträchtigen kann.",
+    "detail_level_2_assessment": "Die Zuordnung von Finn Zimmermann ändert sich von einer erfahrenen Betreuung (13 Tage Erfahrung) zu einer komplett neuen Begegnung ('Keine' Erfahrung). Obwohl er an dieser Schule bereits Erfahrungen hat, ist der Verlust der direkten Klienten-Kenntnis ein signifikanter negativer Effekt auf diese einzelne Zuordnung."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Die Zuordnung von Finn Zimmermann ändert sich von einer erfahrenen Betreuung (13 Tage Erfahrung) zu einer komplett neuen Begegnung ('Keine' Erfahrung)... ist der Verlust der direkten Klienten-Kenntnis ein signifikanter negativer Effekt",
+        "reason": "The explanation explicitly states that the assignment changes from experienced care to no experience, describing it as a significant negative effect due to the loss of client knowledge. This directly matches the requirement that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1158,
+          "output_tokens": 157,
+          "total_tokens": 1315
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

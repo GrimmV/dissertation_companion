@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-17/02_to_08.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/02_to_08.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label 'eher akzeptieren' lautet, da keine kritischen Regeln ausgelöst wurden. Die LLM interpretiert fälschlicherweise, dass der Mitarbeiter länger arbeiten muss als der Klient ('Mitarbeiter muss früher gehen als der Klient'), als negatives Kriterium, obwohl die Referenzrichtlinie explizit besagt, dass dies nur problematisch ist, wenn der Tagesplan *kürzer* sein muss als die Verfügbarkeit (bei hoher Priorität). Da hier mittlere Prioritäten betroffen sind und die Richtlinie für diese Fälle keinen strikten Ausschluss vorsieht, ist die Ablehnung übermäßig vorsichtig. Zudem gewichtet die LLM diesen Aspekt höher als die positiven Effekte (Erfahrungsgewinn), was einer Fehlkalibrierung der Prioritäten entspricht."
+  }
+}

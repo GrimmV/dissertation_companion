@@ -1,0 +1,174 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/02_to_09.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Abdeckung für mehrere Mitarbeiter, da deren 'Klient nicht vertreten bis'-Datum verlängert wird, was das Risiko unbesetzter Slots erhöht. Obwohl Noah Peters von verbesserten Erfahrungswerten profitiert, überwiegen die negativen Effekte bei Tom Werner, Laura Meyer, Tom Huber und Noah Meier.",
+    "detail_level_1_assessment": "Mitarbeiter mit hoher Priorität oder kritischen Lücken wie Laura Meyer und Tom Huber sehen ihre Vertretungsfristen negativ beeinflusst (bzw. neue Schulzuordnungen ohne Erfahrung), was die Stabilität des Plans gefährdet. Besonders problematisch ist, dass Laura Meyer sowohl ihre Vertretungslücke vergrößert als auch eine Schule ohne Vorerfahrung erhält.",
+    "detail_level_2_assessment": "Laura Meyers Zuordnung verschlechtert sich signifikant: Sie wechselt von einer Schule mit 3 Tagen Erfahrung zur Walter-Schule ohne Erfahrung und ihr Vertretungsbedarf steigt von 2025-03-24 auf 2025-03-29, was eine kritische Schwachstelle in der Planung darstellt.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-24 -> nachher: 2025-03-24",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Becker-Schule (1 Tag) -> nachher: Braun-Schule (0 Tage Erfahrung, aber Schulwert 17)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Noah Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Jonas Wagner (keine Erfahrung) -> nachher: Nora Wolf (4 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (kein Eintrag in schule_erfahrung, Schulwert 22) -> nachher: Schmid-Schule (4 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Laura Meyer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-24 -> nachher: 2025-03-29",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Braun-Schule (3 Tage Erfahrung) -> nachher: Walter-Schule (kein Eintrag in schule_erfahrung, Schulwert 9)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Lena Koch",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-28 -> nachher: 2025-03-22",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Herrmann-Schule (kein Eintrag in schule_erfahrung, Schulwert 21) -> nachher: Schmid-Schule (kein Eintrag in schule_erfahrung, Schulwert 21)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-29 -> nachher: 2025-03-24",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Walter-Schule (kein Eintrag in schule_erfahrung, Schulwert 58) -> nachher: Bauer-Schule (2 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tom Huber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-22 -> nachher: 2025-03-25",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (kein Eintrag in schule_erfahrung, Schulwert 53) -> nachher: Neumann-Schule (kein Eintrag in schule_erfahrung, Schulwert 2)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-26 -> nachher: 2025-03-28",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (kein Eintrag in schule_erfahrung, Schulwert 30) -> nachher: Herrmann-Schule (kein Eintrag in schule_erfahrung, Schulwert 30)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: Charlotte Zimmermann (0 Tage) -> Luisa Zimmermann (0 Tage); Noah Peters: Jonas Wagner (0 Tage) -> Nora Wolf (4 Tage); Laura Meyer: Luisa Zimmermann (3 Tage) -> Lena Krüger (0 Tage); Lena Koch: Lena Braun (0 Tage) -> David Schneider (0 Tage); Emma Maier: Lena Krüger (0 Tage) -> Jonas Wagner (0 Tage); Tom Huber: David Schneider (0 Tage) -> Nora Schmid (0 Tage); Noah Meier: Nora Wolf (0 Tage) -> Lena Braun (0 Tage)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: Becker-Schule (1 Tag) -> Braun-Schule (0 Tage); Noah Peters: Bauer-Schule (0 Tage) -> Schmid-Schule (4 Tage); Laura Meyer: Braun-Schule (3 Tage) -> Walter-Schule (0 Tage); Lena Koch: Herrmann-Schule (0 Tage) -> Schmid-Schule (0 Tage); Emma Maier: Walter-Schule (0 Tage) -> Bauer-Schule (2 Tage); Tom Huber: Schmid-Schule (0 Tage) -> Neumann-Schule (0 Tage); Noah Meier: Schmid-Schule (0 Tage) -> Herrmann-Schule (0 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 14452,
+        "output_tokens": 432,
+        "total_tokens": 14884
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 14573,
+        "output_tokens": 1249,
+        "total_tokens": 15822
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2297,
+        "output_tokens": 277,
+        "total_tokens": 2574
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/02_to_09.json"
+}

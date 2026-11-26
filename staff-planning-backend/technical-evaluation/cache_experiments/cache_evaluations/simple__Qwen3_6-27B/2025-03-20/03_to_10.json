@@ -1,0 +1,146 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/03_to_10.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Gesamtsituation, da der hochpriorisierte Klient Jonas König nun einer Mitarbeiterin (Lina Walter) zugewiesen wird, während zuvor eine andere Mitarbeiterin (Lena Walter) diesen hatte. Zwar verliert Lena Walter einen Hochprioritäts-Klienten, gewinnt aber an Schulerfahrung, was positiv gewichtet wird.",
+    "detail_level_1_assessment": "Für hohe Priorität Klienten ist die Verschiebung von Jonas König von Lena Walter zu Lina Walter neutral bis leicht positiv, da beide Zuweisungen möglich sind und keine kritischen Verfügbarkeitsprobleme entstehen. Die Erfahrung mit der Schule bei Lena Walter steigt signifikant, was langfristig vorteilhaft ist.",
+    "detail_level_2_assessment": "Bei Lena Walter führt die neue Zuweisung zu Sarah Herrmann (mittlere Priorität) zu einem Verlust des Hochprioritäts-Klienten, aber sie erhält mehr Erfahrung an der Müller-Schule. Dies ist ein trade-off, der insgesamt vertretbar ist, da die Schulerfahrung zunimmt.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas König (hoch) -> nachher: Sarah Herrmann (mittel)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (5 Tage Erfahrung) -> nachher: Müller-Schule (10 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Schmid-Schule -> nachher: Müller-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Ben Schulz",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Johanna Richter (mittel) -> nachher: Anton Klein (mittel)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Meier-Schule (4 Tage Erfahrung) -> nachher: Meier-Schule (4 Tage Erfahrung)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Johanna Richter (1 Tag Erfahrung) -> nachher: Anton Klein (0 Tage Erfahrung)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Leon Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Anton Klein (mittel) -> nachher: Johanna Richter (mittel)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Anton Klein (0 Tage Erfahrung) -> nachher: Johanna Richter (1 Tag Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Meier-Schule (9 Tage Erfahrung) -> nachher: Meier-Schule (9 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (mittel) -> nachher: Jonas König (hoch)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (2 Tage Erfahrung) -> nachher: Schmid-Schule (2 Tage Erfahrung)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Amelie Werner (1 Tag Erfahrung) -> nachher: Jonas König (0 Tage Erfahrung)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Lena Walter: vorher Klient Jonas König (Priorität: hoch) -> nachher Klient Sarah Herrmann (Priorität: mittel); Zuweisung Lina Walter: vorher Klient Amelie Werner (Priorität: mittel) -> nachher Klient Jonas König (Priorität: hoch)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Lena Walter: vorher keine Erfahrung mit Sarah Herrmann in der aktuellen Planung (aber 2 Tage historisch), jetzt zugeordnet; Ben Schulz: vorher Johanna Richter (1 Tag Erfahrung) -> jetzt Anton Klein (keine Erfahrung); Leon Hoffmann: vorher Anton Klein (keine Erfahrung) -> jetzt Johanna Richter (1 Tag Erfahrung); Lina Walter: vorher Amelie Werner (1 Tag Erfahrung) -> jetzt Jonas König (keine Erfahrung)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Lena Walter: vorher Schmid-Schule (5 Tage) -> jetzt Müller-Schule (10 Tage); Ben Schulz: vorher Meier-Schule (4 Tage) -> jetzt Meier-Schule (4 Tage, gleich); Leon Hoffmann: vorher Meier-Schule (9 Tage) -> jetzt Meier-Schule (9 Tage, gleich); Lina Walter: vorher Schmid-Schule (2 Tage) -> jetzt Schmid-Schule (2 Tage, gleich)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Keine expliziten Fahrtdaten angegeben, aber Änderungen der Schulen könnten implizieren. Da keine konkreten Minutenwerte vorliegen und die Regel besagt, dass nur >45 Min relevant sind, gehe ich von neutral aus, es sei denn, geografische Nähe ist bekannt. Hier bleibt es neutral aufgrund fehlender Daten.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 7705,
+        "output_tokens": 487,
+        "total_tokens": 8192
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 7826,
+        "output_tokens": 842,
+        "total_tokens": 8668
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2014,
+        "output_tokens": 246,
+        "total_tokens": 2260
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/03_to_10.json"
+}

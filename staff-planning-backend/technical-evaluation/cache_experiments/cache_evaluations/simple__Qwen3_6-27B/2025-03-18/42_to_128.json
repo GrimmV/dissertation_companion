@@ -1,0 +1,99 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 128,
+  "parent_index": 42,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/42_to_128.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Versorgung eines hochpriorisierten Klienten, was gegen das wichtigste Kriterium verstößt, obwohl die Erfahrungswerte für die Mitarbeiter insgesamt steigen.",
+    "detail_level_1_assessment": "Der Klient Ben Bauer hat eine hohe Priorität und wird durch diese Änderung nicht mehr von Finn Zimmermann betreut, sondern erhält einen anderen Betreuer oder muss neu zugeordnet werden, während der mittelpriorisierte Klient Niklas Koch nun bedient wird. Dies stellt eine Degradierung der Bedienungshierarchie dar.",
+    "detail_level_2_assessment": "Finn Zimmermann wechselt vom hochpriorisierten Klienten Ben Bauer zum mittelpriorisierten Klienten Niklas Koch; dieser Verlust an Fokus auf die höchste Prioritätsstufe ist kritisch, selbst wenn Felix Mayer dadurch positive Erfahrungen bei der Schule sammelt.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Ben Bauer (0 Tage) -> nachher: Niklas Koch (2 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-18 -> nachher: 2025-03-18",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Bauer-Schule -> nachher: Schwarz-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Max Bauer (0 Tage) -> nachher: Ben Bauer (0 Tage)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (0 Tage Erfahrung implizit/niedrig) -> nachher: Bauer-Schule (8 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-18 -> nachher: 2025-03-18",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Finn Zimmermann: vorher Klient Ben Bauer (Priorität: hoch) -> nachher Klient Niklas Koch (Priorität: mittel)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Felix Mayer: vorher kein Erfahrungswert für Max Bauer angegeben (neu zugeordnet?) / Benbauer war nicht in der Liste, nun Zuordnung zu Ben Bauer. Finn Zimmermann: vorher kein Erfahrungswert für Niklas Koch explizit als Hauptzuordnung, aber 2 Tage Erfahrung vorhanden. Wichtig ist hier der Wechsel bei Felix Mayer von einem Hochprioritäts-Klienten (Max Bauer) zu einem anderen Hochprioritäts-Klienten (Ben Bauer). Da die Priorität gleich bleibt (hoch), ist dies neutral bis leicht positiv wenn Qualifikationen passen.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher Bauer-Schule (4 Tage Erfahrung? Nein, 'Bauer-Schule': 4 in Schulen-Objekt, aber keine spezifische schule_erfahrung Einträge außer Schwarz/Klein) -> nachher Schwarz-Schule (2 Tage Erfahrung). Felix Mayer: vorher Schröder-Schule (0) -> nachher Bauer-Schule (8 Tage Erfahrung).",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 359,
+        "total_tokens": 5137
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 446,
+        "total_tokens": 5345
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1604,
+        "output_tokens": 205,
+        "total_tokens": 1809
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/42_to_128.json"
+}

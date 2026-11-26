@@ -1,0 +1,21 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 52,
+  "parent_index": 17,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/17_to_52.json",
+  "silver_label": "eher akzeptieren",
+  "triggered_rules": [],
+  "metrics": {
+    "number_added": 1,
+    "number_removed": 1,
+    "high_priority_removed": 0,
+    "high_priority_added": 0,
+    "severe_coverage_loss": false,
+    "high_priority_client_unassigned": false,
+    "client_experience_drop": null,
+    "school_experience_drop": null,
+    "max_commute_minutes_added": 9,
+    "high_priority_früher_removed": null,
+    "high_priority_früher_added": null
+  }
+}

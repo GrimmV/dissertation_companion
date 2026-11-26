@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/03_to_10.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/03_to_10.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass ein hochpriorisierter Klient (Ben Bauer) von einem Mitarbeiter ohne spezifische Qualifikation und geringer Schule-Erfahrung betreut wird, während der ursprüngliche Plan dies durch einen qualifizierten Mitarbeiter sicherstellte.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität werden zwar weiterhin bedient, jedoch geht die fachliche Passgenauigkeit bei Ben Bauer verloren, da Felix Mayer nun Lena Richter (niedrige Priorität) statt Max Bauer (hohe Priorität, Diabetes) übernimmt und Finn Zimmermann Ben Bauer (Diabetes) ohne entsprechende Qualifikation betreuen soll.",
+    "detail_level_2_assessment": "Finn Zimmermann hat keine Erfahrung mit dem Klienten Ben Bauer und verfügt nicht über die benötigte 'diabetes'-Qualifikation; zudem ist seine Erfahrung an der Bauer-Schule sehr gering (4 Tage), was das Risiko für Fehler erhöht."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Klienten mit hoher Priorität werden zwar weiterhin bedient",
+        "reason": "The explanation explicitly states that high-priority clients continue to be served ('werden zwar weiterhin bedient'), which directly contradicts the required fact that a high-priority client becomes unassigned or loses coverage.",
+        "token_usage": {
+          "input_tokens": 1153,
+          "output_tokens": 118,
+          "total_tokens": 1271
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 102,
+  "parent_index": 33,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/33_to_102.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Schul-Erfahrung für Felix Mayer, während Finn Zimmermann einen leichten Verlust an Schulerfahrung hinnehmen muss; da keine hohen Prioritäten betroffen sind und die Fahrtzeiten neutral bleiben, ist dies vertretbar.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergeben sich keine negativen Auswirkungen, da die Prioritätszuordnung unverändert bleibt und alle Zuordnungen weiterhin deckungsgleich oder besser in Bezug auf Verfügbarkeit sind.",
+    "detail_level_2_assessment": "Finn Zimmermann verliert zwar etwas Erfahrungswissen (von Bauer- zu Schwarz-Schule), aber da er weder mit dem alten noch neuen Klienten Vorerfahrung hatte und die Fahrtzeit neutral ist, ist dieser Nachteil geringfügig.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (bis 2025-03-18) -> nachher: Anna Bauer (bis 2025-03-18)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Ben Bauer -> nachher: Keine Erfahrung mit Anna Bauer",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Fahrt zur Bauer-Schule -> nachher: Fahrt zur Schwarz-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (bis 2025-03-18) -> nachher: Ben Bauer (bis 2025-03-18)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Max Bauer -> nachher: Keine Erfahrung mit Ben Bauer",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine Erfahrung in Schröder-Schule (0) -> nachher: 8 Tage Erfahrung in Bauer-Schule",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher Ben Bauer (0 Tage) -> nachher Anna Bauer (0 Tage), Felix Mayer: vorher Max Bauer (0 Tage) -> nachher Ben Bauer (0 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher Bauer-Schule (4 Tage Erfahrung) -> nachher Schwarz-Schule (2 Tage Erfahrung), Felix Mayer: vorher Schröder-Schule (0) (51 Tage Erfahrung) -> nachher Bauer-Schule (22 Tage Erfahrung)",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 228,
+        "total_tokens": 5006
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 347,
+        "total_tokens": 5246
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1484,
+        "output_tokens": 187,
+        "total_tokens": 1671
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/33_to_102.json"
+}

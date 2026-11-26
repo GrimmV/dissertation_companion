@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/00_to_02.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/00_to_02.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer signifikanten Verschlechterung der Erfahrungswerte bei Klienten mit mittlerer Priorität und erhöht die durchschnittliche Fahrtzeit, was ineffizient ist. Zwar verbessert sich die Verfügbarkeit leicht, doch dies kompensiert den Verlust an Kontinuität und Effizienz nicht.",
+    "detail_level_1_assessment": "Bei Klienten mit hoher Priorität bleibt die Versorgung stabil, da keine negativen Auswirkungen auf deren spezifische Zuordnungen oder Verfügbarkeiten berichtet werden; das Hauptproblem liegt bei der Mittelpriorität.",
+    "detail_level_2_assessment": "Tom Werner verliert seine bestehende Erfahrung (von 6 Tagen auf 'Keine') für einen Klienten, was die Qualität der Betreuung mindert, während gleichzeitig die Fahrtdauer von 8 auf 17 Minuten steigt, ohne dass ein kritischer Vorteil entsteht."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tom Werner verliert seine bestehende Erfahrung (von 6 Tagen auf 'Keine') für einen Klienten",
+        "reason": "The explanation explicitly states that a specific planner loses their existing experience for a client (dropping from 6 days to none), which directly confirms that client familiarity decreases substantially for a relevant assignment.",
+        "token_usage": {
+          "input_tokens": 1133,
+          "output_tokens": 126,
+          "total_tokens": 1259
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/03_to_10.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da die Prioritäten der Klienten gleich bleiben und keine kritischen Engpässe entstehen.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergeben sich keine negativen Auswirkungen, da diese nicht direkt betroffen sind und ihre Versorgung durch andere Zuordnungen gewährleistet bleibt.",
+    "detail_level_2_assessment": "Die neue Zuordnung von Julian Köhler zu Sarah Herrmann nutzt vorhandene Erfahrungswerte (1 Tag), während die entfernte Zuordnung zu Anna Bauer ebenfalls eine neutrale Ausgangslage hatte; jedoch wird Anna Bauer nun unbesetzt gelassen, was aber aufgrund ihrer mittleren Priorität tolerierbar ist.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 2451,
+        "output_tokens": 166,
+        "total_tokens": 2617
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/03_to_10.json"
+}

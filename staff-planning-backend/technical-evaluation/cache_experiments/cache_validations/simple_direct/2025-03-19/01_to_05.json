@@ -1,0 +1,33 @@
+{
+  "diff_key": "2025-03-19/01_to_05.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/01_to_05.json",
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/01_to_05.json",
+  "steps": {
+    "direct_assessment": {
+      "step": "direct_assessment",
+      "input": "entfernte Zuordnungen:\n[{'mitarbeiter': {'name': 'Julian Köhler', 'id': '0095b7d9-c23b-49c5-b3e6-b9ec0bde41e3', 'verfuegbar_bis': '2025-03-19', 'zeitfenster': [0.0, 13.0], 'qualifikationen': [], 'klient_erfahrung': [{'name': 'Sarah Herrmann', 'tage': 1}], 'schule_erfahrung': [{'name': 'Müller-Schule', 'tage': 1}], 'schulen': {'Schmidt-Schule': 53, 'Koch-Schule': 58, 'Klein-Schule': 34, 'Mayer-Schule': 38, 'Schneider-Schule': 37, 'Schwarz-Schule': 2, 'König-Schule': 44, 'Schmid-Schule': 5, 'Wolf-Schule (0)': 46, 'Müller-Schule': 9, 'Schröder-Schule (0)': 44, 'Hofmann-Schule': 17, 'Schmitt-Schule': 16, 'Bauer-Schule': 22, 'Neumann-Schule': 53}}, 'klient': {'name': 'Sarah Herrmann', 'id': '6e4d49a9-ad55-4cf8-ab5a-0ce86b53fa71', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [8.25, 11.75], 'qualifikationen': [], 'schule': 'Müller-Schule', 'prioritaet': 'mittel'}, 'alternativeKlienten': [{'name': 'Niklas Koch', 'id': '13250917-09d0-4390-a3d3-7738402a119e', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [7.75, 13.0], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, {'name': 'Anna Bauer', 'id': '25f18a25-8380-4e3d-a971-5b24a366b7c9', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [7.75, 9.5], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, {'name': 'Nora Wolf', 'id': '431d96dc-1511-46e5-93cd-2ab030218235', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [8.5, 12.5], 'qualifikationen': [], 'schule': 'Schmid-Schule', 'prioritaet': 'hoch'}]}]\n\nhinzugefügte Zuordnungen:\n[{'mitarbeiter': {'name': 'Julian Köhler', 'id': '0095b7d9-c23b-49c5-b3e6-b9ec0bde41e3', 'verfuegbar_bis': '2025-03-19', 'zeitfenster': [0.0, 13.0], 'qualifikationen': [], 'klient_erfahrung': [{'name': 'Sarah Herrmann', 'tage': 1}], 'schule_erfahrung': [{'name': 'Müller-Schule', 'tage': 1}], 'schulen': {'Schmidt-Schule': 53, 'Koch-Schule': 58, 'Klein-Schule': 34, 'Mayer-Schule': 38, 'Schneider-Schule': 37, 'Schwarz-Schule': 2, 'König-Schule': 44, 'Schmid-Schule': 5, 'Wolf-Schule (0)': 46, 'Müller-Schule': 9, 'Schröder-Schule (0)': 44, 'Hofmann-Schule': 17, 'Schmitt-Schule': 16, 'Bauer-Schule': 22, 'Neumann-Schule': 53}}, 'klient': {'name': 'Anna Bauer', 'id': '25f18a25-8380-4e3d-a971-5b24a366b7c9', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [7.75, 9.5], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, 'alternativeKlienten': [{'name': 'Sarah Herrmann', 'id': '6e4d49a9-ad55-4cf8-ab5a-0ce86b53fa71', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [8.25, 11.75], 'qualifikationen': [], 'schule': 'Müller-Schule', 'prioritaet': 'mittel'}, {'name': 'Niklas Koch', 'id': '13250917-09d0-4390-a3d3-7738402a119e', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [7.75, 13.0], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, {'name': 'Nora Wolf', 'id': '431d96dc-1511-46e5-93cd-2ab030218235', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [8.5, 12.5], 'qualifikationen': [], 'schule': 'Schmid-Schule', 'prioritaet': 'hoch'}]}]",
+      "output": "{\n  \"score\": \"eher akzeptieren\",\n  \"general_assessment\": \"Die Änderung tauscht zwei Klienten mit mittlerer Priorität aus, wobei die neue Zuordnung eine bessere zeitliche Passform bietet und keine kritischen Nachteile aufweist.\",\n  \"detail_level_1_assessment\": \"Da beide betroffenen Klienten (Sarah Herrmann und Anna Bauer) nur mittlere Priorität haben, ist der Verlust der bestehenden Erfahrung mit Sarah Herrmann tolerabel, solange die Grundversorgung gewährleistet bleibt.\",\n  \"detail_level_2_assessment\": \"Die neue Zuordnung zu Anna Bauer ist vorteilhaft, da deren Anwesenheitszeitfenster ([7.75, 9.5]) vollständig innerhalb des Verfügbarkeitsfensters des Mitarbeiters liegt und somit weniger Puffer-Risiko birgt als die vorherige Zuordnung.\"\n}",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist sehr klar strukturiert und präzise formuliert. Die Begründung lässt sich leicht nachvollziehen, da sie die relevanten Kriterien (Priorität, Zeitfenster) direkt adressiert.",
+        "token_usage": {
+          "input_tokens": 2507,
+          "output_tokens": 63,
+          "total_tokens": 2570
+        }
+      },
+      "coherence": {
+        "score": 9,
+        "explanation": "Die Ausgabe analysiert korrekt die Prioritäten (beide mittel), den Erfahrungswert (Verlust bei Sarah Herrmann) und die zeitliche Passform basierend auf den bereitgestellten Daten. Die Schlussfolgerung, dass der Tausch aufgrund der besseren zeitlichen Passform und der gleichen Priorität akzeptabel ist, folgt logisch aus den Eingabedaten und den impliziten Regeln.",
+        "token_usage": {
+          "input_tokens": 2531,
+          "output_tokens": 101,
+          "total_tokens": 2632
+        }
+      }
+    }
+  }
+}

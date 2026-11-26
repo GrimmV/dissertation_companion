@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-28/00_to_02.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/00_to_02.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "distance_over_weighting",
+    "explanation": "Das Silver Label bewertet die Änderung als 'eher ablehnen', basierend auf dem Verlust von Erfahrung bei hochpriorisierten Klienten. Die LLM bewertet dies jedoch als 'ablehnen' (kritisch), was eine Überreaktion darstellt, da keine kritischen Deckungsprobleme oder Prioritätsverletzungen vorliegen. Ein wesentlicher Grund für diese Verschärfung ist die Fehleinschätzung der Fahrzeiten: Die LLM bezeichnet 16 Minuten als 'extreme' und 'kritische' Anstiege, obwohl die Richtlinie explizit angibt, dass Fahrtzeiten erst ab deutlich über 45 Minuten relevant sind."
+  }
+}

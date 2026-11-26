@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/06_to_21.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/06_to_21.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da die hohe Priorität aller betroffenen Klienten weiterhin gewahrt bleibt und keine kritischen Lücken entstehen. Zwar verliert Finn Zimmermann an Schulerfahrung, dies wird jedoch durch den Gewinn bei Felix Mayer kompensiert.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ändert sich die Versorgungssituation grundlegend nicht, da sowohl Ben Bauer als auch Anna Bauer (mittel) sowie Max/Ben Bauer bedient werden. Die Kernanforderung der Prioritätsversorgung ist somit erfüllt.",
+    "detail_level_2_assessment": "Bei Finn Zimmermann sinkt die Schulerfahrung von 4 auf 2 Tage, was negativ ist, aber da es sich um neue Klientenbeziehungen handelt, ist das Kennenlernen weniger entscheidend als die reine Erfahrungsdauer. Bei Felix Mayer steigt die Schulerfahrung deutlich von 0 auf 8 Tage, was einen positiven Effekt darstellt."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses changes in 'school experience' (Schulerfahrung) and states that priority is maintained ('hohe Priorität ... weiterhin gewahrt'), but it does not mention any high-priority client becoming unassigned or losing coverage entirely.",
+        "token_usage": {
+          "input_tokens": 1160,
+          "output_tokens": 114,
+          "total_tokens": 1274
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

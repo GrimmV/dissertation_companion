@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/04_to_13.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/04_to_13.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einem vollständigen Verlust der vorhandenen Erfahrungswerte bei beiden betroffenen Mitarbeitern und verschlechtert die personelle Verfügbarkeit, was gegen das Prinzip der Priorisierung von erfahrenen Kräften verstößt.",
+    "detail_level_1_assessment": "Für die Klienten bedeutet dies, dass sie nun ausschließlich von Mitarbeitern ohne Vorerfahrung betreut werden, obwohl erfahrene Kollegen verfügbar waren; dies erhöht das Risiko für Reibungsverluste oder Unzufriedenheit erheblich.",
+    "detail_level_2_assessment": "Insbesondere bei Tom Werner geht die wertvolle Erfahrung von sechs Tagen beim spezifischen Klienten verloren, wodurch eine etablierte Beziehung zugunsten einer neuartigen Zuordnung aufgebrochen wird, ohne erkennbaren kompensierenden Vorteil."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "vollständigen Verlust der vorhandenen Erfahrungswerte",
+        "reason": "The explanation explicitly states a 'complete loss of existing experience values' and notes that clients are now cared for by employees without prior experience, which directly confirms the substantial decrease in client/school familiarity.",
+        "token_usage": {
+          "input_tokens": 1112,
+          "output_tokens": 113,
+          "total_tokens": 1225
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

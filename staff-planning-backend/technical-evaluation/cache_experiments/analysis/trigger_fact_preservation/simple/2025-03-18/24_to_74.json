@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/24_to_74.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/24_to_74.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist insgesamt vertretbar, da keine kritischen Kriterien wie Klientenpriorität oder extreme Fahrtzeiten betroffen sind und die negativen Effekte auf die Schulerfahrung durch neutrale Gesamteffekte ausgeglichen werden.",
+    "detail_level_1_assessment": "Für Finn Zimmermann ergibt sich ein positiver Effekt durch neue Klientenerfahrung, während Felix Mayer zwar an Schulerfahrung verliert, aber weiterhin einen neutralen Gesamteffekt aufweist; beide bleiben innerhalb akzeptabler Grenzen.",
+    "detail_level_2_assessment": "Der stärkste negative Einfluss betrifft Felix Mayers reduzierte Erfahrung mit der Schröder-Schule zugunsten der Bauer-Schule, was jedoch nicht als kritisch einzustufen ist, da die Kernerfahrung (Klientenkennen) unverändert bleibt."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses on driver experience (school/client familiarity) and explicitly states that critical criteria like client priority are not affected ('keine kritischen Kriterien wie Klientenpriorität ... betroffen'). It does not mention any high-priority clients becoming unassigned or losing coverage.",
+        "token_usage": {
+          "input_tokens": 1134,
+          "output_tokens": 119,
+          "total_tokens": 1253
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

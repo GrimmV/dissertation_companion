@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/01_to_06.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Versorgungssituation, da der hochpriorisierte Klient Nora Wolf nun einem anderen Mitarbeiter (Emma Maier) zugeordnet wird, was insgesamt als positiver Effekt gewertet wird. Zwar entsteht für Noah Meier eine Verschlechterung durch den Wechsel zu einem mittelpriorisierten Klienten, dies ist jedoch im Kontext der Gesamtoptimierung vertretbar.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ergibt sich kein negativer Effekt; im Gegenteil, die Statistik weist einen positiven Effekt bei der Klienten-Priorität aus. Die Erfahrungswerte mit Schulen und Klienten bewegen sich neutral oder leicht positiv/negativ, ohne kritische Defizite zu erzeugen.",
+    "detail_level_2_assessment": "Der signifikanteste Einzelaspekt betrifft Noah Meier, dessen Zuordnung von einem hochpriorisierten (Nora Wolf) auf einen mittelpriorisierten Klienten (Amelie Werner) wechselt. Dies stellt eine lokale Verschlechterung dar, ist aber durch die verbesserte Gesamtallokation der Prioritäten gerechtfertigt."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses priority levels and general experience values moving 'neutral or slightly positive/negative' without critical deficits, but it does not state that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1190,
+          "output_tokens": 100,
+          "total_tokens": 1290
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

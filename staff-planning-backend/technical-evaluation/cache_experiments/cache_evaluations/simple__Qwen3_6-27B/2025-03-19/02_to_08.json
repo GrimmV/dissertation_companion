@@ -1,0 +1,83 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/02_to_08.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung hat neutrale Auswirkungen auf die kritischen Faktoren wie Priorität und Fahrtzeit, führt jedoch zu einem leichten Verlust an spezifischer Klientenerfahrung.",
+    "detail_level_1_assessment": "Da der Klient eine mittlere Priorität hat und keine hohen Prioritäten betroffen sind, ist die Versorgungssicherheit gewährleistet. Die negativen Effekte sind hier geringfügig.",
+    "detail_level_2_assessment": "Der Wechsel von Niklas Koch zu Anna Bauer bedeutet einen Austausch zwischen zwei neuen Mitarbeitern; da beide neu sind, ist der negative Effekt auf die Erfahrung zwar vorhanden, aber nicht kritisch.",
+    "änderungen": [
+      {
+        "ma": "Julian Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-19 -> nachher: 2025-03-19",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: ~45 Min (Schwarz-Schule) -> nachher: ~45 Min (Schwarz-Schule)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Niklas Koch (neu) -> nachher: Anna Bauer (neu)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Klient: vorher: Niklas Koch -> nachher: Anna Bauer",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Schule: vorher: Schwarz-Schule (2 Tage) -> nachher: Schwarz-Schule (2 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorität: vorher: mittel -> nachher: mittel",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2349,
+        "output_tokens": 216,
+        "total_tokens": 2565
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2470,
+        "output_tokens": 230,
+        "total_tokens": 2700
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1284,
+        "output_tokens": 150,
+        "total_tokens": 1434
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/02_to_08.json"
+}

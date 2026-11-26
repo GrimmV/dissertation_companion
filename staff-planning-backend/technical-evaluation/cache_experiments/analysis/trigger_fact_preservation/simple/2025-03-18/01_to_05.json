@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/01_to_05.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/01_to_05.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Planungslage durch den Verlust wertvoller Erfahrungswerte bei Finn Zimmermann, ohne dass dies durch andere Vorteile ausgeglichen wird.",
+    "detail_level_1_assessment": "Für den Klienten bedeutet der Wechsel von Lena Richter zu Anna Bauer einen kompletten Verlust der bisherigen Kontinuität und Beziehungspflege, was das Risiko für Missverständnisse erhöht.",
+    "detail_level_2_assessment": "Der spezifische Effekt auf die Zuordnung Finn Zimmermann ist negativ, da er sowohl seine langjährige Erfahrung mit dem Klienten (von 13 auf 0 Tage) als auch mit der Schule (von 13 auf 2 Tage) verliert."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "er sowohl seine langjährige Erfahrung mit dem Klienten (von 13 auf 0 Tage) als auch mit der Schule (von 13 auf 2 Tage) verliert",
+        "reason": "The explanation explicitly states that the staff member loses long-term experience with both the client and the school, citing specific drops in days (13 to 0 and 13 to 2), which directly confirms the substantial decrease in familiarity.",
+        "token_usage": {
+          "input_tokens": 1100,
+          "output_tokens": 151,
+          "total_tokens": 1251
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

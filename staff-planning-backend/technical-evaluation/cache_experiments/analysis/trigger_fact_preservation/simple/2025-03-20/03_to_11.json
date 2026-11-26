@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-20/03_to_11.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/03_to_11.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist abzulehnen, da sie zwei kritische Verletzungen der Planungsregeln für einen hochpriorisierten Klienten verursacht: eine mangelnde Abdeckung durch die Verfügbarkeit des Mitarbeiters und den Verlust der Erfahrung mit diesem spezifischen Klienten.",
+    "detail_level_1_assessment": "Für Lena Walter wird ein Klient mit hoher Priorität (Jonas König) gegen einen mit niedriger Priorität ausgetauscht. Dies führt dazu, dass das Zeitfenster des Klienten (bis 13:45 Uhr) das verfügbare Fenster der Mitarbeiterin (bis 12:30 Uhr) deutlich überschreitet, was zu einer ungedeckten Betreuungsdauer von über einer Stunde führt.",
+    "detail_level_2_assessment": "Zusätzlich zur zeitlichen Unabdeckbarkeit verliert Lena Walter ihre direkte Vorerfahrung mit dem hochpriorisierten Klienten Jonas König. Da die Kenntnis zwischen Mitarbeiter und Klient entscheidend ist, stellt dieser Wechsel sowohl logistisch als auch qualitativ eine deutliche Verschlechterung dar."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "verliert Lena Walter ihre direkte Vorerfahrung mit dem hochpriorisierten Klienten Jonas König",
+        "reason": "The explanation explicitly states that the employee loses their prior experience with the specific client, which directly corresponds to the fact that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1177,
+          "output_tokens": 113,
+          "total_tokens": 1290
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

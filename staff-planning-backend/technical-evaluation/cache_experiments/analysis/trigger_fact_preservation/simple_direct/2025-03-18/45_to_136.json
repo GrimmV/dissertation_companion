@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/45_to_136.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/45_to_136.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer kritischen Qualifikationslücke bei einem hochpriorisierten Klienten und schwächt die Zuordnung eines weiteren Hochrisiko-Klienten durch den Verlust von Erfahrungswissen.",
+    "detail_level_1_assessment": "Klient Max Bauer (Priorität: hoch) verliert seinen qualifizierten Betreuer Felix Mayer, der über die nötige Diabetes-Qualifikation verfügt; der neue Mitarbeiter Finn Zimmermann besitzt diese Qualifikation nicht. Zudem wird Ben Bauer (Priorität: hoch) nun von einem neuen Mitarbeiter ohne Vorerfahrung betreut.",
+    "detail_level_2_assessment": "Bei der neu hinzugefügten Zuordnung von Finn Zimmermann zu Max Bauer fehlt die essentielle 'diabetes'-Qualifikation, was ein direktes Sicherheitsrisiko für einen Klienten mit hoher Priorität darstellt."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Klient Max Bauer (Priorität: hoch) verliert seinen qualifizierten Betreuer Felix Mayer... der neue Mitarbeiter Finn Zimmermann besitzt diese Qualifikation nicht.",
+        "reason": "The explanation states that the high-priority client loses their qualified caregiver and is assigned to an unqualified one, implying they remain assigned but with reduced quality. The required fact specifies that the client becomes 'unassigned' or 'loses coverage'. Since the text describes a reassignment rather than a loss of assignment/coverage, it contradicts the specific condition of being unassigned.",
+        "token_usage": {
+          "input_tokens": 1137,
+          "output_tokens": 176,
+          "total_tokens": 1313
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/02_to_08.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Planung für einen hochpriorisierten Klienten durch längere Endzeit und fehlende Schulerfahrung, was gegen die Kernanforderungen verstößt.",
+    "detail_level_1_assessment": "Für Tom Werner (hohe Priorität) führt die Verlängerung der Tätigkeit bis 14:00 Uhr sowie der Verlust der Schulerfahrung zu einer signifikanten Verschlechterung der Servicequalität und Compliance.",
+    "detail_level_2_assessment": "Tom Werner verliert seine spezifische Erfahrung mit der Schule ('Keine' statt '1 Tage'), was das Risiko von Fehlern erhöht, während gleichzeitig sein Einsatzzeitraum verlängert wird.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 11:30 -> nachher: 14:00",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Max König",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-24 -> nachher: 2025-03-25",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit bei hohen Prioritäten: vorher: 3:00 -> nachher: 16:00; Durchschnittliche Fahrtzeit bei mittleren Prioritäten: vorher: None -> nachher: 12:00; Durchschnittliche Fahrtzeit bei niedrigen Prioritäten: vorher: 15:00 -> nachher: None",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Keine signifikante Änderung der Erfahrungswerte (vorher und nachher jeweils 0 mit Erfahrung, 1 ohne Erfahrung bei hohen/mittleren/niedrigen Prioritäten)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Keine signifikante Änderung der Erfahrungswerte (vorher und nachher jeweils gleiche Verteilung bei allen Prioritätsstufen)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Anzahl hochpriorisierter Klienten bleibt gleich (1 hinzugefügt, 1 entfernt); Anzahl mittelpriorisierter Klienten: vorher 0 -> nachher 1; Anzahl niedrigpriorisierter Klienten: vorher 1 -> nachher 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Bei hohen Prioritäten: voller Zeitraum bleibt gleich (1->1); Bei mittleren Prioritäten: durchschnittlich fehlende Tage: vorher 0 -> nachher -1 (verbessert)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Bei hohen Prioritäten: vorher 1 voller Zeitraum -> nachher 0 voller Zeitraum, aber 1 teilweiser Zeitraum (-0:30); Bei mittleren Prioritäten: vorher 0 -> nachher 1 voller Zeitraum; Bei niedrigen Prioritäten: vorher 1 voller Zeitraum -> nachher 0",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2249,
+        "output_tokens": 542,
+        "total_tokens": 2791
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1390,
+        "output_tokens": 251,
+        "total_tokens": 1641
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1593,
+        "output_tokens": 168,
+        "total_tokens": 1761
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/02_to_08.json"
+}

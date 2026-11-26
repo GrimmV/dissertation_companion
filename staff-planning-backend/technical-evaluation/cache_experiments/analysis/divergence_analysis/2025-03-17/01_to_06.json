@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-17/01_to_06.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/01_to_06.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', da sie den Rückgang der Erfahrungswerte (Klient/Schule) als starken negativen Effekt interpretiert. Das Silver Label ('eher akzeptieren') basiert darauf, dass keine kritischen Probleme (wie unversorgte Hochprioritäten oder extreme Fahrtzeiten >45 Min) vorliegen. Gemäß der Richtlinie ist Erfahrung zwar wichtig, aber sekundär gegenüber der Versorgungssicherheit und nur relevant, ob Mitarbeiter und Klient sich kennen. Die LLM überschätzt diesen Faktor im Vergleich zur Referenzlogik."
+  }
+}

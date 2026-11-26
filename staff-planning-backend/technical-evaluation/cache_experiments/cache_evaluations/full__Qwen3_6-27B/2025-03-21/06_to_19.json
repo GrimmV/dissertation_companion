@@ -1,0 +1,204 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 19,
+  "parent_index": 6,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_19.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Gesamteffizienz durch deutlich steigende Fahrtzeiten und eine reduzierte Mitarbeiterverfügbarkeit, wobei kritische Lücken bei der Klientenvertretung entstehen.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten besteht das Risiko unzureichender Versorgung, da Lena Kochs Vertretungsfrist sich verlängert und mehrere erfahrene Mitarbeiter ihre Zuordnungen verlieren.",
+    "detail_level_2_assessment": "Die Zuordnung von Emma Maier führt zu einer extrem langen Fahrtzeit von 58 Minuten und dem Verlust ihrer Schulerfahrung, was die Planung instabil macht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:54 -> nachher: 8:56",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 6 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine -> nachher: 12 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Noah Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 1 min -> nachher: 22 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 4 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 4 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Laura Meyer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 9 min -> nachher: 7 min",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 3 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine -> nachher: 3 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lena Koch",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-22 -> nachher: 2025-03-28",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 13:00",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 21 min -> nachher: 21 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 5 min -> nachher: 58 min",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 2 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:54 -> nachher: 13:00",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Huber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 2 min -> nachher: 53 min",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:35 -> nachher: 12:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:00 -> nachher: 12:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit: vorher: 13:50 -> nachher: 31:49, Maximalwert: vorher: 30:00 -> nachher: 58:00",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Anzahl ohne Erfahrung (hoch): vorher: 5 -> nachher: 5, Durchschnittliche Erfahrung (hoch): vorher: 4 -> nachher: 3",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Durchschnittlich fehlende Tage (hoch): vorher: -3.5 -> nachher: -5.5",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2235,
+        "output_tokens": 239,
+        "total_tokens": 2474
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1999,
+        "output_tokens": 1320,
+        "total_tokens": 3319
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2103,
+        "output_tokens": 158,
+        "total_tokens": 2261
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/06_to_19.json"
+}

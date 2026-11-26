@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-20/00_to_01.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_01.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Gesamteffizienz durch reduzierte Fahrtzeiten und erhöht die Erfahrungswerte bei wichtigen Zuordnungen, obwohl ein Mitarbeiter nun früher enden muss als der Klient.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist die Versorgung weiterhin gesichert; Lena Walter erhält eine positivere Zuordnung mit mehr Erfahrung und früherem Ende, was die Qualität steigert.",
+    "detail_level_2_assessment": "Lena Walters neue Zuordnung ist deutlich besser (mehr Erfahrung, früherer Abschluss), während Lina Walter zwar weniger Erfahrung hat, aber dafür auch früher endet, was das Risiko mindert."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "erhöht die Erfahrungswerte bei wichtigen Zuordnungen",
+        "reason": "The explanation explicitly states that experience values increase ('erhöht die Erfahrungswerte') for important assignments, which directly contradicts the required fact that client/school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1088,
+          "output_tokens": 113,
+          "total_tokens": 1201
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

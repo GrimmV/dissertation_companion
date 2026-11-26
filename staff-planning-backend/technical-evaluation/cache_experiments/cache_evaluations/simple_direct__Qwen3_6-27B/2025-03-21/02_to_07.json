@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/02_to_07.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung tauscht einen Klienten niedriger Priorität gegen einen mit mittlerer Priorität aus, was die Gesamtversorgung leicht verbessert. Da keine hochpriorisierten Klienten betroffen sind und der Mitarbeiter passende Erfahrungen mit dem neuen Klienten hat, ist dies vertretbar.",
+    "detail_level_1_assessment": "Es werden keine Klienten mit hoher Priorität neu zugeordnet oder entzogen; die Versorgungsqualität für diese Gruppe bleibt unverändert stabil.",
+    "detail_level_2_assessment": "Die neue Zuordnung zu Moritz Köhler (mittlere Priorität) ist besser als die alte zu Charlotte Zimmermann (niedrige Priorität), zudem kennt Tom Werner diesen Klienten bereits, was die Passgenauigkeit erhöht.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 2851,
+        "output_tokens": 181,
+        "total_tokens": 3032
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/02_to_07.json"
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/02_to_07.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten weiterhin bedient werden und keine hohen Prioritäten unversorgt bleiben. Es entstehen zwar neue Zuordnungen ohne direkte Vorerfahrung zwischen spezifischem Mitarbeiter und Klient, dies stellt jedoch kein kritisches Risiko dar.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Jonas König, David Schneider) sind in der neuen Planung weiterhin sicher durch erfahrene Mitarbeiter (Emma Maier, Lina Walter) abgedeckt, wobei die Qualifikation 'pflege' bei Jonas König berücksichtigt wird.",
+    "detail_level_2_assessment": "Lena Walter wechselt von einem Niedrig-Prioritäts-Klienten zu Sarah Herrmann; obwohl sie diese Klientin kennt, fehlt ihr Erfahrung an der Müller-Schule, was eine leichte Unsicherheit bringt, aber aufgrund der niedrigeren Priorität akzeptabel ist.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 5681,
+        "output_tokens": 209,
+        "total_tokens": 5890
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/02_to_07.json"
+}

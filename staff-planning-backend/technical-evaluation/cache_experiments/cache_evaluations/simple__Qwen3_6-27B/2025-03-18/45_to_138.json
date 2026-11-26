@@ -1,0 +1,94 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 138,
+  "parent_index": 45,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/45_to_138.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da die neutrale Auswirkung auf die Klienten-Priorität und die Erfahrung mit dem Klienten die leicht negative Tendenz bei der Schulerfahrung für Finn Zimmermann ausgleicht. Zudem verbessert sich die Situation für Felix Mayer signifikant.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten gibt es keine Verschlechterung, da weder die Priorisierung noch die bestehende Beziehung zum Klienten negativ beeinflusst wird. Die Fahrtzeiten bleiben neutral.",
+    "detail_level_2_assessment": "Während Finn Zimmermann seine Erfahrung an der Bauer-Schule verliert, gewinnt er an der Schwarz-Schule hinzu; gleichzeitig profitiert Felix Mayer stark von einer neuen Zuordnung zur Bauer-Schule, was das Gesamtbild stabilisiert.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Ben Bauer (0 Tage) -> nachher: Anna Bauer (0 Tage)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (4 Tage) -> nachher: Schwarz-Schule (2 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Max Bauer (0 Tage) -> nachher: Ben Bauer (0 Tage)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (44 Tage) -> nachher: Bauer-Schule (22 Tage)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher Ben Bauer (0 Tage) -> Anna Bauer (0 Tage), Felix Mayer: vorher Max Bauer (0 Tage) -> Ben Bauer (0 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher Bauer-Schule (4 Tage) -> Schwarz-Schule (19 Tage), Felix Mayer: vorher Schröder-Schule (0) (29 Tage) -> Bauer-Schule (22 Tage)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 251,
+        "total_tokens": 5029
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 321,
+        "total_tokens": 5220
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1383,
+        "output_tokens": 193,
+        "total_tokens": 1576
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/45_to_138.json"
+}

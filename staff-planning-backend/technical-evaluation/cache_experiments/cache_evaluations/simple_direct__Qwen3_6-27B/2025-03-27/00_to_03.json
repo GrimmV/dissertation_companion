@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 3,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/00_to_03.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten weiterhin bedient werden und keine kritischen Prioritätsverletzungen auftreten. Es ergeben sich jedoch leichte Verschlechterungen bei der Passgenauigkeit von Erfahrungswerten und Verfügbarkeiten.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung sicher gewährleistet; Tom Lehmann deckt Jonas Hoffmann ab, Lina Walter Laura Lehmann. Bei mittel-priorisierten Klienten kommt es zu einem Austausch ohne gravierende Nachteile für die Gesamtversorgungssicherheit.",
+    "detail_level_2_assessment": "Besonders auffällig ist die Zuordnung von Leon Herrmann zu Moritz Schneider: Er hat weder Erfahrung mit dem Klienten noch mit dessen Schule (Schmitt-Schule), während er vorher Sarah Herrmann betreute, wo er sowohl Klient- als auch Schulerfahrung besaß. Zudem endet seine Verfügbarkeit um 16:00 Uhr, was knapp über der Anwesenheit des Klienten liegt, aber weniger Puffer bietet als zuvor.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 7692,
+        "output_tokens": 240,
+        "total_tokens": 7932
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/00_to_03.json"
+}

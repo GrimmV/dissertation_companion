@@ -1,0 +1,229 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 19,
+  "parent_index": 6,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_19.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer kritischen Verschlechterung der Planungssicherheit, da mehrere hochpriorisierte Klienten nun von Mitarbeitern bedient werden, die weder Erfahrung mit dem Klienten noch mit der entsprechenden Schule haben.",
+    "detail_level_1_assessment": "Obwohl Tom Werner und Laura Meyer profitieren, leiden Noah Peters, Emma Maier und Lena Koch unter einem erheblichen Verlust an Kontinuität und Erfahrung bei der Betreuung ihrer zugewiesenen Personen.",
+    "detail_level_2_assessment": "Besonders problematisch ist die Zuweisung von Jonas Wagner an Noah Peters sowie von Lena Krüger an Emma Maier, da hier sowohl die kumulierte Erfahrung als auch das Vertrauensverhältnis komplett fehlen, was bei hoher Priorität ein hohes Risiko darstellt.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Luisa Zimmermann (bis 2025-03-24) -> nachher: Moritz Köhler (bis 2025-03-27)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Luisa Zimmermann in dieser spezifischen Zuordnungskontext (aber 3 Tage allgemein) -> nachher: Hat 6 Tage Erfahrung mit Moritz Köhler",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Braun-Schule (Wert 17) -> nachher: Lehmann-Schule (Wert 8)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Noah Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (bis 2025-03-26) -> nachher: Jonas Wagner (bis 2025-03-24)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (4 Tage Erfahrung) -> nachher: Bauer-Schule (Keine explizite Erfahrung gelistet, aber Schulwert 22 vs 1 für Schmid)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 4 Tage Erfahrung mit Nora Wolf -> nachher: Keine Erfahrung mit Jonas Wagner",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Laura Meyer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Krüger (bis 2025-03-29) -> nachher: Luisa Zimmermann (bis 2025-03-24)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine direkte Erfahrung mit Lena Krüger -> nachher: 3 Tage Erfahrung mit Luisa Zimmermann",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Walter-Schule (9 Tage Erfahrung) -> nachher: Braun-Schule (3 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lena Koch",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (bis 2025-03-22) -> nachher: Lena Braun (bis 2025-03-28)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit David Schneider -> nachher: Keine Erfahrung mit Lena Braun",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (21 Wert) -> nachher: Herrmann-Schule (21 Wert)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Wagner (bis 2025-03-24) -> nachher: Lena Krüger (bis 2025-03-29)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Jonas Wagner -> nachher: Keine Erfahrung mit Lena Krüger",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (2 Tage Erfahrung) -> nachher: Walter-Schule (Keine explizite Erfahrung gelisted, Schulwert 58)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Huber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Schmid (bis 2025-03-25) -> nachher: David Schneider (bis 2025-03-22)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Nora Schmid -> nachher: Keine Erfahrung mit David Schneider",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Neumann-Schule (Wert 2) -> nachher: Schmid-Schule (Wert 53)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Braun (bis 2025-03-28) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Lena Braun -> nachher: Keine Erfahrung mit Nora Wolf",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Herrmann-Schule (30 Wert) -> nachher: Schmid-Schule (30 Wert)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Tom Werner: vorher Klient Luisa Zimmermann (Priorität: hoch) -> nachher Klient Moritz Köhler (Priorität: mittel)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Noah Peters: vorher Klient Nora Wolf (Priorität: hoch) -> nachher Klient Jonas Wagner (Priorität: hoch)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Laura Meyer: vorher Klient Lena Krüger (Priorität: hoch) -> nachher Klient Luisa Zimmermann (Priorität: hoch)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Lena Koch: vorher Klient David Schneider (Priorität: hoch) -> nachher Klient Lena Braun (Priorität: hoch)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Emma Maier: vorher Klient Jonas Wagner (Priorität: hoch) -> nachher Klient Lena Krüger (Priorität: hoch)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Tom Huber: vorher Klient Nora Schmid (Priorität: mittel) -> nachher Klient David Schneider (Priorität: hoch)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Noah Meier: vorher Klient Lena Braun (Priorität: hoch) -> nachher Klient Nora Wolf (Priorität: hoch)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: vorher keine Erfahrung mit Moritz Köhler in dieser Konstellation (hatte Luisa Zimmermann) -> jetzt Moritz Köhler (hat 6 Tage Erfahrung mit ihm). Laura Meyer: hatte Luisa Zimmermann (3 Tage Erfahrung), behält sie. Noah Peters: hatte Nora Wolf (4 Tage Erfahrung), verliert diesen Klienten, bekommt Jonas Wagner (keine explizite Erfahrung gelistet, aber qualifikationsmatch pflege). Noah Meier: bekommt Nora Wolf (keine direkte Erfahrung gelisted, aber Noah Peters hatte sie). Wichtigster Punkt: Tom Werner wechselt von einem Hochprioritäts-Klienten zu einem Mittelprioritäts-Klienten.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 14452,
+        "output_tokens": 656,
+        "total_tokens": 15108
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 14573,
+        "output_tokens": 1659,
+        "total_tokens": 16232
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2798,
+        "output_tokens": 188,
+        "total_tokens": 2986
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/06_to_19.json"
+}

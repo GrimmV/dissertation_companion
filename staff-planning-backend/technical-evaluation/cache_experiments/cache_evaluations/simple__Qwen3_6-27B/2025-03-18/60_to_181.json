@@ -1,0 +1,94 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 181,
+  "parent_index": 60,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/60_to_181.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass Finn Zimmermann einen Klienten mit hoher Priorität zugunsten eines Klienten mit niedriger Priorität aufgibt, was gegen das primäre Ziel verstößt.",
+    "detail_level_1_assessment": "Obwohl Felix Mayer weiterhin einen hochpriorisierten Klienten betreut, wird die Versorgungssicherheit für Finn Zimmermanns ursprünglichen Hochprioritäts-Klienten Ben Bauer beeinträchtigt, da dieser nun von einem anderen Mitarbeiter übernommen wird, während Finn selbst degradiert wird.",
+    "detail_level_2_assessment": "Die Zuordnung von Finn Zimmermann zu Lena Richter (niedrige Priorität) statt Ben Bauer (hohe Priorität) ist kritisch, da dies bedeutet, dass ein anderer Mitarbeiter (Felix Mayer) nun für Ben Bauer zuständig ist, obwohl Finn bereits Erfahrung hatte; dies gefährdet die Kontinuität und Priorisierung.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (bis 2025-03-18) -> nachher: Lena Richter (bis 2025-03-18)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (4 Tage Erfahrung) -> nachher: Klein-Schule (13 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Ben Bauer -> nachher: 13 Tage Erfahrung mit Lena Richter",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (bis 2025-03-18) -> nachher: Ben Bauer (bis 2025-03-18)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (keine spezifische Erfahrung in Liste, aber Schulzuordnung existiert) -> nachher: Bauer-Schule (8 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Max Bauer -> nachher: Keine Erfahrung mit Ben Bauer",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorität Finn Zimmermann: vorher: hoch (Ben Bauer) -> nachher: niedrig (Lena Richter), Priorität Felix Mayer: vorher: hoch (Max Bauer) -> nachher: hoch (Ben Bauer)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann kennt Lena Richter (13 Tage), Felix Mayer hat keine explizite Erfahrungseintrag für Ben Bauer in der Liste, aber Ben Bauer war ursprünglich bei Finn.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 176,
+        "total_tokens": 4954
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 483,
+        "total_tokens": 5382
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1470,
+        "output_tokens": 212,
+        "total_tokens": 1682
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/60_to_181.json"
+}

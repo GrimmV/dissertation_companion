@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/02_to_07.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung gewährleistet weiterhin die Versorgung aller hochpriorisierten Klienten, wobei Tom Werner durch die Entlastung von Luisa Zimmermann Kapazitäten für Moritz Köhler schafft. Es entstehen keine kritischen Lücken, jedoch verliert Lena Klein ihre direkte Zuordnung zu einem Pflegefall zugunsten einer neuen Zuordnung.",
+    "detail_level_1_assessment": "Hochpriorisierte Klienten wie Nora Wolf, David Schneider und Luisa Zimmermann bleiben versorgt; die Umstellung betrifft primär mittel- bis niedrigpriorisierte Fälle oder tauscht Prioritäten aus ohne Versorgungsdefizite bei den Top-Klienten zu erzeugen.",
+    "detail_level_2_assessment": "Besonders relevant ist der Wechsel bei Ben Schulz: Er übernimmt nun Lena Krüger (hoch, pflege), was aufgrund seiner Pflege-Qualifikation gut passt, während er Johanna Richter (mittel) abgibt. Dies verbessert die Passgenauigkeit für einen Hochrisiko-Fall.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 14376,
+        "output_tokens": 230,
+        "total_tokens": 14606
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/02_to_07.json"
+}

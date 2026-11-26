@@ -1,0 +1,93 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/02_to_07.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Planungslage durch erhöhte Erfahrungswerte und effizientere Routen, ohne kritische Prioritäten zu verletzen.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität werden weiterhin adäquat bedient, da keine Verschlechterung bei deren Versorgung oder Verfügbarkeit feststellbar ist.",
+    "detail_level_2_assessment": "Tom Werner erhält eine Zuordnung mit positiver Erfahrungsgewinnung (von keiner auf 6 Tage beim Klienten), was die Qualität der Betreuung steigert.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 6 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 1 Tage -> nachher: 12 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 11:30 -> nachher: 8:56",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "durchschnitt: vorher: None -> nachher: 8:00 (hinzugefügt), entfernt: durchschnitt: 15:00",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "mit_erfahrung: hinzugefügt: 1, entfernt: 0; ohne_erfahrung: hinzugefügt: 0, entfernt: 1",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "mit_erfahrung: hinzugefügt: 1, entfernt: 0; ohne_erfahrung: hinzugefügt: 0, entfernt: 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "aufteilung: hinzugefügt: mittel: 1, entfernt: niedrig: 1",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "voller_zeitraum: hinzugefügt: 1, entfernt: 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "voller_zeitraum: hinzugefügt: 1, entfernt: 1",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2205,
+        "output_tokens": 399,
+        "total_tokens": 2604
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1277,
+        "output_tokens": 202,
+        "total_tokens": 1479
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1415,
+        "output_tokens": 139,
+        "total_tokens": 1554
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/02_to_07.json"
+}

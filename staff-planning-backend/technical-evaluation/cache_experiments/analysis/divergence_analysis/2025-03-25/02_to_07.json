@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-25/02_to_07.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/02_to_07.json",
+  "divergence": {
+    "primary_divergence_type": "unsupported_hallucinated_claim",
+    "secondary_divergence_type": "over_caution",
+    "explanation": "Die LLM behauptet fälschlicherweise, Tom Werner würde einen hochpriorisierten Klienten ohne Vorerfahrung übernehmen. Tatsächlich übernimmt Tom Werner Moritz Köhler (Priorität: mittel) und hat dort sogar 6 Tage Erfahrung hinzugewonnen. Der einzige hochpriorisierte Klient ist Nora Wolf, die von Mia Klein betreut wird (ebenfalls keine neue Erfahrung, aber auch vorher keine). Da diese zentrale Begründung auf falschen Daten beruht, ist der Score 'eher ablehnen' ungerechtfertigt negativ im Vergleich zum Silver Label 'eher akzeptieren', da keine kritischen Probleme vorliegen."
+  }
+}

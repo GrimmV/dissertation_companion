@@ -1,0 +1,84 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/00_to_02.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Versorgungssicherheit für den Klienten Finn Bauer, da dessen Vertretungsfrist verlängert wird, während Tom Werner zwar früher vertreten ist, aber seine spezifische Schulerfahrung verliert.",
+    "detail_level_1_assessment": "Für den hochpriorisierten Kontext ist kritisch, dass Finn Bauers Abwesenheitsdauer bis zur Vertretung von drei auf fünf Tage ansteigt, was ein höheres Risiko für Versorgungslücken bedeutet.",
+    "detail_level_2_assessment": "Tom Werner wechselt von einer Schule mit 12 Tagen Erfahrung zu einer neuen Schule ohne explizite Vorerfahrung, was trotz positiverer Vertretungsdaten eine negative Auswirkung auf die Kontinuität und Qualität der Betreuung hat.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-25",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (12 Tage) -> nachher: Köhler-Schule (1) (0 Tage explizit, aber neue Schule)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Finn Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-25 -> nachher: 2025-03-27",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (1) (0 Tage explizit) -> nachher: Lehmann-Schule (0 Tage explizit)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: vorher: Moritz Köhler (6 Tage) -> nachher: Max Lehmann (0 Tage), Finn Bauer: vorher: Max Lehmann (0 Tage) -> nachher: Moritz Köhler (0 Tage)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: vorher: Lehmann-Schule (12 Tage) -> nachher: Köhler-Schule (1) (16 Tage), Finn Bauer: vorher: Köhler-Schule (1) (4 Tage) -> nachher: Lehmann-Schule (14 Tage)",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4844,
+        "output_tokens": 210,
+        "total_tokens": 5054
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4965,
+        "output_tokens": 359,
+        "total_tokens": 5324
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1404,
+        "output_tokens": 185,
+        "total_tokens": 1589
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/00_to_02.json"
+}

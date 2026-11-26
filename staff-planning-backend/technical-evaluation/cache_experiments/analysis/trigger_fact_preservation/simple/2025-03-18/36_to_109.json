@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/36_to_109.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/36_to_109.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Versorgungssituation, da ein hochpriorisierter Klient (Ben Bauer) zugunsten eines niedrigpriorisierten Klienten (Lena Richter) ausgetauscht wird. Obwohl die Schulerfahrung für beide Mitarbeiter steigt, ist die Sicherstellung der Bedarfe hoher Priorität das entscheidende Kriterium.",
+    "detail_level_1_assessment": "Für Finn Zimmermann entsteht eine klare negative Auswirkung, indem er von einem Klienten mit hoher Priorität auf einen mit niedriger Priorität wechselt. Dies gefährdet die primäre Zielsetzung, Hochprioritätsklienten optimal zu betreuen, während Felix Mayer zwar bessere Schulerfahrung gewinnt, aber weiterhin einen Hochprioritätsklienten bedient.",
+    "detail_level_2_assessment": "Der Wechsel von Finn Zimmermann von Ben Bauer (hoch) zu Lena Richter (niedrig) stellt den kritischsten Punkt dar, da hier direkt gegen die Regel zur Vorrangigkeit hochpriorisierter Klienten verstoßen wird. Der Gewinn an Schulerfahrung (von 4 auf 13 Tage) kann diesen strategischen Nachteil in der Priorisierung nicht kompensieren."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "ein hochpriorisierter Klient (Ben Bauer) zugunsten eines niedrigpriorisierten Klienten (Lena Richter) ausgetauscht wird",
+        "reason": "The explanation explicitly states that a high-priority client (Ben Bauer) is exchanged for a lower-priority one, which implies the high-priority client loses their assigned coverage/assignment in this context.",
+        "token_usage": {
+          "input_tokens": 1209,
+          "output_tokens": 136,
+          "total_tokens": 1345
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

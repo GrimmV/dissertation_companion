@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/63_to_192.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/63_to_192.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Das Silver Label lautet 'ablehnen', da die Regel 'high_priority_client_unassigned' ausgelöst wurde (ein hochpriorisierter Klient ist nicht mehr zugewiesen). Die LLM bewertet dies jedoch nur mit 'eher ablehnen'. Dies zeigt eine Fehlbewertung der Priorität: Der Verlust der Versorgung eines Hochprioritäts-Klienten wird als weniger kritisch eingestuft als es die Richtlinie vorsieht ('Das allerwichtigste ist, dass Klienten mit hoher Priorität versorgt werden'). Die LLM relativiert das Problem durch positive Aspekte wie Schulerfahrung, obwohl die Richtlinie klarstellt, dass Hochpriorität absolut dominant ist."
+  }
+}

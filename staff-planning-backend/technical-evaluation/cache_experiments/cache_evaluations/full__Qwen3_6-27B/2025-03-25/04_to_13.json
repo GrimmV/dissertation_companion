@@ -1,0 +1,126 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 13,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_13.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einem signifikanten Verlust an Erfahrungswerten bei Klienten mit mittlerer und niedriger Priorität, was die Qualität der Betreuung mindert. Zwar verbessert sich die Verfügbarkeit für Finn Bauer leicht, doch dies kompensiert nicht den negativen Effekt auf das Gesamtsystem durch den fehlenden Erfahrungsbezug.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität gibt es keine direkten negativen Auswirkungen auf die Versorgungssicherheit oder Tagesplanungslänge, da diese Kriterien hier nicht betroffen sind. Allerdings verschlechtert sich die Situation für mittel- und niedrigpriorisierte Klienten deutlich, da bestehende Erfahrungszuordnungen entfernt werden.",
+    "detail_level_2_assessment": "Besonders kritisch ist der Fall von Tom Werner, der seine gesamte Klientenerfahrung verliert (von 6 Tagen auf Keine), sowie die allgemeine Statistiken zeigen, dass sowohl bei Klienten als auch Schulen die Anzahl der Mitarbeiter mit Vorerfahrung auf null sinkt.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 6 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 8 min -> nachher: 13 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Clara Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:00 -> nachher: 12:50",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Finn Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 4 min -> nachher: 14 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-25 -> nachher: 2025-03-27",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 3 min -> nachher: 1 min",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 4 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit hoch: vorher: 5:00 -> nachher: 1:00, Durchschnittliche Fahrtzeit mittel: vorher: 6:00 -> nachher: 9:30, Durchschnittliche Fahrtzeit niedrig: vorher: 3:00 -> nachher: 13:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Mittel Priorität - Erfahrung: vorher: 1 mit Erfahrung (Ø 6) + 1 ohne -> nachher: 2 ohne Erfahrung, Niedrig Priorität - Erfahrung: vorher: 1 mit Erfahrung (Ø 4) -> nachher: 1 ohne Erfahrung",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mittel Priorität - Erfahrung: vorher: 1 mit Erfahrung (Ø 12) + 1 ohne -> nachher: 2 ohne Erfahrung, Niedrig Priorität - Erfahrung: vorher: 1 mit Erfahrung (Ø 4) -> nachher: 1 ohne Erfahrung",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Mittel Priorität - Verfügbarkeit: vorher: 2 voller Zeitraum -> nachher: 1 voller Zeitraum, 1 teilweiser Zeitraum (Ø fehlend: -2)",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2270,
+        "output_tokens": 392,
+        "total_tokens": 2662
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1635,
+        "output_tokens": 559,
+        "total_tokens": 2194
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1684,
+        "output_tokens": 232,
+        "total_tokens": 1916
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/04_to_13.json"
+}

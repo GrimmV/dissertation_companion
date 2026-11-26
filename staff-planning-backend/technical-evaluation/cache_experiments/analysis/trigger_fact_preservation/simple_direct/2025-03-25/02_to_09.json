@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/02_to_09.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "high_priority_früher_goes_down"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/02_to_09.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten weiterhin bedient werden und keine kritischen Prioritätsverletzungen vorliegen. Es ergeben sich jedoch leichte Nachteile bei der Kontinuität für zwei Klienten mit mittlerer Priorität.",
+    "detail_level_1_assessment": "Der hoch priorisierte Klient Julian Hofmann wird nun von einem Mitarbeiter ohne Vorerfahrung betreut, was ein geringes Risiko darstellt, aber durch die fehlende Qualifikation des Klienten ausgeglichen wird. Die anderen Zuordnungen bleiben stabil oder verbessern sich marginal.",
+    "detail_level_2_assessment": "Die Zuordnung von Tom Werner zu Julian Hofmann ist der schwächste Punkt, da er weder Erfahrung mit dem Klienten noch mit der Wagner-Schule hat, während Clara Peters zwar Max Lehmann neu übernimmt, aber bereits Erfahrung mit ähnlichen Schulen hat."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_früher_goes_down",
+      "rule_name": "high_priority_früher_goes_down",
+      "severity": "caution",
+      "statement": "The timing or availability situation worsens for high-priority clients.",
+      "judgment": {
+        "fact_id": "high_priority_früher_goes_down",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Der hoch priorisierte Klient Julian Hofmann wird nun von einem Mitarbeiter ohne Vorerfahrung betreut, was ein geringes Risiko darstellt",
+        "reason": "The explanation explicitly states that a high-priority client (Julian Hofmann) is now assigned to an employee without prior experience, which constitutes a worsening of the situation/availability quality for that client.",
+        "token_usage": {
+          "input_tokens": 1141,
+          "output_tokens": 137,
+          "total_tokens": 1278
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

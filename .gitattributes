@@ -1,0 +1,5 @@
+# Keep the saved study files byte-identical across operating systems.
+* -text
+*.png binary
+*.pdf binary
+*.ttf binary

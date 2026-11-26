@@ -1,0 +1,73 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/02_to_08.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einem signifikanten Verlust an Kontinuität und Erfahrungswissen bei der Betreuung von Finn Zimmermann, was die Qualität der Versorgung negativ beeinflusst.",
+    "detail_level_1_assessment": "Für den Klienten mit hoher Priorität wird die etablierte Beziehung durch einen Wechsel des Betreuers unterbrochen, wobei das neue Teammitglied deutlich weniger Vorerfahrung hat.",
+    "detail_level_2_assessment": "Der Ersatz von Lena Richter (13 Tage Erfahrung) durch Niklas Koch (2 Tage Erfahrung) reduziert die fachliche Sicherheit und Anpassungsfähigkeit im Umgang mit dem spezifischen Bedarf des Klienten erheblich.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Lena Richter (13 Tage) -> nachher: Niklas Koch (2 Tage)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Klein-Schule (13 Tage) -> nachher: Schwarz-Schule (2 Tage)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Anna Bauer (bis 2025-03-18) -> nachher: Niklas Koch (bis 2025-03-18)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Klient: vorher: Anna Bauer (0 Tage) -> nachher: Niklas Koch (2 Tage)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Schule: vorher: Schwarz-Schule (19 min) -> nachher: Schwarz-Schule (19 min)",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2725,
+        "output_tokens": 143,
+        "total_tokens": 2868
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2846,
+        "output_tokens": 243,
+        "total_tokens": 3089
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1248,
+        "output_tokens": 162,
+        "total_tokens": 1410
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/02_to_08.json"
+}

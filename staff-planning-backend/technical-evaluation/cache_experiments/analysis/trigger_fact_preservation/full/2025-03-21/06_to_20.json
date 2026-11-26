@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/06_to_20.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_20.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Gesamteffizienz durch stark steigende Fahrtzeiten und erhöhte Überlastungsrisiken, obwohl positive Effekte bei der Erfahrungsgewinnung bestehen.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung zwar gewährleistet, da keine kritischen Lücken entstehen, aber die negativen Auswirkungen auf andere Ressourcen sind signifikant.",
+    "detail_level_2_assessment": "Besonders problematisch ist die Zuordnung von Emma Maier und Tom Huber, deren Fahrtzeiten drastisch auf 58 bzw. 53 Minuten ansteigen, was weit über dem kritischen Schwellenwert von 45 Minuten liegt."
+  },
+  "facts": [
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "deren Fahrtzeiten drastisch auf 58 bzw. 53 Minuten ansteigen",
+        "reason": "The explanation explicitly states that commute times for specific assignments increase to 58 and 53 minutes, which confirms the presence of commutes above the 50-minute threshold.",
+        "token_usage": {
+          "input_tokens": 1110,
+          "output_tokens": 121,
+          "total_tokens": 1231
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

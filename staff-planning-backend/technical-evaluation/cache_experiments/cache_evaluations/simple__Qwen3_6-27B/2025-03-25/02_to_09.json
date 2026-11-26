@@ -1,0 +1,131 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/02_to_09.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da alle hohen Prioritäten erfüllt werden und keine negativen Auswirkungen auf Erfahrungswerte oder Verfügbarkeit entstehen.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Julian Hofmann, Nora Wolf) werden weiterhin von verfügbaren Mitarbeitern bedient, wobei die Fristen eingehalten bleiben.",
+    "detail_level_2_assessment": "Da bei allen betroffenen Zuweisungen sowohl vorher als auch nachher keine spezifische Vorerfahrung vorliegt, gibt es keinen qualitativen Unterschied in der Passgenauigkeit der einzelnen Zuordnungen.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Max Lehmann -> nachher: Julian Hofmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Köhler-Schule (1) -> nachher: Wagner-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Clara Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Julian Hofmann -> nachher: Max Lehmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Wagner-Schule -> nachher: Köhler-Schule (1)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Nora Wolf -> nachher: Amelie Werner",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Schmid-Schule -> nachher: Schmid-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Mia Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Amelie Werner -> nachher: Nora Wolf",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Schmid-Schule -> nachher: Schmid-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Julian Hofmann (Priorität: hoch): vorher Clara Peters -> nachher Tom Werner; Zuweisung Nora Wolf (Priorität: hoch): vorher Marie Schröder -> nachher Mia Klein",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner mit Max Lehmann: vorher keine Erfahrung -> nachher keine Erfahrung (kein Change); Clara Peters mit Julian Hofmann: vorher keine Erfahrung -> nachher keine Erfahrung; Marie Schröder mit Amelie Werner: vorher keine Erfahrung -> nachher keine Erfahrung; Mia Klein mit Nora Wolf: vorher keine Erfahrung -> nachher keine Erfahrung. Keine signifikante Änderung der bestehenden Erfahrungen, da die neuen Zuweisungen ebenfalls keine spezifische Vorerfahrung aufweisen.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner bei Wagner-Schule: vorher 16 Tage -> nachher 16 Tage; Clara Peters bei Köhler-Schule (1): vorher 5 Tage -> nachher 5 Tage; Marie Schröder bei Schmid-Schule: vorher 24 Tage -> nachher 24 Tage; Mia Klein bei Schmid-Schule: vorher 2 Tage -> nachher 2 Tage.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Keine expliziten Fahrtdaten angegeben, aber basierend auf Schulzuordnungen keine offensichtlichen extremen Ausreißer erkennbar, die über 45 Min liegen würden.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Alle Mitarbeiter sind bis zum benötigten Datum verfügbar (Tom Werner bis 2025-03-27, andere bis 2025-03-25). Die Fristen der Klienten (nicht_vertreten_bis) werden eingehalten.",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 8633,
+        "output_tokens": 516,
+        "total_tokens": 9149
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 8754,
+        "output_tokens": 554,
+        "total_tokens": 9308
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1791,
+        "output_tokens": 147,
+        "total_tokens": 1938
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/02_to_09.json"
+}

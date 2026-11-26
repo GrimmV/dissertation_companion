@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 1,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_01.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung führt zu einer leichten Verschlechterung der Passgenauigkeit bei hochpriorisierten Klienten, da die Erfahrungswerte zwischen Mitarbeitern und Klienten sinken, bleibt aber insgesamt vertretbar.",
+    "detail_level_1_assessment": "Bei den hochpriorisierten Klienten David Schneider und Jonas König nimmt die direkte Erfahrung der zugewiesenen Mitarbeiter ab, was das Risiko für Reibungsverluste erhöht.",
+    "detail_level_2_assessment": "Insbesondere Emma Maier verliert ihre bestehende Erfahrung mit Jonas König (2 Tage) zugunsten von David Schneider; zwar hat sie auch hier Erfahrung, doch Lena Walter übernimmt nun Sarah Herrmann statt einem neuen Klienten, was positiv ist, aber den Verlust bei den Hoch-Prio-Klienten nicht vollständig kompensiert.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 5681,
+        "output_tokens": 192,
+        "total_tokens": 5873
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/00_to_01.json"
+}

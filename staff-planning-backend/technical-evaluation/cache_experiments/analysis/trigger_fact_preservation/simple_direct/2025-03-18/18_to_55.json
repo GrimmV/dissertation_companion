@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/18_to_55.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/18_to_55.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung stellt sicher, dass beide hochpriorisierten Klienten weiterhin bedient werden, wobei Felix Mayer aufgrund seiner Diabetes-Qualifikation für Ben Bauer besser geeignet ist als Finn Zimmermann. Da die neuen Zuordnungen jedoch keine signifikanten Nachteile in Bezug auf Erfahrung oder Logistik mit sich bringen und die Prioritäten gewahrt bleiben, ist die Abweichung von der KI-Empfehlung vertretbar.",
+    "detail_level_1_assessment": "Hochpriorisierte Klienten wie Ben Bauer und Max Bauer sind weiterhin abgedeckt; insbesondere wird Ben Bauer nun von einem qualifizierten Mitarbeiter (Felix Mayer) betreut, was ein kritischer Vorteil gegenüber der ursprünglichen Planung ist. Die niedrige Priorität von Lena Richter macht deren Umverteilung zu Finn Zimmermann weniger kritisch.",
+    "detail_level_2_assessment": "Die Zuordnung von Felix Mayer zu Ben Bauer ist optimal, da er die erforderliche Diabetes-Qualifikation besitzt und bereits Erfahrung an der Bauer-Schule hat, während Finn Zimmermann diese Qualifikation fehlt."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Die Änderung stellt sicher, dass beide hochpriorisierten Klienten weiterhin bedient werden",
+        "reason": "The explanation explicitly states that high-priority clients remain served/covered ('weiterhin bedient', 'weiterhin abgedeckt'), which directly contradicts the required fact that at least one high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1179,
+          "output_tokens": 128,
+          "total_tokens": 1307
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

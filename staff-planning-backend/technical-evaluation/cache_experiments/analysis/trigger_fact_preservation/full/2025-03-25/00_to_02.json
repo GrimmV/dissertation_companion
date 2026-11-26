@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/00_to_02.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/00_to_02.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einem Verlust an Erfahrungswerten bei der Klienten- und Schulzuordnung, was die Qualität der Betreuung mindert. Zwar verbessert sich die Verfügbarkeitssituation leicht, doch dies kompensiert den qualitativen Nachteil nicht vollständig.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten besteht das Risiko einer minderwertigen Betreuung, da Tom Werner nun ohne Vorerfahrung eingesetzt wird, obwohl er zuvor erfahrener war. Die Kürzung seines Tagesplans bleibt zwar innerhalb seiner Verfügbarkeit, bietet aber keinen Ausgleich für den fehlenden Bezug zum Klienten.",
+    "detail_level_2_assessment": "Die spezifische Zuordnung von Tom Werner ist kritisch betroffen, da sowohl seine Erfahrung mit dem Klienten als auch mit der Schule auf null sinkt, während Finn Bauer diese Vorteile erhält; dieser Wechsel verschlechtert die Kontinuität für den ursprünglichen Partner deutlich."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "sowohl seine Erfahrung mit dem Klienten als auch mit der Schule auf null sinkt",
+        "reason": "The explanation explicitly states that experience with both the client and the school drops to zero for a specific assignment (Tom Werner), which directly confirms the substantial decrease in familiarity required by the fact.",
+        "token_usage": {
+          "input_tokens": 1141,
+          "output_tokens": 120,
+          "total_tokens": 1261
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

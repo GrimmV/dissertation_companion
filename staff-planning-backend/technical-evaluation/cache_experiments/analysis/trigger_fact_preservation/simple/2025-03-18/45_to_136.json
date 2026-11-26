@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/45_to_136.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/45_to_136.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist problematisch, da Finn Zimmermann einen Klienten mit hoher Priorität (Ben Bauer) zugunsten eines Klienten mit niedriger Priorität verliert. Zwar gewinnt er an Erfahrungswerten, doch die Versorgung der hohen Priorität geht vor.",
+    "detail_level_1_assessment": "Für Mitarbeiter mit hoher Prioritätsverantwortung wie Finn Zimmermann verschlechtert sich die Situation deutlich, da er den hochpriorisierten Klienten Ben Bauer nicht mehr betreut. Felix Mayer bleibt neutral, da er weiterhin einen hochpriorisierten Klienten erhält.",
+    "detail_level_2_assessment": "Die Zuordnung von Finn Zimmermann zu Lena Richter statt Ben Bauer ist kritisch, weil hier ein Verlust an Klienten-Priorität gegen gewonnene Erfahrung abgewogen wird. Da die Priorität das wichtigste Kriterium ist, überwiegt der negative Effekt des Prioritätsverlusts."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Finn Zimmermann einen Klienten mit hoher Priorität (Ben Bauer) ... verliert",
+        "reason": "The explanation explicitly states that Finn Zimmermann loses a high-priority client (Ben Bauer), which directly confirms that a high-priority client becomes unassigned/loses coverage.",
+        "token_usage": {
+          "input_tokens": 1151,
+          "output_tokens": 119,
+          "total_tokens": 1270
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

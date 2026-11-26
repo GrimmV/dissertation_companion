@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-26/01_to_06.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/01_to_06.json",
+  "divergence": {
+    "primary_divergence_type": "abstraction_drift",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM-Bewertung leidet unter Abstraktionsdrift, da sie in der Zusammenfassung fälschlicherweise behauptet, die Situation für hochpriorisierte Klienten werde durch 'erhöhte Erfahrungswerte' verbessert. Tatsächlich hat der einzige hochpriorisierte Klient (Nora Wolf) weiterhin keine Erfahrung mit dem neuen Mitarbeiter (Emma Maier), während der mittelpriorisierte Klient Tom Mayer zwar mehr Erfahrung erhält, dies aber nicht den höchsten Prioritätsstatus betrifft. Zudem gewichtet das Modell diese falsche positive Erfahrung zu stark ('experience_over_weighting') und ignoriert dabei den signifikanten Verlust an Erfahrung bei den mittelpriorisierten Klienten (Tim Maier verliert alle Erfahrung), was laut Silver-Label-Regel 'experience_drop_substantial' zu einer Ablehnung führen sollte."
+  }
+}

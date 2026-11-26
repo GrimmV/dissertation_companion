@@ -1,0 +1,110 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 5,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/01_to_05.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da die Priorisierung der hochrangigen Klienten erhalten bleibt und keine kritischen Lücken entstehen. Der einzige signifikante Nachteil betrifft Lena Walter, deren Verfügbarkeit knapp unter der Anwesenheitszeit des neuen Klienten liegt.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten David Schneider und Jonas König ändert sich nichts an der Versorgungsqualität; sie werden weiterhin von geeigneten Mitarbeitern betreut. Die negativen Effekte bei Lina Walter (Wechsel zu einem mittelpriorisierten Klienten) sind weniger gewichtig als die hohe Priorität der anderen Fälle.",
+    "detail_level_2_assessment": "Lena Walter hat nun einen Zeitkonflikt, da sie um 12:30 Uhr verfügbar endet, der Klient David Schneider jedoch bis 13:45 Uhr anwesend ist. Da dies eine Verletzung der Verfügbarkeitsregel darstellt, ist dies ein negatives Signal, aber da es sich um eine einzelne Zuordnung handelt und andere Aspekte neutral bleiben, wird die Änderung eher akzeptiert.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sarah Herrmann (mittel) -> nachher: David Schneider (hoch)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Müller-Schule (10 Tage Erfahrung) -> nachher: Schmid-Schule (5 Tage Erfahrung)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (hoch) -> nachher: Jonas König (hoch)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: David Schneider (2 Tage) -> nachher: Jonas König (2 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas König (hoch) -> nachher: Amelie Werner (mittel)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Schmid-Schule (3 Tage Erfahrung) -> nachher: Schmid-Schule (gleiche Schule, aber längere Anwesenheit 8.5-14.0 vs 8.5-12.5)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorisierung: vorher David Schneider (hoch) von Emma Maier, Jonas König (hoch) von Lina Walter; nachher David Schneider (hoch) von Lena Walter, Jonas König (hoch) von Emma Maier",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Lena Walter->David Schneider: vorher 0 Tage -> nachher 0 Tage; Emma Maier->Jonas König: vorher 2 Tage -> nachher 2 Tage; Lina Walter->Amelie Werner: vorher 1 Tag -> nachher 1 Tag",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Lena Walter->Schmid-Schule: vorher 5 Tage -> nachher 5 Tage; Emma Maier->Schmid-Schule: vorher 11 Tage -> nachher 11 Tage; Lina Walter->Schmid-Schule: vorher 3 Tage -> nachher 3 Tage",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Lena Walter (verfügbar bis 12.5 Uhr) betreut jetzt David Schneider (Anwesenheit bis 13.75 Uhr). Vorher hat Lena Walter Sarah Herrmann (bis 11.75 Uhr) betreut.",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5579,
+        "output_tokens": 389,
+        "total_tokens": 5968
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 5700,
+        "output_tokens": 478,
+        "total_tokens": 6178
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1639,
+        "output_tokens": 251,
+        "total_tokens": 1890
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/01_to_05.json"
+}

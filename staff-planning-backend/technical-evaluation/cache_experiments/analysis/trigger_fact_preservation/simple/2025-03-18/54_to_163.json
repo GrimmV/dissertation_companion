@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/54_to_163.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/54_to_163.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer kritischen Verschlechterung bei der Versorgung hochpriorisierter Klienten, da Finn Zimmermann von einem hohen auf einen niedrigen Prioritätsklienten wechselt. Zwar verbessert sich die Schulerfahrung für beide Mitarbeiter positiv, dies kann den Verlust an Prioritätsabdeckung jedoch nicht kompensieren.",
+    "detail_level_1_assessment": "Bei den hochpriorisierten Klienten entsteht ein Defizit: Finn Zimmermann wird von Ben Bauer (hoch) zu Lena Richter (niedrig) gewechselt, während Felix Mayer zwar weiterhin einen hohen Prioritätsklienten (Ben Bauer) übernimmt, aber die ursprüngliche Abdeckung durch zwei Mitarbeiter für hohe Prioritäten gestört ist.",
+    "detail_level_2_assessment": "Die Zuordnung von Finn Zimmermann verschlechtert sich signifikant in Bezug auf das wichtigste Kriterium (Klient-Priorität), obwohl seine Schulerfahrung zunimmt; da die Kennenlernen-Komponente neutral bleibt und die Priorität sinkt, überwiegt der negative Effekt."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Die Änderung führt zu einer kritischen Verschlechterung bei der Versorgung hochpriorisierter Klienten",
+        "reason": "The explanation explicitly states that the change leads to a critical deterioration in the care/coverage of high-priority clients, which aligns with the fact that high-priority clients become unassigned or lose coverage.",
+        "token_usage": {
+          "input_tokens": 1182,
+          "output_tokens": 126,
+          "total_tokens": 1308
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/60_to_181.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/60_to_181.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass Finn Zimmermann einen Klienten mit hoher Priorität zugunsten eines Klienten mit niedriger Priorität aufgibt, was gegen das primäre Ziel verstößt.",
+    "detail_level_1_assessment": "Obwohl Felix Mayer weiterhin einen hochpriorisierten Klienten betreut, wird die Versorgungssicherheit für Finn Zimmermanns ursprünglichen Hochprioritäts-Klienten Ben Bauer beeinträchtigt, da dieser nun von einem anderen Mitarbeiter übernommen wird, während Finn selbst degradiert wird.",
+    "detail_level_2_assessment": "Die Zuordnung von Finn Zimmermann zu Lena Richter (niedrige Priorität) statt Ben Bauer (hohe Priorität) ist kritisch, da dies bedeutet, dass ein anderer Mitarbeiter (Felix Mayer) nun für Ben Bauer zuständig ist, obwohl Finn bereits Erfahrung hatte; dies gefährdet die Kontinuität und Priorisierung."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "wird die Versorgungssicherheit für Finn Zimmermanns ursprünglichen Hochprioritäts-Klienten Ben Bauer beeinträchtigt, da dieser nun von einem anderen Mitarbeiter übernommen wird",
+        "reason": "The explanation states that the high-priority client (Ben Bauer) is taken over by another employee ('von einem anderen Mitarbeiter übernommen'), which implies he remains assigned. This contradicts the required fact that the client becomes unassigned or loses coverage entirely.",
+        "token_usage": {
+          "input_tokens": 1150,
+          "output_tokens": 150,
+          "total_tokens": 1300
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

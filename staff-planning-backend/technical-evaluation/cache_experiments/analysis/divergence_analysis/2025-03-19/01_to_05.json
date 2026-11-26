@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-19/01_to_05.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/01_to_05.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung als 'eher ablehnen', weil sie den Verlust der Erfahrung mit Klient und Schule (von 1 Tag auf 0) überbewertet. Die Referenzrichtlinie besagt jedoch, dass Erfahrung zwar wichtig ist, aber vor allem zählt, ob sich Mitarbeiter und Klient kennen (hier ja, da es derselbe Mitarbeiter ist), und dass keine kritischen Probleme (wie fehlende Versorgung hochprioritärer Klienten oder extreme Fahrtzeiten > 45 Min) vorliegen. Da keine Ablehnungskriterien erfüllt sind, wäre 'eher akzeptieren' korrekt."
+  }
+}

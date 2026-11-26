@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 11,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_11.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung stellt einen neutralen Tausch zwischen zwei Klienten mittlerer bzw. niedriger Priorität dar, ohne dass hochpriorisierte Fälle betroffen sind oder kritische Ressourcenengpässe entstehen.",
+    "detail_level_1_assessment": "Da keine Klienten mit hoher Priorität durch diese Anpassung direkt beeinträchtigt werden und die Verfügbarkeit der Mitarbeiter sowie die Schulzuordnungen stabil bleiben, gibt es keine negativen Auswirkungen auf die Kernziele der Planung.",
+    "detail_level_2_assessment": "Der Austausch betrifft Niklas Mayer (von Anton Peters zu Hannah Schmidt) und Jonas Weber (von Hannah Schmidt zu Anton Peters); beide neuen Zuordnungen sind aufgrund fehlender spezifischer Vorerfahrung mit den jeweiligen Klienten leicht suboptimal im Vergleich zur Erfahrungstiefe von Jonas Weber bei Anton Peters, aber da die Prioritäten niedrig/mittel sind und die Schulen identisch bleiben, ist dies vertretbar.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4087,
+        "output_tokens": 216,
+        "total_tokens": 4303
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/03_to_11.json"
+}

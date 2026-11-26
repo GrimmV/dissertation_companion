@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-17/01_to_05.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/01_to_05.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Das Silver Label 'eher akzeptieren' wird korrekt gesetzt, da keine kritischen Regeln (wie hohe Priorität oder extreme Fahrtzeiten) ausgelöst werden. Die LLM bewertet jedoch 'eher ablehnen', indem sie den Verlust der Klientenerfahrung bei einem Niedrigprioritäts-Klienten überbewertet ('experience_over_weighting'). Zudem interpretiert die LLM die Zeitkonflikte falsch und schätzt das Risiko zu negativ ein ('over_caution'), obwohl die Referenzrichtlinie Erfahrung nur als sekundären Faktor betrachtet und keine anderen negativen Trigger vorliegen."
+  }
+}

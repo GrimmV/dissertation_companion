@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-28/00_to_01.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "ablehnen",
+  "ordinal_deviation": 2,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/00_to_01.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung als 'ablehnen', da sie den Verlust der Erfahrung mit Klient und Schule für hochpriorisierte Fälle als kritisch ansieht. Die Referenzrichtlinie definiert jedoch, dass Erfahrung zwar wichtig ist, aber vor allem zählt, ob sich Mitarbeiter und Klient kennen (binär), und dass keine kritischen Probleme (wie fehlende Versorgung oder extreme Fahrtzeiten) vorliegen. Da alle Kriterien für 'eher akzeptieren' erfüllt sind (keine kritischen Ausfälle, Fahrtzeiten < 45 Min), stellt die Überbewertung des Erfahrungsverlusts gegenüber der binären Bekanntschaft eine Fehlklassifikation dar."
+  }
+}

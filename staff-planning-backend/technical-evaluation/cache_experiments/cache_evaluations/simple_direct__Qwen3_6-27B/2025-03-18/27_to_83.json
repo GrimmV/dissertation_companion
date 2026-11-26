@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 83,
+  "parent_index": 27,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/27_to_83.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass ein hochpriorisierter Klient mit spezifischem Qualifikationsbedarf (Diabetes) einem Mitarbeiter ohne diese Qualifikation zugewiesen wird, was ein kritisches Risiko darstellt.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität werden zwar weiterhin bedient, aber die fachliche Eignung für einen dieser Fälle ist nicht gegeben. Finn Zimmermann übernimmt Ben Bauer, obwohl er keine Diabetes-Qualifikation besitzt.",
+    "detail_level_2_assessment": "Finn Zimmermann hat keine Erfahrung oder Qualifikation für Diabetes-Patienten, während Ben Bauer explizit diese Anforderung hat; dies stellt eine signifikante Verschlechterung der Versorgungsqualität und Sicherheit dar.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 175,
+        "total_tokens": 5055
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/27_to_83.json"
+}

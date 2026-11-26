@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 15,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_15.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da der hochpriorisierte Klient Julian Hofmann weiterhin bedient wird und die negativen Effekte auf Finn Bauer durch den Verlust von Erfahrungswerten ausgeglichen werden können.",
+    "detail_level_1_assessment": "Für den hochpriorisierten Klienten bleibt die Versorgung gesichert, wobei Tom Werner seine spezifische Schulerfahrung verliert, was jedoch nicht kritisch ist. Die Hauptbelastung liegt bei Finn Bauer, dessen Planungshorizont sich verlängert und der neue Erfahrungen sammeln muss.",
+    "detail_level_2_assessment": "Finn Bauer erhält eine Zuweisung ohne vorherige Erfahrung mit dem Klienten Moritz Köhler und einer neuen Schule, was zu einem negativ bewerteten Effekt führt; dies ist der stärkste negative Einzelfaktor, aber kein kritisches Scheitern.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-25",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (12 Tage) -> nachher: Wagner-Schule (0 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Clara Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-25 -> nachher: 2025-03-25",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Wagner-Schule (0 Tage) -> nachher: Köhler-Schule (1) (0 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Finn Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-25 -> nachher: 2025-03-27",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (1) (0 Tage) -> nachher: Lehmann-Schule (0 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Julian Hofmann (Priorität: hoch) an Tom Werner; Zuweisung Moritz Köhler (Priorität: mittel) an Finn Bauer",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner hat vorher Erfahrung mit Moritz Köhler (6 Tage), jetzt keine direkte Verbindung zu Julian Hofmann. Clara Peters behält ihre Zuweisung zu Max Lehmann (neue Kombination). Finn Bauer bekommt Moritz Köhler (keine vorherige Erfahrung in den Daten explizit genannt, aber neue Kombination)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner geht von Lehmann-Schule (12 Tage Erfahrung) zur Wagner-Schule (16 Tage Erfahrung in Schulprofil, aber kein Eintrag in 'schule_erfahrung' für Wagner-Schule im spezifischen Objekt, nur im allgemeinen Profil? Nein, im removed Teil hatte er Lehmann-Schule in 'schule_erfahrung'. Im added Teil ist die Zielgruppe Wagner-Schule. Sein allgemeines Profil zeigt Werte für Schulen, aber 'schule_erfahrung' listet nur Lehmann-Schule auf. Also verliert er die spezifische Schulerfahrung für diesen Einsatz. Clara Peters wechselt von Braun-Schule (1 Tag Erfahrung) zu Köhler-Schule (1). Finn Bauer wechselt von Huber-Schule (1 Tag) zu Lehmann-Schule.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 6858,
+        "output_tokens": 397,
+        "total_tokens": 7255
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 6979,
+        "output_tokens": 376,
+        "total_tokens": 7355
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1683,
+        "output_tokens": 200,
+        "total_tokens": 1883
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/04_to_15.json"
+}

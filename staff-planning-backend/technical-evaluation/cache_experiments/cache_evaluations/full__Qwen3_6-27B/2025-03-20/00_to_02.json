@@ -1,0 +1,109 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_02.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da die Versorgung des hochprioritären Klienten durch Lina Walter sich verbessert und keine kritischen negativen Auswirkungen entstehen.",
+    "detail_level_1_assessment": "Für Lena Walter (hoch) verschlechtert sich die Zuordnung von David Schneider zu Emily König negativ, was jedoch tolerierbar ist, solange andere Kriterien stabil bleiben. Für Lina Walter (mittel/hoch) verbessert sich die Zuordnung zu David Schneider positiv.",
+    "detail_level_2_assessment": "Der Wechsel bei Lena Walter führt dazu, dass ein hochprioritärer Klient nun von einer Mitarbeiterin mit niedriger Prioritätszuordnung betreut wird, was suboptimal ist, aber nicht kritisch, da kein direkter Konflikt oder Erfahrungsmangel entsteht.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (hoch) -> nachher: Emily König (niedrig)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (mittel) -> nachher: David Schneider (hoch)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 2 min -> nachher: 2 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 3 Tage -> nachher: 3 Tage",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit: vorher: 3:30 -> nachher: 3:30 (hoch: +2 Min, mittel: -2 Min, niedrig: +5 Min)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Anzahl ohne Erfahrung bei hoch-prioritären Klienten: vorher: 1 -> nachher: 1; Anzahl mit Erfahrung bei mittel-prioritären Klienten: vorher: 1 -> nachher: 0",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mitarbeiter mit Schul-Erfahrung für hoch-prioritäre Klienten: vorher: 0 -> nachher: 1; Durchschnittliche Erfahrung bei hoch-prioritären Klienten: vorher: 0 -> nachher: 3",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Keine Änderung in der Verteilung der Prioritäten (hoch: 1->1, mittel: 1->0+0, niedrig: 0->1)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Vollzeitverfügbarkeit bleibt gleich (1->1), keine signifikante Änderung",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Hoch-prioritärer Fall: Mitarbeiter geht jetzt voller Zeitraum statt teilweise früher (-1:15); Niedrig-prioritärer Fall: Neuer Eintrag 'teilweise früher' hinzugefügt",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2254,
+        "output_tokens": 477,
+        "total_tokens": 2731
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1392,
+        "output_tokens": 335,
+        "total_tokens": 1727
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1587,
+        "output_tokens": 184,
+        "total_tokens": 1771
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/00_to_02.json"
+}

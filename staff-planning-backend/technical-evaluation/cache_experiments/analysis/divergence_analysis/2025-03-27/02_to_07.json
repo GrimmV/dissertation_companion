@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-27/02_to_07.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/02_to_07.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Die LLM bewertet die Änderung als 'eher akzeptieren', obwohl das Silver Label aufgrund eines substanziellen Erfahrungsverlusts ('experience_drop_substantial') 'eher ablehnen' vorsieht. Die LLM argumentiert fälschlicherweise, dass keine hohen Prioritätsklienten betroffen seien, ignoriert dabei jedoch, dass Emma Maier nun einen hochpriorisierten Klienten (Jonas Hoffmann) betreut, mit dem sie keinerlei Erfahrung hat (von 3 auf 0 Tage bei einem anderen Klienten, aber hier ist der Kontext wichtig: Emma Maier wechselt von Hannah Schmidt (niedrig) zu Jonas Hoffmann (hoch)). Wichtiger noch: Die LLM gewichtet den Verlust der Erfahrung bei Emma Maier (bei ihrem neuen Klienten Jonas Hoffmann hat sie 0 Erfahrung, vorher hatte sie bei Hannah Schmidt 3 Tage, aber das ist ein Wechsel). Schauen wir uns die Daten genau an: Emma Maier war bei Hannah Schmidt (niedrig, 3 Tage Erf.). Jetzt ist sie bei Jonas Hoffmann (hoch, 0 Tage Erf.). Das ist ein massiver Erfahrungsverlust bei einem Hochprioritäts-Klienten. Die LLM sagt in `detail_level_1`: 'keine neuen Zuordnungen ohne Erfahrung ... bei hohen Prioritäten'. Das ist falsch. Emma Maier hat bei Jonas Hoffmann (hoch) 0 Erfahrung. Die LLM scheint die Erfahrung von Emma Köhler (die bei David Schwarz bleibt/wechselt? Nein, Emma Köhler war bei Jonas Hoffmann, jetzt bei David Schwarz) zu verwechseln oder die Priorität der neuen Zuordnung von Emma Maier zu unterschätzen. Tatsächlich ist der Hauptgrund für 'eher ablehnen' laut Silver Label Regel `experience_drop_substantial`. Die LLM erkennt zwar den negativen Effekt bei Emma Maier (`effect: negativ`), stuft ihn aber als kompensierbar ein und übersieht die Schwere des Fehlens von Erfahrung bei einem *Hochprioritäts*-Klienten, was nach Richtlinie kritisch/negativ ist. Sie überschätzt die Kompensation durch andere Faktoren."
+  }
+}

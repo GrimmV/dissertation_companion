@@ -1,0 +1,84 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 3,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/00_to_03.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einem deutlichen Verlust an Kontinuität und Erfahrung bei Tom Werner, während der Gewinn für Niklas Weber marginal ist. Da die Erfahrung mit dem Klienten primär darauf basiert, ob sich diese kennen, ist der Wechsel von einer etablierten Beziehung (Moritz Köhler) zu keiner Beziehung (Niklas Hartmann) kritisch.",
+    "detail_level_1_assessment": "Für den hochpriorisierten Bereich bedeutet der Verlust der bekannten Betreuungsperson Moritz Köhler durch Tom Werner einen signifikanten Nachteil in der Beziehungsqualität, da die neue Zuordnung zu Niklas Hartmann ohne Vorerfahrung erfolgt.",
+    "detail_level_2_assessment": "Tom Werner verliert seine 6-tägige gemeinsame Geschichte mit Moritz Köhler zugunsten einer komplett neuen Zuordnung zu Niklas Hartmann, was das Vertrauen und die Effizienz im Vergleich zur vorherigen stabilen Konstellation stark reduziert.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Moritz Köhler (6 Tage) -> nachher: Niklas Hartmann (0 Tage)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (12 Tage) -> nachher: Köhler-Schule (0) (0 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Niklas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Niklas Hartmann (0 Tage) -> nachher: Moritz Köhler (1 Tag)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (0) (0 Tage? implizit neu/niedrig basierend auf Schul-ID) -> nachher: Lehmann-Schule (1 Tag)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: Moritz Köhler (vorher: 6 Tage) -> Niklas Hartmann (nachher: 0 Tage), Niklas Weber: Niklas Hartmann (vorher: 0 Tage) -> Moritz Köhler (nachher: 1 Tag)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: Lehmann-Schule (vorher: 12 Tage) -> Köhler-Schule (0) (nachher: 22 Tage), Niklas Weber: Köhler-Schule (0) (vorher: 15 Tage) -> Lehmann-Schule (nachher: 4 Tage)",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4416,
+        "output_tokens": 226,
+        "total_tokens": 4642
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4537,
+        "output_tokens": 351,
+        "total_tokens": 4888
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1412,
+        "output_tokens": 226,
+        "total_tokens": 1638
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/00_to_03.json"
+}

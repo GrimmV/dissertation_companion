@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 101,
+  "parent_index": 33,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/33_to_101.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer kritischen Qualifikationslücke bei einem hochpriorisierten Klienten und verschlechtert die Passgenauigkeit bei einem weiteren, obwohl ein anderer Hochprioritäts-Klient nun besser bedient wird.",
+    "detail_level_1_assessment": "Klient Max Bauer (Priorität: hoch) verliert seinen qualifizierten Mitarbeiter Felix Mayer (Qualifikation: diabetes), da dieser nun Ben Bauer betreut. Da keine der alternativen Zuordnungen für Max Bauer die Diabetes-Qualifikation aufweist, besteht ein Risiko für die Versorgungssicherheit dieses wichtigen Klienten.",
+    "detail_level_2_assessment": "Besonders problematisch ist die neue Zuordnung von Finn Zimmermann zu Niklas Koch: Im Gegensatz zur ursprünglichen Planung hat Finn Zimmermann zwar Erfahrung mit dem Klienten, aber keinerlei spezifische Schul-Erfahrung an der Schwarz-Schule (im Vergleich zur Klein-Schule mit 13 Tagen Erfahrung). Dies stellt einen deutlichen Rückschritt in der Kontextkenntnis dar.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 238,
+        "total_tokens": 5118
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/33_to_101.json"
+}

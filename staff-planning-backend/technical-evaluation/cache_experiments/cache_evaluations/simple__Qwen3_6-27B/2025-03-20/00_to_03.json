@@ -1,0 +1,126 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 3,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_03.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einem kritischen Zeitkonflikt für Lena Walter, da ihre Verfügbarkeit nun genau mit der Anwesenheit des Klienten endet, was Pufferzeiten eliminiert und das Risiko erhöht.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten entsteht ein negatives Szenario: Lena Walter muss für Jonas König arbeiten, obwohl sie keine Vorerfahrung hat und zeitlich keinen Sicherheitspuffer mehr besitzt (Verfügbarkeit = Anwesenheit).",
+    "detail_level_2_assessment": "Die Zuweisung von Lena Walter an Jonas König ist problematisch, weil die Bedingung 'Mitarbeiter muss früher gehen' jetzt erfüllt ist (bzw. kritisch knapp), während gleichzeitig die fehlende Erfahrung mit dem neuen Klienten die Qualität gefährdet.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Jonas König -> nachher: Neue Zuweisung zu Jonas König",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Fahrt zur Schmid-Schule (5 min) -> nachher: Fahrt zur Schmid-Schule (5 min)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Ben Schulz",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Johanna Richter -> nachher: Neue Zuweisung zu Johanna Richter",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Meier-Schule (4 Tage) -> nachher: Meier-Schule (4 Tage, bleibt gleich)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Leon Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tag Erfahrung mit Johanna Richter -> nachher: Keine Erfahrung mehr mit Johanna Richter (wechselte zu Ben Schulz), neue Zuweisung zu Anton Klein",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Meier-Schule (9 Tage) -> nachher: Meier-Schule (9 Tage, bleibt gleich)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage Erfahrung mit Jonas König -> nachher: Keine Erfahrung mehr mit Jonas König (wechselte zu Lena Walter), neue Zuweisung zu David Schneider (bereits 2 Tage Erfahrung vorhanden)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (11 Tage) -> nachher: Schmid-Schule (11 Tage, bleibt gleich)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Lena Walter -> Jonas König: vorher: 0 Tage -> nachher: 0 Tage; Emma Maier -> David Schneider: vorher: 2 Tage -> nachher: 2 Tage",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Lena Walter -> Schmid-Schule: vorher: 5 Tage -> nachher: 5 Tage; Ben Schulz -> Meier-Schule: vorher: 1 Tag -> nachher: 1 Tag; Leon Hoffmann -> Meier-Schule: vorher: 1 Tag -> nachher: 1 Tag; Emma Maier -> Schmid-Schule: vorher: 11 Tage -> nachher: 11 Tage",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Jonas König (hoch): Lena Walter statt Emma Maier; David Schneider (hoch): Emma Maier statt Lena Walter",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Lena Walter (verfügbar bis 12.5) für Jonas König (Anwesenheit bis 12.5): vorher nein -> nachher ja (gleich); Emma Maier (verfügbar bis 23.98) für David Schneider (Anwesenheit bis 13.75): vorher nein -> nachher nein",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 8013,
+        "output_tokens": 399,
+        "total_tokens": 8412
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 8134,
+        "output_tokens": 669,
+        "total_tokens": 8803
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1802,
+        "output_tokens": 186,
+        "total_tokens": 1988
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/00_to_03.json"
+}

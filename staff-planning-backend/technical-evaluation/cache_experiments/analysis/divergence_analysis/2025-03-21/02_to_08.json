@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-21/02_to_08.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/02_to_08.json",
+  "divergence": {
+    "primary_divergence_type": "over_caution",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label 'eher akzeptieren' lautet, da keine kritischen Regeln ausgelöst wurden. Die LLM überschätzt die negative Auswirkung des Verlusts der Schulerfahrung für Tom Werner (von 1 Tag auf 0), obwohl die Richtlinie besagt, dass vor allem die Bekanntschaft zwischen Mitarbeiter und Klient zählt (hier bleibt es bei 'Keine Erfahrung'). Zudem ignoriert die LLM, dass die neue Fahrtzeit von 16 Minuten weit unter dem kritischen Schwellenwert von 45 Minuten liegt und somit irrelevant ist."
+  }
+}

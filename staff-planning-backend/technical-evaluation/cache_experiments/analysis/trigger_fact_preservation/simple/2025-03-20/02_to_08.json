@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-20/02_to_08.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/02_to_08.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist problematisch, weil ein hochpriorisierter Klient (David Schneider) von einer erfahrenen Mitarbeiterin (Lina Walter) zu einer weniger passenden Lösung gewechselt wird, obwohl die Prioritätszuweisung für Lena Walter verbessert wird.",
+    "detail_level_1_assessment": "Während Lena Walter nun einen hochpriorisierten Klienten betreut, verliert Lina Walter ihre Zuweisung an diesen wichtigen Klienten zugunsten eines mittelpriorisierten, was die Gesamtbilanz negativ beeinflusst.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist der Verlust der Erfahrung und Kontinuität bei David Schneider durch den Wechsel von Lina Walter, da dies direkt die Qualität der Versorgung dieses prioritären Klienten mindert."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Verlust der Erfahrung und Kontinuität bei David Schneider durch den Wechsel von Lina Walter",
+        "reason": "The explanation explicitly states that there is a loss of experience and continuity ('Verlust der Erfahrung') for a specific client due to the staff change, which directly corresponds to the fact that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1116,
+          "output_tokens": 125,
+          "total_tokens": 1241
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

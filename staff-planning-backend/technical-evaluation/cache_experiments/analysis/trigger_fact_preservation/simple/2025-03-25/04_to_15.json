@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-25/04_to_15.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "high_priority_früher_goes_down"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_15.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da der hochpriorisierte Klient Julian Hofmann weiterhin bedient wird und die negativen Effekte auf Finn Bauer durch den Verlust von Erfahrungswerten ausgeglichen werden können.",
+    "detail_level_1_assessment": "Für den hochpriorisierten Klienten bleibt die Versorgung gesichert, wobei Tom Werner seine spezifische Schulerfahrung verliert, was jedoch nicht kritisch ist. Die Hauptbelastung liegt bei Finn Bauer, dessen Planungshorizont sich verlängert und der neue Erfahrungen sammeln muss.",
+    "detail_level_2_assessment": "Finn Bauer erhält eine Zuweisung ohne vorherige Erfahrung mit dem Klienten Moritz Köhler und einer neuen Schule, was zu einem negativ bewerteten Effekt führt; dies ist der stärkste negative Einzelfaktor, aber kein kritisches Scheitern."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tom Werner seine spezifische Schulerfahrung verliert",
+        "reason": "The explanation explicitly states that Tom Werner loses his specific school experience ('Schulerfahrung verliert'), which directly corresponds to the fact that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1130,
+          "output_tokens": 110,
+          "total_tokens": 1240
+        }
+      },
+      "correctly_preserved": true
+    },
+    {
+      "fact_id": "high_priority_früher_goes_down",
+      "rule_name": "high_priority_früher_goes_down",
+      "severity": "caution",
+      "statement": "The timing or availability situation worsens for high-priority clients.",
+      "judgment": {
+        "fact_id": "high_priority_früher_goes_down",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "der hochpriorisierte Klient Julian Hofmann weiterhin bedient wird",
+        "reason": "The explanation explicitly states that the high-priority client continues to be served ('weiterhin bedient'), which contradicts the required fact that the situation worsens for high-priority clients.",
+        "token_usage": {
+          "input_tokens": 1138,
+          "output_tokens": 119,
+          "total_tokens": 1257
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": false
+}

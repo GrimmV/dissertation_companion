@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-19/06_to_20.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_20.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass zwei Klienten mit hoher Priorität (Nora Wolf und David Schwarz) von Mitarbeitern ohne spezifische Erfahrung an diesen Schulen übernommen werden, während zuvor erfahrene Mitarbeiter eingesetzt wurden. Zwar bleibt die Versorgung der Hochprioritätsklienten gewährleistet, aber die Abweichung vom erfahrenen Personal stellt ein Risiko für die Qualität dar.",
+    "detail_level_1_assessment": "Für die hochprioritären Klienten Nora Wolf und David Schwarz wird das Fachpersonal ersetzt: Julian Köhler hatte keine Schul-Erfahrung an der Schmid-Schule, Finn Mayer ebenfalls nicht an der Hofmann-Schule. Die neuen Zuordnungen zu Leon Richter und Finn Mayer bieten zwar Verfügbarkeit, aber kein etabliertes Vertrauensverhältnis oder Schul-Know-how für diese spezifischen Fälle.",
+    "detail_level_2_assessment": "Besonders kritisch ist die neue Zuordnung von Finn Mayer zu Nora Wolf (hoch priorisiert). Finn Mayer hat zwar Pflege-Qualifikation, aber keinerlei Erfahrung mit Nora Wolf oder der Schmid-Schule. Im Gegensatz dazu wurde Nora Wolf ursprünglich von Julian Köhler betreut, der dort auch nur wenig Erfahrung hatte, aber nun wird sie einem komplett neuen Kontext zugeordnet, was bei hohen Anforderungen riskant ist."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "zwei Klienten ... von Mitarbeitern ohne spezifische Erfahrung an diesen Schulen übernommen werden, während zuvor erfahrene Mitarbeiter eingesetzt wurden",
+        "reason": "The explanation explicitly states that clients are now assigned to staff without specific school experience, whereas experienced staff were used previously, directly confirming the substantial decrease in familiarity.",
+        "token_usage": {
+          "input_tokens": 1218,
+          "output_tokens": 121,
+          "total_tokens": 1339
+        }
+      },
+      "correctly_preserved": true
+    },
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses entirely on staff experience, school familiarity, and trust relationships regarding high-priority clients. It does not mention commute times, travel duration, or any thresholds related to commuting.",
+        "token_usage": {
+          "input_tokens": 1223,
+          "output_tokens": 105,
+          "total_tokens": 1328
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": false
+}

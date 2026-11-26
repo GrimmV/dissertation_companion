@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/45_to_136.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/45_to_136.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "critical_omission",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' verlangt. Die LLM erkennt zwar den Rückgang der bedienten Hochprioritätsklienten von zwei auf eins, stuft dies jedoch nicht als kritisches Versagen ein, sondern relativiert es durch positive Aspekte wie verbesserte Erfahrungswerte ('Der Gewinn an Erfahrung ... kann den Verlust ... nicht kompensieren'). Dies stellt einen Optimismus dar, da laut Richtlinie die Nichtversorgung eines Hochprioritätsklienten (Max Bauer ist nachher unzugeteilt) ein absolutes Ausschlusskriterium für jede positivere Bewertung ist."
+  }
+}

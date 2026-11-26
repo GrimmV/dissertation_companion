@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.svelte-kit/
+build/
+.ipynb_checkpoints/
+
+# Local runs. The packaged case inputs live outside these directories.
+generated/
+fresh-plan-*/
+fresh-run-*/
+fresh-model-*/
+misinformation-study-analysis/*-executed.ipynb
+misinformation-study-analysis/decision-times*
+misinformation-study-analysis/questionnaire-results*
+
+# The notebooks read the two analysis inputs distributed with this repository.
+/misinformation-study-analysis/data/study-events.json

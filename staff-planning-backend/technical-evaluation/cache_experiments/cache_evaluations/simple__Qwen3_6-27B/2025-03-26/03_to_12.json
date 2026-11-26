@@ -1,0 +1,209 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 12,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_12.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Gesamtsituation, da drei Mitarbeiter neue Klienten ohne jegliche Vorerfahrung betreuen müssen, was das Risiko für Störungen erhöht.",
+    "detail_level_1_assessment": "Obwohl Tim Maier und Emma Maier positive Anpassungen erfahren, überwiegen die negativen Auswirkungen bei Tom Werner, Samuel Meier und Lena Klein, deren Planungslage durch fehlende Klientenerfahrung oder verlängerte Vertretungszeiten verschlechtert wird.",
+    "detail_level_2_assessment": "Besonders kritisch ist die Situation bei Samuel Meier, der von einem bekannten Klienten (David Schneider) auf einen unbekannten Klienten (Nora Wolf) wechselt, wodurch wertvolle Kontinuität verloren geht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-26 -> nachher: 2025-03-26",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Luisa Zimmermann -> nachher: Neue Zuweisung zu Luisa Zimmermann",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Köhler-Schule (0) -> nachher: Braun-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Ben Schulz",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-29 -> nachher: 2025-03-27",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Johanna Richter -> nachher: Neue Zuweisung zu Johanna Richter",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Walter-Schule -> nachher: Meier-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Samuel Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-26 -> nachher: 2025-03-26",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Erfahrung mit David Schneider (2 Tage) -> nachher: Keine Erfahrung mit Nora Wolf",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (gleiche Schule) -> nachher: Schmid-Schule (gleiche Schule)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tim Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-26",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Niklas Hartmann -> nachher: Erfahrung mit Niklas Hartmann (4 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Lehmann-Schule -> nachher: Köhler-Schule (0)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lena Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-26 -> nachher: 2025-03-29",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Lena Krüger -> nachher: Keine Erfahrung mit Lena Krüger",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Braun-Schule -> nachher: Walter-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Leon Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-27",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Moritz Köhler -> nachher: Keine Erfahrung mit Moritz Köhler",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Meier-Schule -> nachher: Lehmann-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-26 -> nachher: 2025-03-26",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit David Schneider -> nachher: Erfahrung mit David Schneider (2 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (11 Tage) -> nachher: Schmid-Schule (11 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: Moritz Köhler (6 Tage) -> Luisa Zimmermann (0 Tage), Ben Schulz: Lena Krüger (0 Tage) -> Johanna Richter (1 Tag), Samuel Meier: David Schneider (2 Tage) -> Nora Wolf (0 Tage), Tim Maier: Moritz Köhler (4 Tage) -> Niklas Hartmann (4 Tage), Lena Klein: Luisa Zimmermann (0 Tage) -> Lena Krüger (0 Tage), Leon Hoffmann: Johanna Richter (1 Tag) -> Moritz Köhler (0 Tage), Emma Maier: Nora Wolf (0 Tage) -> David Schneider (2 Tage)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: Lehmann-Schule (12 Tage) -> Braun-Schule (17 Tage), Ben Schulz: Walter-Schule (15 Tage) -> Meier-Schule (4 Tage), Samuel Meier: Schmid-Schule (9 Tage) -> Schmid-Schule (9 Tage), Tim Maier: Lehmann-Schule (19 Tage) -> Köhler-Schule (0) (6 Tage), Lena Klein: Braun-Schule (1 Tag) -> Walter-Schule (11 Tage), Leon Hoffmann: Meier-Schule (9 Tage) -> Lehmann-Schule (19 Tage), Emma Maier: Schmid-Schule (18 Tage) -> Schmid-Schule (18 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Tim Maier: Moritz Köhler endet um 9.88, Mitarbeiter verfügbar bis 23.98 (OK) -> Niklas Hartmann endet um 13.0, Mitarbeiter verfügbar bis 23.98 (OK). Keine Konflikte entstanden.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 14313,
+        "output_tokens": 526,
+        "total_tokens": 14839
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 14434,
+        "output_tokens": 1505,
+        "total_tokens": 15939
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2563,
+        "output_tokens": 184,
+        "total_tokens": 2747
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/03_to_12.json"
+}

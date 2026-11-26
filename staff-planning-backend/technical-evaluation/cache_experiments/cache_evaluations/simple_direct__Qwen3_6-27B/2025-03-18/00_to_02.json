@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/00_to_02.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten mit hoher Priorität weiterhin bedient werden und die Qualifikationsanforderungen erfüllt bleiben. Es ergeben sich keine kritischen Probleme in der Versorgungssicherheit.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Jonas König, Jonas Fischer) sind sowohl vor als auch nach der Änderung zugewiesen. Die Umstellung betrifft primär mittelprioritäre Zuordnungen oder tauscht Hoch-Prioritäts-Klienten untereinander aus, ohne Lücken zu schaffen.",
+    "detail_level_2_assessment": "Besonders bei Emma Köhler wird eine hochprioritäre Zuordnung (Jonas Fischer) durch eine andere hochprioritäre Zuordnung (Jonas König) ersetzt; da sie bereits Erfahrung mit Jonas König hat, ist dies sogar vorteilhaft. Finn Zimmermann wechselt von Niklas Koch zu Anna Bauer (beide mittel), was neutral bleibt.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 5894,
+        "output_tokens": 224,
+        "total_tokens": 6118
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/00_to_02.json"
+}

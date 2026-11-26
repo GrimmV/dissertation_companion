@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/54_to_165.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/54_to_165.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist problematisch, da ein Klient mit hoher Priorität (Ben Bauer) durch einen Mitarbeiter mit geringerer Schulerfahrung bedient wird, während gleichzeitig ein anderer Hochprioritäts-Klient (Max Bauer) seinen erfahrenen Betreuer verliert. Zwar verbessert sich die Situation für Felix Mayer, aber der Verlust an Kontinuität und spezifischer Erfahrung bei Finn Zimmermann sowie der Umstieg auf einen mittelprioritären Klienten machen die Gesamtbilanz negativ.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten verschlechtert sich die Versorgungslage: Ben Bauer wechselt zu einem Mitarbeiter (Finn), der weniger Erfahrung an seiner bisherigen Schule hat, und Max Bauer verliert seine bestehende Zuordnung. Dies gefährdet die Qualität der Betreuung trotz stabiler Prioritätsabdeckung.",
+    "detail_level_2_assessment": "Besonders kritisch ist die Zuordnung von Finn Zimmermann zu Anna Bauer (mittel) statt Ben Bauer (hoch). Finn verlässt die Bauer-Schule, wo er 4 Tage Erfahrung hatte, und geht zur Schwarz-Schule. Obwohl er dort mehr allgemeine Erfahrung hat, wird die direkte Verbindung zum hohen Bedarf unterbrochen, ohne dass dies durch eine bessere Passung kompensiert wird."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Max Bauer verliert seine bestehende Zuordnung",
+        "reason": "The explanation explicitly states that Max Bauer, identified as a high-priority client ('Hochprioritäts-Klient'), loses his existing assignment ('verliert seine bestehende Zuordnung'). This directly confirms that at least one high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1227,
+          "output_tokens": 128,
+          "total_tokens": 1355
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

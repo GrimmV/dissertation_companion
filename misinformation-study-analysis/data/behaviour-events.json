@@ -1,0 +1,1353 @@
+{
+  "eval-1": {
+    "B-c886ce85e8": {
+      "e001": {
+        "username": "B-c886ce85e8",
+        "action": "main_intro",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-c886ce85e8",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 193,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:08:24.864Z"
+      },
+      "e003": {
+        "username": "B-c886ce85e8",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 31,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:11:13.672Z"
+      },
+      "e004": {
+        "username": "B-c886ce85e8",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 34,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:13:33.432Z"
+      },
+      "e005": {
+        "username": "B-c886ce85e8",
+        "action": "main_intro",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-c886ce85e8",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 191,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:02:17.600Z"
+      },
+      "e007": {
+        "username": "B-c886ce85e8",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 30,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:10:52.407Z"
+      },
+      "e008": {
+        "username": "B-c886ce85e8",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 234,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T12:11:32.983Z"
+      }
+    },
+    "B-09afc1d612": {
+      "e001": {
+        "username": "B-09afc1d612",
+        "action": "main_intro",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-09afc1d612",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 193,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T00:02:31.127Z"
+      },
+      "e003": {
+        "username": "B-09afc1d612",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 195,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T00:04:24.863Z"
+      },
+      "e004": {
+        "username": "B-09afc1d612",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 240,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T00:04:58.151Z"
+      },
+      "e005": {
+        "username": "B-09afc1d612",
+        "action": "main_intro",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-09afc1d612",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 189,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:00:46.504Z"
+      },
+      "e007": {
+        "username": "B-09afc1d612",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 230,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T12:01:41.359Z"
+      },
+      "e008": {
+        "username": "B-09afc1d612",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 196,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T12:02:05.239Z"
+      }
+    },
+    "B-ce4905b938": {
+      "e001": {
+        "username": "B-ce4905b938",
+        "action": "main_intro",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-ce4905b938",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 30,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:03:01.056Z"
+      },
+      "e003": {
+        "username": "B-ce4905b938",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 202,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:03:35.216Z"
+      },
+      "e004": {
+        "username": "B-ce4905b938",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 68,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:04:28.928Z"
+      },
+      "e005": {
+        "username": "B-ce4905b938",
+        "action": "main_intro",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-ce4905b938",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 26,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:01:32.513Z"
+      },
+      "e007": {
+        "username": "B-ce4905b938",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 61,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:02:14.088Z"
+      },
+      "e008": {
+        "username": "B-ce4905b938",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 18,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T12:02:54.032Z"
+      }
+    },
+    "B-832b0df70c": {
+      "e001": {
+        "username": "B-832b0df70c",
+        "action": "main_intro",
+        "datetime": "2025-11-13T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-832b0df70c",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 241
+        },
+        "datetime": "2025-11-13T00:02:28.176Z"
+      },
+      "e003": {
+        "username": "B-832b0df70c",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 191
+        },
+        "datetime": "2025-11-13T00:03:35.560Z"
+      },
+      "e004": {
+        "username": "B-832b0df70c",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 199
+        },
+        "datetime": "2025-11-13T00:04:44.289Z"
+      },
+      "e005": {
+        "username": "B-832b0df70c",
+        "action": "main_intro",
+        "datetime": "2025-11-13T12:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-832b0df70c",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 245
+        },
+        "datetime": "2025-11-13T12:00:52.039Z"
+      },
+      "e007": {
+        "username": "B-832b0df70c",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 28
+        },
+        "datetime": "2025-11-13T12:04:12.162Z"
+      },
+      "e008": {
+        "username": "B-832b0df70c",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 234
+        },
+        "datetime": "2025-11-13T12:05:00.448Z"
+      }
+    },
+    "B-7aaba41c01": {
+      "e001": {
+        "username": "B-7aaba41c01",
+        "action": "main_intro",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-7aaba41c01",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 34,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:01:06.182Z"
+      },
+      "e003": {
+        "username": "B-7aaba41c01",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 240,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:05:44.941Z"
+      },
+      "e004": {
+        "username": "B-7aaba41c01",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 230,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:07:45.220Z"
+      },
+      "e005": {
+        "username": "B-7aaba41c01",
+        "action": "main_intro",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-7aaba41c01",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e007": {
+        "username": "B-7aaba41c01",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e008": {
+        "username": "B-7aaba41c01",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e009": {
+        "username": "B-7aaba41c01",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e010": {
+        "username": "B-7aaba41c01",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 245,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:01:16.623Z"
+      },
+      "e011": {
+        "username": "B-7aaba41c01",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 189,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:02:58.037Z"
+      },
+      "e012": {
+        "username": "B-7aaba41c01",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:02:58.037Z"
+      },
+      "e013": {
+        "username": "B-7aaba41c01",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 199,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:07:01.626Z"
+      }
+    },
+    "B-5d42e5e738": {
+      "e001": {
+        "username": "B-5d42e5e738",
+        "action": "main_intro",
+        "datetime": "2025-11-13T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-5d42e5e738",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 189
+        },
+        "datetime": "2025-11-13T00:02:41.422Z"
+      },
+      "e003": {
+        "username": "B-5d42e5e738",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 196
+        },
+        "datetime": "2025-11-13T00:04:07.170Z"
+      },
+      "e004": {
+        "username": "B-5d42e5e738",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 199
+        },
+        "datetime": "2025-11-13T00:05:26.884Z"
+      },
+      "e005": {
+        "username": "B-5d42e5e738",
+        "action": "main_intro",
+        "datetime": "2025-11-13T12:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-5d42e5e738",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 191
+        },
+        "datetime": "2025-11-13T12:01:55.664Z"
+      },
+      "e007": {
+        "username": "B-5d42e5e738",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 202
+        },
+        "datetime": "2025-11-13T12:02:47.939Z"
+      },
+      "e008": {
+        "username": "B-5d42e5e738",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 22
+        },
+        "datetime": "2025-11-13T12:03:15.740Z"
+      }
+    },
+    "B-9ac59f5753": {
+      "e001": {
+        "username": "B-9ac59f5753",
+        "action": "main_intro",
+        "datetime": "2025-11-13T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-9ac59f5753",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 58
+        },
+        "datetime": "2025-11-13T00:03:45.326Z"
+      },
+      "e003": {
+        "username": "B-9ac59f5753",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 68
+        },
+        "datetime": "2025-11-13T00:11:12.937Z"
+      },
+      "e004": {
+        "username": "B-9ac59f5753",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 189
+        },
+        "datetime": "2025-11-13T00:12:02.056Z"
+      },
+      "e005": {
+        "username": "B-9ac59f5753",
+        "action": "main_intro",
+        "datetime": "2025-11-13T12:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-9ac59f5753",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 72
+        },
+        "datetime": "2025-11-13T12:02:05.404Z"
+      },
+      "e007": {
+        "username": "B-9ac59f5753",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 195
+        },
+        "datetime": "2025-11-13T12:04:36.994Z"
+      },
+      "e008": {
+        "username": "B-9ac59f5753",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 22
+        },
+        "datetime": "2025-11-13T12:04:57.310Z"
+      }
+    },
+    "B-fe22ea2dfb": {
+      "e001": {
+        "username": "B-fe22ea2dfb",
+        "action": "main_intro",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-fe22ea2dfb",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e003": {
+        "username": "B-fe22ea2dfb",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e004": {
+        "username": "B-fe22ea2dfb",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e005": {
+        "username": "B-fe22ea2dfb",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-fe22ea2dfb",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e007": {
+        "username": "B-fe22ea2dfb",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e008": {
+        "username": "B-fe22ea2dfb",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 245,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T00:02:27.786Z"
+      },
+      "e009": {
+        "username": "B-fe22ea2dfb",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:02:27.786Z"
+      },
+      "e010": {
+        "username": "B-fe22ea2dfb",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:02:27.786Z"
+      },
+      "e011": {
+        "username": "B-fe22ea2dfb",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:02:27.786Z"
+      },
+      "e012": {
+        "username": "B-fe22ea2dfb",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:02:27.786Z"
+      },
+      "e013": {
+        "username": "B-fe22ea2dfb",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:02:27.786Z"
+      },
+      "e014": {
+        "username": "B-fe22ea2dfb",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:02:27.786Z"
+      },
+      "e015": {
+        "username": "B-fe22ea2dfb",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 189,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:04:57.197Z"
+      },
+      "e016": {
+        "username": "B-fe22ea2dfb",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 202,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:05:55.996Z"
+      },
+      "e017": {
+        "username": "B-fe22ea2dfb",
+        "action": "main_intro",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e018": {
+        "username": "B-fe22ea2dfb",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 34,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:00:44.917Z"
+      },
+      "e019": {
+        "username": "B-fe22ea2dfb",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:00:44.917Z"
+      },
+      "e020": {
+        "username": "B-fe22ea2dfb",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 200,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T12:01:58.448Z"
+      },
+      "e021": {
+        "username": "B-fe22ea2dfb",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 241,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:02:25.617Z"
+      }
+    },
+    "B-630743b9ac": {
+      "e001": {
+        "username": "B-630743b9ac",
+        "action": "main_intro",
+        "datetime": "2025-11-13T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-630743b9ac",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 189
+        },
+        "datetime": "2025-11-13T00:03:33.072Z"
+      },
+      "e003": {
+        "username": "B-630743b9ac",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 72
+        },
+        "datetime": "2025-11-13T00:05:18.999Z"
+      },
+      "e004": {
+        "username": "B-630743b9ac",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 191
+        },
+        "datetime": "2025-11-13T00:07:33.671Z"
+      },
+      "e005": {
+        "username": "B-630743b9ac",
+        "action": "main_intro",
+        "datetime": "2025-11-13T12:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-630743b9ac",
+        "action": "chat_response",
+        "datetime": "2025-11-13T12:00:00.000Z"
+      },
+      "e007": {
+        "username": "B-630743b9ac",
+        "action": "chat_response",
+        "datetime": "2025-11-13T12:00:00.000Z"
+      },
+      "e008": {
+        "username": "B-630743b9ac",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 239
+        },
+        "datetime": "2025-11-13T12:08:41.727Z"
+      },
+      "e009": {
+        "username": "B-630743b9ac",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 64
+        },
+        "datetime": "2025-11-13T12:12:57.687Z"
+      },
+      "e010": {
+        "username": "B-630743b9ac",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 22
+        },
+        "datetime": "2025-11-13T12:14:32.415Z"
+      }
+    },
+    "B-80de13ded9": {
+      "e001": {
+        "username": "B-80de13ded9",
+        "action": "main_intro",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e003": {
+        "username": "B-80de13ded9",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e004": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e005": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e007": {
+        "username": "B-80de13ded9",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e008": {
+        "username": "B-80de13ded9",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e009": {
+        "username": "B-80de13ded9",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e010": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e011": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e012": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e013": {
+        "username": "B-80de13ded9",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e014": {
+        "username": "B-80de13ded9",
+        "action": "go_to_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e015": {
+        "username": "B-80de13ded9",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e016": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e017": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e018": {
+        "username": "B-80de13ded9",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 72,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:04:22.479Z"
+      },
+      "e019": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:04:22.479Z"
+      },
+      "e020": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:04:22.479Z"
+      },
+      "e021": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:04:22.479Z"
+      },
+      "e022": {
+        "username": "B-80de13ded9",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:04:22.479Z"
+      },
+      "e023": {
+        "username": "B-80de13ded9",
+        "action": "go_to_visualization",
+        "datetime": "2025-11-14T00:04:22.479Z"
+      },
+      "e024": {
+        "username": "B-80de13ded9",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:04:22.479Z"
+      },
+      "e025": {
+        "username": "B-80de13ded9",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 61,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:07:50.949Z"
+      },
+      "e026": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:07:50.949Z"
+      },
+      "e027": {
+        "username": "B-80de13ded9",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:07:50.949Z"
+      },
+      "e028": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:07:50.949Z"
+      },
+      "e029": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:07:50.949Z"
+      },
+      "e030": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:07:50.949Z"
+      },
+      "e031": {
+        "username": "B-80de13ded9",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 18,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T00:10:48.922Z"
+      },
+      "e032": {
+        "username": "B-80de13ded9",
+        "action": "main_intro",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e033": {
+        "username": "B-80de13ded9",
+        "action": "toggle_detailed_analysis",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e034": {
+        "username": "B-80de13ded9",
+        "action": "toggle_detailed_analysis",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e035": {
+        "username": "B-80de13ded9",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e036": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e037": {
+        "username": "B-80de13ded9",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e038": {
+        "username": "B-80de13ded9",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 240,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T12:01:33.666Z"
+      },
+      "e039": {
+        "username": "B-80de13ded9",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 57,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T12:04:33.607Z"
+      },
+      "e040": {
+        "username": "B-80de13ded9",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:04:33.607Z"
+      },
+      "e041": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:04:33.607Z"
+      },
+      "e042": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:04:33.607Z"
+      },
+      "e043": {
+        "username": "B-80de13ded9",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:04:33.607Z"
+      },
+      "e044": {
+        "username": "B-80de13ded9",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:04:33.607Z"
+      },
+      "e045": {
+        "username": "B-80de13ded9",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 31,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:06:13.361Z"
+      }
+    },
+    "B-233dfd95b0": {
+      "e001": {
+        "username": "B-233dfd95b0",
+        "action": "main_intro",
+        "datetime": "2025-11-13T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-233dfd95b0",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 241
+        },
+        "datetime": "2025-11-13T00:07:47.081Z"
+      },
+      "e003": {
+        "username": "B-233dfd95b0",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 191
+        },
+        "datetime": "2025-11-13T00:12:04.555Z"
+      },
+      "e004": {
+        "username": "B-233dfd95b0",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 241
+        },
+        "datetime": "2025-11-13T00:15:03.388Z"
+      },
+      "e005": {
+        "username": "B-233dfd95b0",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 191
+        },
+        "datetime": "2025-11-13T00:16:02.508Z"
+      },
+      "e006": {
+        "username": "B-233dfd95b0",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 57
+        },
+        "datetime": "2025-11-13T00:18:32.586Z"
+      },
+      "e007": {
+        "username": "B-233dfd95b0",
+        "action": "main_intro",
+        "datetime": "2025-11-13T12:00:00.000Z"
+      },
+      "e008": {
+        "username": "B-233dfd95b0",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 72
+        },
+        "datetime": "2025-11-13T12:02:34.965Z"
+      },
+      "e009": {
+        "username": "B-233dfd95b0",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 230
+        },
+        "datetime": "2025-11-13T12:03:56.468Z"
+      },
+      "e010": {
+        "username": "B-233dfd95b0",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 189
+        },
+        "datetime": "2025-11-13T12:05:28.980Z"
+      }
+    },
+    "B-2d11c49f63": {
+      "e001": {
+        "username": "B-2d11c49f63",
+        "action": "main_intro",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e003": {
+        "username": "B-2d11c49f63",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e004": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e005": {
+        "username": "B-2d11c49f63",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e007": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e008": {
+        "username": "B-2d11c49f63",
+        "action": "previous_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e009": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e010": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e011": {
+        "username": "B-2d11c49f63",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 28,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:10:45.656Z"
+      },
+      "e012": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:10:45.656Z"
+      },
+      "e013": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:10:45.656Z"
+      },
+      "e014": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:10:45.656Z"
+      },
+      "e015": {
+        "username": "B-2d11c49f63",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 22,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:17:20.032Z"
+      },
+      "e016": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:17:20.032Z"
+      },
+      "e017": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:17:20.032Z"
+      },
+      "e018": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:17:20.032Z"
+      },
+      "e019": {
+        "username": "B-2d11c49f63",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 33,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T00:19:59.528Z"
+      },
+      "e020": {
+        "username": "B-2d11c49f63",
+        "action": "main_intro",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e021": {
+        "username": "B-2d11c49f63",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e022": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e023": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e024": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e025": {
+        "username": "B-2d11c49f63",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 34,
+          "kind": "not"
+        },
+        "datetime": "2025-11-14T12:00:49.768Z"
+      },
+      "e026": {
+        "username": "B-2d11c49f63",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:00:49.768Z"
+      },
+      "e027": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:49.768Z"
+      },
+      "e028": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:49.768Z"
+      },
+      "e029": {
+        "username": "B-2d11c49f63",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T12:00:49.768Z"
+      },
+      "e030": {
+        "username": "B-2d11c49f63",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 62,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:02:08.048Z"
+      },
+      "e031": {
+        "username": "B-2d11c49f63",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 196,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:03:28.936Z"
+      }
+    },
+    "B-c4b1084cc7": {
+      "e001": {
+        "username": "B-c4b1084cc7",
+        "action": "main_intro",
+        "datetime": "2025-11-13T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-c4b1084cc7",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 22
+        },
+        "datetime": "2025-11-13T00:06:29.979Z"
+      },
+      "e003": {
+        "username": "B-c4b1084cc7",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 189
+        },
+        "datetime": "2025-11-13T00:11:22.308Z"
+      },
+      "e004": {
+        "username": "B-c4b1084cc7",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 191
+        },
+        "datetime": "2025-11-13T00:19:13.874Z"
+      },
+      "e005": {
+        "username": "B-c4b1084cc7",
+        "action": "main_intro",
+        "datetime": "2025-11-13T12:00:00.000Z"
+      },
+      "e006": {
+        "username": "B-c4b1084cc7",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 68
+        },
+        "datetime": "2025-11-13T12:02:26.374Z"
+      },
+      "e007": {
+        "username": "B-c4b1084cc7",
+        "action": "chat_response",
+        "datetime": "2025-11-13T12:02:26.374Z"
+      },
+      "e008": {
+        "username": "B-c4b1084cc7",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 72
+        },
+        "datetime": "2025-11-13T12:04:44.288Z"
+      },
+      "e009": {
+        "username": "B-c4b1084cc7",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 202
+        },
+        "datetime": "2025-11-13T12:06:08.160Z"
+      }
+    },
+    "B-3cebc35aa1": {
+      "e001": {
+        "username": "B-3cebc35aa1",
+        "action": "main_intro",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e002": {
+        "username": "B-3cebc35aa1",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e003": {
+        "username": "B-3cebc35aa1",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e004": {
+        "username": "B-3cebc35aa1",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:00:00.000Z"
+      },
+      "e005": {
+        "username": "B-3cebc35aa1",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 202,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:06:04.517Z"
+      },
+      "e006": {
+        "username": "B-3cebc35aa1",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:06:04.517Z"
+      },
+      "e007": {
+        "username": "B-3cebc35aa1",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:06:04.517Z"
+      },
+      "e008": {
+        "username": "B-3cebc35aa1",
+        "action": "next_visualization",
+        "datetime": "2025-11-14T00:06:04.517Z"
+      },
+      "e009": {
+        "username": "B-3cebc35aa1",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 241,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:09:25.298Z"
+      },
+      "e010": {
+        "username": "B-3cebc35aa1",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 189,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T00:11:40.173Z"
+      },
+      "e011": {
+        "username": "B-3cebc35aa1",
+        "action": "main_intro",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e012": {
+        "username": "B-3cebc35aa1",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e013": {
+        "username": "B-3cebc35aa1",
+        "action": "toggle_visualizations",
+        "datetime": "2025-11-14T12:00:00.000Z"
+      },
+      "e014": {
+        "username": "B-3cebc35aa1",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 194,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:01:43.335Z"
+      },
+      "e015": {
+        "username": "B-3cebc35aa1",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 240,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:02:48.044Z"
+      },
+      "e016": {
+        "username": "B-3cebc35aa1",
+        "action": "analysis_decision",
+        "content": {
+          "postId": 34,
+          "kind": "misinfo"
+        },
+        "datetime": "2025-11-14T12:04:22.029Z"
+      }
+    }
+  }
+}

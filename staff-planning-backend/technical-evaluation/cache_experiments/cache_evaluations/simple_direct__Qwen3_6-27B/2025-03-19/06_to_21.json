@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 21,
+  "parent_index": 6,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_21.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass zwei Klienten mit hoher Priorität (Nora Wolf und David Schwarz) neu zugeordnet werden müssen, wobei bei einer Zuordnung die Erfahrung des Mitarbeiters fehlt. Zudem wird ein Klient mittlerer Priorität (Noah Huber) durch einen Mitarbeiter ohne spezifische Vorerfahrung ersetzt.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten Nora Wolf und David Schwarz entstehen neue Zuordnungen. Während Finn Mayer für Nora Wolf geeignet ist, hat Leon Richter keine direkte Vorerfahrung mit David Schwarz oder der Hofmann-Schule, was das Risiko erhöht.",
+    "detail_level_2_assessment": "Besonders kritisch ist die Neuzuordnung von David Schwarz zu Leon Richter: Der Mitarbeiter kennt weder den Klienten noch die Schule, während die vorherige Zuordnung (Finn Mayer) zwar auch wenig Erfahrung hatte, aber zumindest qualifikationsübergreifend passender war. Gleichzeitig verliert Julian Köhler seine bekannte Beziehung zu Nora Wolf zugunsten eines unbekannten Klienten.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 6224,
+        "output_tokens": 243,
+        "total_tokens": 6467
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/06_to_21.json"
+}

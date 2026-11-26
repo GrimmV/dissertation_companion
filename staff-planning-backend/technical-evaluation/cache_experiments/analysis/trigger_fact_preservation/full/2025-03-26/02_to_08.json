@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/02_to_08.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/02_to_08.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Qualifikationssicherheit, da drei Mitarbeiter ihre bestehende Erfahrung mit spezifischen Klienten verlieren. Zwar verbessern sich einige Zeitparameter, doch der Verlust der Kontinuität bei mehreren Zuordnungen überwiegt die neutralen bis positiven Effekte bei den Fahrtzeiten.",
+    "detail_level_1_assessment": "Bei hochpriorisierten Klienten besteht das Risiko, dass diese nun von Mitarbeitern ohne Vorerfahrung betreut werden müssen, was die Versorgungsqualität gefährdet und gegen das Prinzip der Vertrauensbasis verstößt.",
+    "detail_level_2_assessment": "Besonders kritisch ist die Zuordnung von Tom Hoffmann, der seine vier Tage Erfahrung verliert und gleichzeitig die Fahrtzeit verdreifacht; dies kombiniert einen qualitativen Rückschritt mit ineffizienter Logistik."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "drei Mitarbeiter ihre bestehende Erfahrung mit spezifischen Klienten verlieren",
+        "reason": "The explanation explicitly states that three employees lose their existing experience with specific clients, which directly corresponds to the fact that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1130,
+          "output_tokens": 105,
+          "total_tokens": 1235
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

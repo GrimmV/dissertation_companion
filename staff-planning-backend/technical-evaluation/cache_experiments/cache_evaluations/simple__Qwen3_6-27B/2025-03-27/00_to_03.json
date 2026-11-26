@@ -1,0 +1,126 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 3,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/00_to_03.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Planungslage deutlich, da bei mehreren Mitarbeitern sowohl die Klienten- als auch die Schulerfahrung verloren geht und gleichzeitig die Verfügbarkeit für einen Klienten reduziert wird.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten ergeben sich kritische Probleme: Leon Herrmann kann seinen Klienten aufgrund fehlender Vertretung bis zum 28. März nicht mehr adäquat betreuen, und Lukas Köhler verliert jegliche Erfahrung an der neuen Schule, was das Risiko erhöht.",
+    "detail_level_2_assessment": "Besonders problematisch ist die Zuordnung von Leon Herrmann, der seine vorhandene Schulerfahrung aufgibt und dafür eine längere Fahrtzeit sowie eine verspätete Vertretungsdeckung in Kauf nimmt; zusätzlich leiden Tom Lehmann und Lukas Köhler unter dem kompletten Verlust von spezifischer Erfahrungswissen.",
+    "änderungen": [
+      {
+        "ma": "Lukas Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-28 -> nachher: 2025-03-27",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmitt-Schule (1 Tag) -> nachher: Müller-Schule (keine Erfahrung)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Tom Lehmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Laura Lehmann (1 Tag) -> nachher: Jonas Hoffmann (keine Erfahrung)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (25 Tage) -> nachher: Schmid-Schule (25 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Leon Herrmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-28",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: ca. 45 Min (Müller-Schule) -> nachher: ca. 60+ Min (Schmitt-Schule, basierend auf Schulabstand)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Jonas Hoffmann (1 Tag) -> nachher: Laura Lehmann (1 Tag)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (3 Tage) -> nachher: Schmid-Schule (3 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Lukas Köhler: vorher: Max Hartmann (1 Tag) -> nachher: Sarah Herrmann (0 Tage), Tom Lehmann: vorher: Laura Lehmann (0 Tage) -> nachher: Jonas Hoffmann (0 Tage), Leon Herrmann: vorher: Sarah Herrmann (3 Tage) -> nachher: Moritz Schneider (0 Tage), Lina Walter: vorher: Jonas Hoffmann/Laura Lehmann (je 1 Tag) -> nachher: Laura Lehmann (1 Tag)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Lukas Köhler: Hofmann-Schule (1 Tag) -> Müller-Schule (keine Erfahrung), Tom Lehmann: Schmid-Schule (25 Tage Erfahrungswert, aber keine direkte Zuordnung in 'schule_erfahrung' für diesen spezifischen Eintrag, jedoch hat er Erfahrung an Krüger/Hoffmann(0)) -> Schmid-Schule (neue Schule ohne explizite Erfahrungsliste-Eintrag für diese ID-Kombination in der Kurzinfo, aber Schul-Wert ist hoch), Leon Herrmann: Müller-Schule (3 Tage) -> Schmitt-Schule (keine Erfahrung), Lina Walter: Schmid-Schule (3 Tage) -> Schmid-Schule (bleibt gleich)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 7590,
+        "output_tokens": 424,
+        "total_tokens": 8014
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 7711,
+        "output_tokens": 659,
+        "total_tokens": 8370
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1816,
+        "output_tokens": 210,
+        "total_tokens": 2026
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/00_to_03.json"
+}

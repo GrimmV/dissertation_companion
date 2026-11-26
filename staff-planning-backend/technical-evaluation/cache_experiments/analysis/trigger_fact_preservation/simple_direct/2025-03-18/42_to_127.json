@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/42_to_127.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/42_to_127.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung tauscht zwei hochpriorisierte Klienten aus, wobei einer qualifikationskonform bleibt und der andere nicht. Da Finn Zimmermann jedoch Erfahrung mit dem neu zugewiesenen Klienten hat, ist die Lösung vertretbar.",
+    "detail_level_1_assessment": "Klient Max Bauer (hoch) wird weiterhin von einem qualifizierten Mitarbeiter betreut, während Ben Bauer (hoch) nun von einem ohne Diabetes-Qualifikation bedient wird, was ein Risiko darstellt.",
+    "detail_level_2_assessment": "Finn Zimmermann übernimmt Lena Richter (niedrig), obwohl er dafür keine spezifische Qualifikation benötigt, aber bereits Erfahrung mit ihr hat; dies kompensiert teilweise das Fehlen der Diabetes-Qualifikation bei der Betreuung von Ben Bauer."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses qualification mismatches and risk regarding assigned clients (Max Bauer and Ben Bauer), but it does not state that any high-priority client becomes unassigned or loses coverage entirely. The issue described is about the quality of assignment (lack of diabetes qualification), not the absence of an assignment.",
+        "token_usage": {
+          "input_tokens": 1123,
+          "output_tokens": 125,
+          "total_tokens": 1248
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

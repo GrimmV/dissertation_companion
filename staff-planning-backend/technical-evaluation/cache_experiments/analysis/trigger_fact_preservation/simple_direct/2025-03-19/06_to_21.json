@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-19/06_to_21.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_21.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass zwei Klienten mit hoher Priorität (Nora Wolf und David Schwarz) neu zugeordnet werden müssen, wobei bei einer Zuordnung die Erfahrung des Mitarbeiters fehlt. Zudem wird ein Klient mittlerer Priorität (Noah Huber) durch einen Mitarbeiter ohne spezifische Vorerfahrung ersetzt.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten Nora Wolf und David Schwarz entstehen neue Zuordnungen. Während Finn Mayer für Nora Wolf geeignet ist, hat Leon Richter keine direkte Vorerfahrung mit David Schwarz oder der Hofmann-Schule, was das Risiko erhöht.",
+    "detail_level_2_assessment": "Besonders kritisch ist die Neuzuordnung von David Schwarz zu Leon Richter: Der Mitarbeiter kennt weder den Klienten noch die Schule, während die vorherige Zuordnung (Finn Mayer) zwar auch wenig Erfahrung hatte, aber zumindest qualifikationsübergreifend passender war. Gleichzeitig verliert Julian Köhler seine bekannte Beziehung zu Nora Wolf zugunsten eines unbekannten Klienten."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Der Mitarbeiter kennt weder den Klienten noch die Schule",
+        "reason": "The explanation explicitly states that the new employee (Leon Richter) has no prior experience with the client or the school ('kennt weder den Klienten noch die Schule'), which directly confirms a substantial decrease in familiarity/experience for that assignment.",
+        "token_usage": {
+          "input_tokens": 1173,
+          "output_tokens": 121,
+          "total_tokens": 1294
+        }
+      },
+      "correctly_preserved": true
+    },
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses entirely on staff experience, client priority, and school familiarity. It does not mention commute times, travel duration, or distance thresholds.",
+        "token_usage": {
+          "input_tokens": 1178,
+          "output_tokens": 97,
+          "total_tokens": 1275
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": false
+}

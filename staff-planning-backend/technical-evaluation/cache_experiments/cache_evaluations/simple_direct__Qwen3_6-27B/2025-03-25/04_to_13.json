@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 13,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_13.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten weiterhin bedient werden und keine hohen Prioritäten unversorgt bleiben. Zwar geht wertvolle Erfahrung bei einer Zuordnung verloren, aber die neue Kombination bleibt funktional machbar.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität wie Julian Hofmann und Luisa Zimmermann sind in der neuen Planung weiterhin gut abgedeckt; Clara Peters übernimmt zwar Max Lehmann (mittlere Priorität), statt Julian Hofmann (hohe Priorität), wird aber durch Tom Hoffmanns Übernahme von Julian Hofmann kompensiert.",
+    "detail_level_2_assessment": "Die kritischste Veränderung betrifft Finn Bauer, der nun Moritz Köhler betreut, obwohl er weder Klient- noch Schule-Erfahrung dafür hat, während Tom Werner seine erfahrene Betreuung für Moritz Köhler aufgibt, um stattdessen den niedrig prioritären Tom Mayer zu übernehmen.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 9006,
+        "output_tokens": 219,
+        "total_tokens": 9225
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/04_to_13.json"
+}

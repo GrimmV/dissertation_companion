@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/51_to_156.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/51_to_156.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' verlangt. Die LLM erkennt zwar den Verlust eines hochpriorisierten Klienten (Max Bauer), stuft diesen jedoch nicht als kritisches Problem ein, sondern relativiert ihn durch positive Aspekte wie Schulerfahrung und moderate Fahrtzeiten ab. Dies zeigt eine Fehlbewertung der Prioritätshierarchie, da laut Richtlinie die Versorgung hochpriorisierter Klienten das allerwichtigste Kriterium ist und andere Faktoren keine Kompensation zulassen."
+  }
+}

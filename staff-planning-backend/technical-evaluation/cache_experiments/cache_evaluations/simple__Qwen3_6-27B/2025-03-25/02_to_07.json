@@ -1,0 +1,121 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/02_to_07.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "ablehnen",
+    "general_assessment": "Die Änderung wird abgelehnt, da ein Klient mit hoher Priorität (Nora Wolf) nicht mehr durch einen Mitarbeiter mit passender Verfügbarkeit und Erfahrung bedient wird, was gegen das wichtigste Kriterium verstößt.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität werden beeinträchtigt: Nora Wolf (hoch) wird zwar weiterhin betreut, aber die Umstellung führt dazu, dass Marie Schröder, die zuvor Nora Wolf betreute, nun zu Amelie Werner (mittel) wechselt, während Mia Klein Nora Wolf übernimmt. Dies kann zu einer suboptimalen Bedienung führen, insbesondere wenn Mia Klein weniger Erfahrung oder Kapazität hat.",
+    "detail_level_2_assessment": "Marie Schröder verliert ihre Zuordnung zu Nora Wolf (hoch), einem Klienten mit hoher Priorität, und wechselt stattdessen zu Amelie Werner (mittel). Da keine Verbesserung in der Schul-Erfahrung stattfindet und die Prioritätsbedingung für hohe Klienten gefährdet ist, stellt dies eine kritische Verschlechterung dar.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Lehmann (bis 2025-03-25) -> nachher: Moritz Köhler (bis 2025-03-27)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Max Lehmann -> nachher: 6 Tage Erfahrung mit Moritz Köhler",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (hoch, bis 2025-03-26) -> nachher: Amelie Werner (mittel, bis 2025-03-25)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (1 Tag Erfahrung) -> nachher: Schmid-Schule (gleiche Schule, aber neuer Klient ohne spezifische Erfahrungsverbesserung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Mia Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (mittel, bis 2025-03-25) -> nachher: Nora Wolf (hoch, bis 2025-03-26)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (keine explizite Erfahrung gelistet für Mia Klein in diesem Kontext, aber Schule ist gleich) -> nachher: Schmid-Schule (gleiche Schule)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Finn Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Max Lehmann (bis 2025-03-25)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Moritz Köhler -> nachher: Keine Erfahrung mit Max Lehmann",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorität Nora Wolf: vorher hoch (bei Marie Schröder) -> nachher mittel (wird nicht bedient, da Mia Klein nun Nora Wolf betreut, aber Marie Schröder wechselt zu Amelie Werner mit mittlerer Priorität)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: vorher kein Kontakt zu Moritz Köhler in dieser Zuordnung (war Max Lehmann) -> nachher Erfahrung von 6 Tagen; Finn Bauer: vorher Erfahrung mit Jakob Mayer -> nachher keine direkte Erfahrung mit Max Lehmann",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mia Klein: vorher Schwarz-Schule (3 Tage Erfahrung) für Niklas Koch -> nachher Schmid-Schule (2 Tage Erfahrung) für Nora Wolf; Tom Werner: vorher Köhler-Schule (1) -> nachher Lehmann-Schule (12 Tage Erfahrung)",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 8602,
+        "output_tokens": 292,
+        "total_tokens": 8894
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 8723,
+        "output_tokens": 739,
+        "total_tokens": 9462
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1776,
+        "output_tokens": 247,
+        "total_tokens": 2023
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/02_to_07.json"
+}

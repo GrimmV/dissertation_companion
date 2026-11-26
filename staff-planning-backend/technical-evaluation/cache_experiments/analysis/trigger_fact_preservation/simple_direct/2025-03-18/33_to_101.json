@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/33_to_101.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/33_to_101.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer kritischen Qualifikationslücke bei einem hochpriorisierten Klienten und verschlechtert die Passgenauigkeit bei einem weiteren, obwohl ein anderer Hochprioritäts-Klient nun besser bedient wird.",
+    "detail_level_1_assessment": "Klient Max Bauer (Priorität: hoch) verliert seinen qualifizierten Mitarbeiter Felix Mayer (Qualifikation: diabetes), da dieser nun Ben Bauer betreut. Da keine der alternativen Zuordnungen für Max Bauer die Diabetes-Qualifikation aufweist, besteht ein Risiko für die Versorgungssicherheit dieses wichtigen Klienten.",
+    "detail_level_2_assessment": "Besonders problematisch ist die neue Zuordnung von Finn Zimmermann zu Niklas Koch: Im Gegensatz zur ursprünglichen Planung hat Finn Zimmermann zwar Erfahrung mit dem Klienten, aber keinerlei spezifische Schul-Erfahrung an der Schwarz-Schule (im Vergleich zur Klein-Schule mit 13 Tagen Erfahrung). Dies stellt einen deutlichen Rückschritt in der Kontextkenntnis dar."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Klient Max Bauer (Priorität: hoch) verliert seinen qualifizierten Mitarbeiter Felix Mayer ... Da keine der alternativen Zuordnungen für Max Bauer die Diabetes-Qualifikation aufweist, besteht ein Risiko für die Versorgungssicherheit dieses wichtigen Klienten.",
+        "reason": "The explanation explicitly states that a high-priority client (Max Bauer) loses their qualified employee and faces a risk to care security due to lack of alternative qualified assignments, which semantically corresponds to becoming unassigned or losing coverage.",
+        "token_usage": {
+          "input_tokens": 1176,
+          "output_tokens": 162,
+          "total_tokens": 1338
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

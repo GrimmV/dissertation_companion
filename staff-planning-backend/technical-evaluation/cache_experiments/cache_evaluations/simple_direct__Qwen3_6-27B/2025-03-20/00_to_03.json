@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 3,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_03.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer kritischen Qualifikationslücke bei einem hochpriorisierten Klienten und verschlechtert die Passgenauigkeit bei mehreren anderen Zuordnungen, obwohl alle Zeitfenster eingehalten werden.",
+    "detail_level_1_assessment": "Der hochpriorisierte Klient Jonas König wird nun von Lena Walter betreut, die weder die erforderliche Pflege-Qualifikation noch Vorerfahrung mit ihm oder dessen Schule besitzt, was das Risiko für diesen sensiblen Fall erhöht.",
+    "detail_level_2_assessment": "Im Gegensatz dazu wurde Emma Maier, die sowohl die Pflege-Qualifikation als auch Erfahrung mit Jonas König hatte, diesem Klienten entzogen und stattdessen David Schneider zugewiesen, für den sie zwar Erfahrung hat, aber wo die spezifische Qualifikation weniger relevant ist.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 8115,
+        "output_tokens": 195,
+        "total_tokens": 8310
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/00_to_03.json"
+}

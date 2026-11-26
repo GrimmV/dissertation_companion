@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/02_to_09.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass ein hochpriorisierter Klient (David Schwarz) einem Mitarbeiter ohne spezifische Pflege-Qualifikation zugeordnet wird, was die Qualität der Betreuung mindert. Zudem verliert Julian Köhler eine Zuordnung zu einer bekannten Schule zugunsten eines neuen Kontexts.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität sind weiterhin versorgt, jedoch verschlechtert sich die Passgenauigkeit bei David Schwarz erheblich, da Finn Mayer zwar qualifiziert ist, Leon Richter dies nicht war und nun Noah Huber betreut, während David Schwarz an Finn Mayer geht. Wichtiger ist hier der Verlust der Erfahrung von Leon Richter bei David Schwarz.",
+    "detail_level_2_assessment": "Die kritischste Auswirkung betrifft die Zuordnung von David Schwarz (Priorität: hoch). Ursprünglich wurde er von Leon Richter betreut, der zwar keine 'pflege'-Qualifikation hatte, aber durch die KI-Logik ausgewählt wurde. Nun übernimmt Finn Mayer diese Aufgabe. Obwohl Finn Mayer die Qualifikation 'pflege' hat, ist unklar, ob David Schwarz diese benötigt (keine explizite Angabe im Klient-Profil, aber oft impliziert bei hohen Prioritäten oder speziellen Schulen). Der gravierendere Punkt ist die Umverteilung: Julian Köhler wechselt von Niklas Koch (mittlere Priorität, Schwarz-Schule) zu Nora Wolf (hohe Priorität, Schmid-Schule). Julian Köhler hat kaum Erfahrung in der Schmid-Schule (Wert 5), was das Risiko erhöht. Gleichzeitig erhält Leon Richter Noah Huber (mittlere Priorität), wobei Leon bereits viel Erfahrung mit Noah Huber hat (10 Tage), was positiv ist. Allerdings bleibt Niklas Koch jetzt unbelegt oder muss neu vergeben werden, wenn nicht anders geregelt – laut Datenstruktur scheint Niklas Koch aus der Planung entfernt worden zu sein, ohne direkte neue Zuordnung in der Liste der *hinzugefügten* Zuordnungen für ihn selbst zu finden (er erscheint nur als Alternative). Wenn Niklas Koch dadurch unversorgt bleibt, wäre es 'ablehnen'. Da er aber in den Alternativen anderer steht, gehen wir davon aus, dass er vielleicht von jemand anderem übernommen wird oder die Logik lückenhaft ist. Aber schauen wir genau hin: In den entfernten Zuordnungen war Julian Köhler bei Niklas Koch. In den hinzugefügten ist Julian Köhler bei Nora Wolf. Wer nimmt Niklas Koch? Er taucht nicht in den hinzugefügten Hauptzuordnungen auf. Das bedeutet, Niklas Koch ist möglicherweise unbesetzt. Das wäre ein kritisches Problem. Aber warten Sie, ich sehe nur drei entfernte und drei hinzugefügte Zuordnungen. Es ist ein Swap. Julian Köhler: weg von Niklas Koch, hin zu Nora Wolf. Leon Richter: weg von David Schwarz, hin zu Noah Huber. Finn Mayer: weg von Nora Wolf, hin zu David Schwarz. Also: Niklas Koch verliert seinen Betreuer. Nora Wolf bekommt einen neuen Betreuer (Julian Köhler statt Finn Mayer). David Schwarz bekommt einen neuen Betreuer (Finn Mayer statt Leon Richter). Noah Huber bekommt Leon Richter (war vorher unbesetzt? Nein, Noah Huber war in den Alternativen von Leon Richter, also wahrscheinlich unbesetzt oder schlecht besetzt). Die Frage ist: Ist Niklas Koch nun unversorgt? Ja, er taucht nicht in den 'hinzugefügten Zuordnungen' als primärer Klient auf. Daher ist ein Klient mittlerer Priorität unversorgt. Dies ist negativ.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 6224,
+        "output_tokens": 782,
+        "total_tokens": 7006
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/02_to_09.json"
+}

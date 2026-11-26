@@ -1,0 +1,110 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 15,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_15.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Planung für mittel priorisierte Klienten durch Verlust von Erfahrungswerten und reduzierter Verfügbarkeit, während die hoch priorisierten Klienten zwar negativ betroffen sind, aber keine kritischen Ausfälle erleiden.",
+    "detail_level_1_assessment": "Für hoch priorisierte Klienten ergibt sich eine negative Beeinflussung bei Tom Werner (Endzeit verlängert), jedoch bleiben die anderen Zuordnungen stabil oder verbessern sich leicht; insgesamt ist dies vertretbar, da keine kritischen Engpässe entstehen.",
+    "detail_level_2_assessment": "Der stärkste negative Effekt tritt bei Finn Bauer auf: Die Fahrtzeit steigt stark an (4 → 14 min) und es kommt zum vollständigen Verlust von Erfahrung mit dem Klienten und der Schule, was die Qualität der Betreuung mindert.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 9:52 -> nachher: 15:00",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 8 min -> nachher: 16 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Clara Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:00 -> nachher: 12:50",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 5 min -> nachher: 5 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Finn Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:50 -> nachher: 9:52",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 4 min -> nachher: 14 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit hoch priorisierte Klienten: vorher: 5:00 -> nachher: 16:00, Durchschnittliche Fahrtzeit mittel priorisierte Klienten: vorher: 6:00 -> nachher: 9:30",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Mittel prioritär: durchschnittlich_erfahrung: vorher: 6 -> nachher: 0 (Verlust von Erfahrung bei einem Mitarbeiter)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mittel prioritär: durchschnittlich_erfahrung: vorher: 12 -> nachher: 0 (Verlust von Erfahrung bei einem Mitarbeiter)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Mittel prioritär: voller_zeitraum: vorher: 2 -> nachher: 1, teilweiser_zeitraum: vorher: 0 -> nachher: 1, durchschnittlich_fehlend: vorher: 0 -> nachher: -2",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2259,
+        "output_tokens": 341,
+        "total_tokens": 2600
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1513,
+        "output_tokens": 424,
+        "total_tokens": 1937
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1537,
+        "output_tokens": 202,
+        "total_tokens": 1739
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/04_to_15.json"
+}

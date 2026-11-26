@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 82,
+  "parent_index": 27,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/27_to_82.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung tauscht zwei hochpriorisierte Klienten aus, wobei die neue Zuordnung von Felix Mayer zu Ben Bauer aufgrund fehlender spezifischer Qualifikation (Diabetes) suboptimal ist, aber durch die Erfahrung des Mitarbeiters mit dieser Schule teilweise kompensiert wird.",
+    "detail_level_1_assessment": "Beide betroffenen Klienten (Ben Bauer und Max Bauer) haben hohe Priorität. In der neuen Planung wird Ben Bauer von einem Mitarbeiter ohne Diabetes-Qualifikation betreut, was ein Risiko darstellt, während Max Bauer nun unbesetzt bleibt oder anderswo berücksichtigt werden muss (hier implizit durch den Tausch ersetzt). Da Finn Zimmermann Lena Richter (niedrige Priorität) übernimmt, wird eine niedrig priorisierte Aufgabe gegen eine hoch priorisierte getauscht, was die Gesamtbilanz verbessert, solange die Qualität bei Ben Bauer akzeptabel ist.",
+    "detail_level_2_assessment": "Felix Mayer hat zwar Erfahrung an der Bauer-Schule, fehlt ihm jedoch die explizite 'diabetes' Qualifikation für Ben Bauer, obwohl er diese Fähigkeit im Profil führt. Dies ist ein kritischer Punkt, da Ben Bauer diabetes-spezifische Betreuung benötigt. Allerdings ist die Zeitdeckung gegeben. Der Verlust der ursprünglichen optimalen Passung (Finn->Ben) zugunsten einer weniger qualifizierten aber erfahreneren Schulzuordnung (Felix->Ben) ist vertretbar, wenn keine andere Option existiert.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 329,
+        "total_tokens": 5209
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/27_to_82.json"
+}

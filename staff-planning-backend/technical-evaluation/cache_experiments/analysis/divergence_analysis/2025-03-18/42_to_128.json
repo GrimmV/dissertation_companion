@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/42_to_128.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/42_to_128.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Das Silver Label gibt 'ablehnen' vor, da ein hochpriorisierter Klient unversorgt bleibt ('high_priority_client_unassigned'). Die LLM bewertet dies jedoch nur mit 'eher ablehnen'. Obwohl die LLM in der Begründung korrekt feststellt, dass ein hochpriorisierter Klient verloren geht und dies gegen das wichtigste Planungsziel verstößt, stuft sie die Schwere dieses Verstoßes falsch ein. Anstatt dies als kritisches Problem zu klassifizieren, das zur Ablehnung führt, gewichtet sie den Verlust zugunsten der positiven Effekte (Fahrtzeit, Erfahrung) herunter, was zu einem zu positiven Score führt."
+  }
+}

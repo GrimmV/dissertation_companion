@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 5,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/01_to_05.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass zwei Klienten mit hoher Priorität (Julian Hofmann und Nora Wolf) von Mitarbeitern bedient werden, die weder spezifische Qualifikationen noch Vorerfahrung mit diesen Klienten oder deren Schulen haben, was das Risiko erhöht.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität wie Julian Hofmann und Nora Wolf erhalten keine erfahrene Betreuung; Clara Peters hat zwar Diabetes-Qualifikation, aber keine Erfahrung mit Wagner-Schule, und Marie Schröder kennt Nora Wolf nicht, obwohl sie Pflege-Kenntnisse besitzt.",
+    "detail_level_2_assessment": "Besonders kritisch ist die Zuordnung von Clara Peters zu Julian Hofmann (hohe Priorität), da sie keinerlei Erfahrung mit ihm oder der Wagner-Schule hat, während Tom Hoffmann, der ihn zuvor betreute, nun einen Niedrig-Prioritäts-Klienten bekommt.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 10781,
+        "output_tokens": 212,
+        "total_tokens": 10993
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/01_to_05.json"
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/02_to_07.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/02_to_07.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Effizienz durch reduzierte Fahrtzeiten und erhöht die durchschnittliche Erfahrung, birgt jedoch ein Risiko für Emma Maier durch den Verlust der Klientenerfahrung.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten sind keine negativen Auswirkungen erkennbar; die Verfügbarkeit bleibt gesichert und die Planungen bleiben innerhalb der Grenzen.",
+    "detail_level_2_assessment": "Bei Emma Maier geht die spezifische Erfahrung mit dem Klienten verloren ('Keine' statt '2 Tage'), was zwar kein kritisches Problem darstellt, aber die Kontinuität dieser einzelnen Zuordnung negativ beeinflusst."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Verlust der Klientenerfahrung",
+        "reason": "The explanation explicitly states that client experience is lost ('Verlust der Klientenerfahrung') for a specific assignment (Emma Maier), which directly corresponds to the fact that familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1087,
+          "output_tokens": 108,
+          "total_tokens": 1195
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

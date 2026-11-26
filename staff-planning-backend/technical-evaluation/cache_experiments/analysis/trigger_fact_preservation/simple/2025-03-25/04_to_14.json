@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/04_to_14.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_14.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert zwar die Zuweisung des hochpriorisierten Klienten Nora Wolf, führt aber zu kritischen Verfügbarkeitskonflikten bei Marie Schröder und Finn Bauer sowie einem Verlust wertvoller Erfahrungswerte.",
+    "detail_level_1_assessment": "Während Mia Klein eine optimierte Planung erhält und der hochpriorisierte Klient Nora Wolf bedient wird, entstehen bei Marie Schröder und Finnbauer Situationen, in denen der Klient länger vertreten werden muss, als der Mitarbeiter verfügbar ist. Dies stellt ein operatives Risiko dar, das durch die positiven Effekte nicht ausgeglichen wird.",
+    "detail_level_2_assessment": "Der schwerwiegendste Effekt betrifft Finn Bauer: Er übernimmt Moritz Köhler bis zum 27.03., obwohl er nur bis zum 25.03. verfügbar ist. Zudem verliert Tom Werner seine spezifische 6-Tage-Erfahrung mit diesem Klienten zugunsten einer neuen Zuweisung ohne Vorkenntnisse."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Zudem verliert Tom Werner seine spezifische 6-Tage-Erfahrung mit diesem Klienten zugunsten einer neuen Zuweisung ohne Vorkenntnisse.",
+        "reason": "The explanation explicitly states that Tom Werner loses his specific experience with the client in favor of a new assignment without prior knowledge, which directly communicates a substantial decrease in familiarity/experience.",
+        "token_usage": {
+          "input_tokens": 1162,
+          "output_tokens": 133,
+          "total_tokens": 1295
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

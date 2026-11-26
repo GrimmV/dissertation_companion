@@ -1,0 +1,115 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 4,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/01_to_04.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Gesamterfahrungswerte und verringert leicht die Fahrtzeiten, was positiv ist. Der Verlust der Klientenerfahrung bei Lukas Köhler wird durch den neutralen Effekt auf andere Parameter und die positiven Effekte bei anderen Mitarbeitern ausgeglichen.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung sichergestellt, da keine kritischen Verschlechterungen in der Verfügbarkeit oder Erfahrung auftreten. Die Erfahrungen mit Schulen erhöhen sich insgesamt, was vorteilhaft ist.",
+    "detail_level_2_assessment": "Lukas Köhler verliert zwar die bestehende Erfahrung mit einem Klienten (von 1 Tag auf Keine), dies hat jedoch keinen negativen Einfluss auf die Qualität der Betreuung, da die Kennenzahl 'Erfahrung' weniger wichtig ist als das reine Kennenlernen. Emma Köhlers verlängerte Arbeitszeit bis 13:45 statt 15:30 könnte problematisch sein, wenn sie für spätere Aufgaben benötigt wird, aber hier scheint es eher eine Optimierung zu sein.",
+    "änderungen": [
+      {
+        "ma": "Lukas Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:30 -> nachher: 15:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 1 min -> nachher: 1 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:30 -> nachher: 13:45",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 2 min -> nachher: 17 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 3 Tage -> nachher: 10 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-27",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 3 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 18 min -> nachher: 18 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "<Property>: vorher: durchschnittlich 10:00 -> nachher: durchschnittlich 9:00, max: vorher 18:00 -> nachher 17:00, min: vorher 2:00 -> nachher 1:00 (hoch); niedrig: vorher 1:00 -> nachher 18:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "durchschnittlich_erfahrung: vorher 7 -> nachher 5.5 (hoch), vorher 1 -> nachher 11 (niedrig)",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2235,
+        "output_tokens": 205,
+        "total_tokens": 2440
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1537,
+        "output_tokens": 590,
+        "total_tokens": 2127
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1556,
+        "output_tokens": 245,
+        "total_tokens": 1801
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/01_to_04.json"
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-20/03_to_11.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/03_to_11.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Gesamterfahrungswerte und introduces ein kritisches Problem, bei dem eine Mitarbeiterin früher gehen muss als ihr Klient.",
+    "detail_level_1_assessment": "Für Lena Walter, die vermutlich einen hohen Prioritätsstatus hat oder zumindest zentral ist, verlängert sich die Einsatzzeit negativ auf 13:45 Uhr ohne Gegenleistung in Form neuer Erfahrung, was ihre Kapazität belastet.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist die Statistik 'Mitarbeiter muss früher gehen als der Klient', wo nun ein Zeitraum von 1 Stunde und 15 Minuten entsteht, in dem dies passiert; dies stellt eine direkte Dienstleistungsbeeinträchtigung dar."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Die Änderung führt zu einer deutlichen Verschlechterung der Gesamterfahrungswerte",
+        "reason": "The explanation explicitly states that the change leads to a 'significant deterioration of overall experience values' ('deutliche Verschlechterung der Gesamterfahrungswerte'), which directly corresponds to the fact that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1110,
+          "output_tokens": 127,
+          "total_tokens": 1237
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

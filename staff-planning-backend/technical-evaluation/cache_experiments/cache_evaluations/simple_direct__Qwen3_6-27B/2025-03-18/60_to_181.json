@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 181,
+  "parent_index": 60,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/60_to_181.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass ein hochprioritärer Klient (Ben Bauer) einem Mitarbeiter ohne spezifische Diabetes-Qualifikation zugeordnet wird, während der qualifizierte Mitarbeiter einen niedrigprioritären Klienten übernimmt.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität besteht das Risiko einer unzureichenden Versorgung, da Finn Zimmermann die erforderliche Qualifikation für Ben Bauers Diabetes-Pflege nicht besitzt, obwohl Felix Mayer diese hat.",
+    "detail_level_2_assessment": "Die Zuordnung von Finn Zimmermann zu Ben Bauer ist kritisch, da er weder die 'diabetes'-Qualifikation noch Vorerfahrung mit diesem Klienten hat, was im Gegensatz zur ursprünglichen Planung steht.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 177,
+        "total_tokens": 5057
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/60_to_181.json"
+}

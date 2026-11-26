@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/42_to_127.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/42_to_127.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Schul-Erfahrung für Felix Mayer, während Finn Zimmermann zwar einen erfahreneren Partner erhält, aber einen hochpriorisierten Klienten zugunsten eines niedrigpriorisierten tauscht.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten bleibt die Versorgung gesichert, da beide weiterhin von Mitarbeitern mit hoher Prioritätszuweisung betreut werden. Allerdings wird bei Felix Mayer die Kontinuität an der Schule reduziert, was ein negatives Signal sendet.",
+    "detail_level_2_assessment": "Felix Mayer verliert seine etablierte Erfahrung an der Schröder-Schule (44 Tage) und wechselt zur Bauer-Schule mit nur 22 Tagen Vorerfahrung; dies ist eine signifikante Abnahme der institutionellen Vertrautheit ohne kompensierenden Vorteil bei der Klientenerfahrung."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Für die hochpriorisierten Klienten bleibt die Versorgung gesichert",
+        "reason": "The explanation explicitly states that care for high-priority clients remains secured ('bleibt die Versorgung gesichert'), which directly contradicts the required fact that a high-priority client becomes unassigned or loses coverage.",
+        "token_usage": {
+          "input_tokens": 1150,
+          "output_tokens": 120,
+          "total_tokens": 1270
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/15_to_46.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/15_to_46.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "count_level_misinterpretation",
+    "explanation": "Das Silver Label 'ablehnen' wird durch die Regel 'high_priority_client_unassigned' ausgelöst, da in der Nachher-Zuordnung nur noch ein hochprioritärer Klient (Ben Bauer) bedient wird, während zuvor zwei waren (Ben Bauer und Max Bauer). Der Klient Max Bauer ist in der neuen Zuordnung nicht mehr enthalten, was bedeutet, dass er unversorgt bleibt. Die LLM bewertet dies jedoch mit 'eher ablehnen', da sie zwar den Rückgang der Hochprioritätsfälle bemerkt ('Anzahl von zwei auf eins sinkt'), aber diesen kritischen Deckungsverlust (Unversorgung eines spezifischen Klienten) nicht als ausreichend schwerwiegend für eine Ablehnung einstuft, sondern ihn gegen positive Aspekte wie verbesserte Erfahrungswerte abwägt. Dies stellt einen Optimismusfehler dar, da die Nicht-Versorgung eines Hochprioritätsklienten laut Richtlinie ein kritisches Problem ist."
+  }
+}

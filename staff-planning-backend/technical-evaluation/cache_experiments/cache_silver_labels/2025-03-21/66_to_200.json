@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 200,
+  "parent_index": 66,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/66_to_200.json",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "commute_above_50_minutes"
+  ],
+  "metrics": {
+    "number_added": 7,
+    "number_removed": 7,
+    "high_priority_removed": 6,
+    "high_priority_added": 6,
+    "severe_coverage_loss": false,
+    "high_priority_client_unassigned": false,
+    "client_experience_drop": 1,
+    "school_experience_drop": null,
+    "max_commute_minutes_added": 58,
+    "high_priority_früher_removed": null,
+    "high_priority_früher_added": null
+  }
+}

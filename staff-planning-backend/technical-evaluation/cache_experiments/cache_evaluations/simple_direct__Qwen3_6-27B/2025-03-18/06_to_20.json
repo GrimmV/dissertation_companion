@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 20,
+  "parent_index": 6,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/06_to_20.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da beide Klienten mit hoher Priorität weiterhin bedient werden und die qualifizierten Mitarbeiter ihre Aufgaben übernehmen können. Es entstehen keine kritischen Lücken in der Versorgung.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Ben Bauer und Max Bauer) bleiben versorgt; Ben Bauer wird nun von Felix Mayer betreut, der über die notwendige Diabetes-Qualifikation verfügt.",
+    "detail_level_2_assessment": "Finn Zimmermann verliert die Zuordnung zu einem Hoch-Prioritäts-Klienten ohne spezifische Qualifikationserfahrung zugunsten eines Mittel-Prioritäts-Klienten (Niklas Koch), wobei er jedoch bereits Erfahrung mit diesem Klienten hat.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 179,
+        "total_tokens": 5059
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/06_to_20.json"
+}

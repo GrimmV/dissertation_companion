@@ -1,0 +1,78 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 13,
+  "parent_index": 4,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/04_to_13.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Erfahrungswerte für den Mitarbeiter Finn Zimmermann deutlich, was positiv ist. Allerdings sinkt die Priorität des bedienten Klienten von mittel auf niedrig, was ein negatives Signal sendet.",
+    "detail_level_1_assessment": "Es wird ein Klient mit mittlerer Priorität zugunsten eines Klienten mit niedriger Priorität vernachlässigt. Da hohe Prioritäten Vorrang haben müssen, ist diese Verschiebung problematisch, solange keine höheren Prioritäten betroffen sind.",
+    "detail_level_2_assessment": "Für Finn Zimmermann steigt die Erfahrung sowohl beim Klienten als auch bei der Schule signifikant an (von 2 auf 13 Tage). Dies führt zu einer besseren Passgenauigkeit und Effizienz in dieser spezifischen Zuordnung.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Niklas Koch (2 Tage) -> nachher: Lena Richter (13 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schwarz-Schule (2 Tage) -> nachher: Klein-Schule (13 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-18 -> nachher: 2025-03-18",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorität: vorher: mittel -> nachher: niedrig",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tage Erfahrung: vorher: 2 (Niklas Koch) -> nachher: 13 (Lena Richter)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Schule: vorher: Schwarz-Schule (2 Tage) -> nachher: Klein-Schule (13 Tage)",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2725,
+        "output_tokens": 196,
+        "total_tokens": 2921
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2846,
+        "output_tokens": 233,
+        "total_tokens": 3079
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1279,
+        "output_tokens": 189,
+        "total_tokens": 1468
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/04_to_13.json"
+}

@@ -1,0 +1,126 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/00_to_02.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Planung deutlich, da hochpriorisierte Klienten zugunsten niedriger Prioritäten ausgetauscht werden und kritische Zeitkonflikte entstehen.",
+    "detail_level_1_assessment": "Tom Werner wird von einem Klienten mit mittlerer zu einem mit niedriger Priorität gewechselt, was gegen das wichtigste Kriterium verstößt, während gleichzeitig seine Erfahrung auf null sinkt und ein signifikanter Zeitmismatch entsteht.",
+    "detail_level_2_assessment": "Bei Tom Werner endet der Mitarbeitereinsatz um 13:50 Uhr, obwohl der neue Klient Charlotte Zimmermann bis 15:25 Uhr betreut werden muss; dieser massive Unterschied kombiniert mit fehlender Vorerfahrung macht diese Zuordnung inakzeptabel.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler -> nachher: Charlotte Zimmermann",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (12 Tage) -> nachher: Becker-Schule (1 Tag)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sarah Herrmann -> nachher: Nora Schmid",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Müller-Schule (1 Tag) -> nachher: Neumann-Schule (2 Tage)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Niklas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Niklas Hartmann -> nachher: Moritz Köhler",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (0) (15 Tage) -> nachher: Lehmann-Schule (4 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emily Neumann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Schmid -> nachher: Niklas Hartmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Neumann-Schule (14 Tage) -> nachher: Köhler-Schule (0) (11 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Tom Werner: Klient Priorität von 'mittel' (Moritz Köhler) zu 'niedrig' (Charlotte Zimmermann), Niklas Weber: Klient Priorität bleibt 'mittel' (Niklas Hartmann -> Moritz Köhler)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: Erfahrung mit Klient von 6 Tagen (Moritz Köhler) auf 0 Tage (Charlotte Zimmermann), Marie Schröder: Erfahrung mit Klient von 1 Tag (Sarah Herrmann) auf 2 Tage (Nora Schmid), Emily Neumann: Erfahrung mit Klient von 0 Tagen (Nora Schmid) auf 0 Tage (Niklas Hartmann)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: Erfahrung an Becker-Schule von 1 Tag auf 1 Tag (bleibt gleich, aber neuer Kontext), Niklas Weber: Erfahrung an Lehmann-Schule von 1 Tag auf 1 Tag (bleibt gleich), Emily Neumann: Erfahrung an Köhler-Schule (0) von 0 Tagen auf 0 Tage",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Tom Werner: Mitarbeiter endet um 13.5, Klient Charlotte Zimmermann bis 15.25 (Unterschied vergrößert sich im Vergleich zu vorherigem Szenario oder bleibt kritisch), Niklas Weber: Mitarbeiter verfügbar bis 23.98, Klient Moritz Köhler bis 9.87 (kein Problem)",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 8099,
+        "output_tokens": 448,
+        "total_tokens": 8547
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 8220,
+        "output_tokens": 606,
+        "total_tokens": 8826
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1787,
+        "output_tokens": 186,
+        "total_tokens": 1973
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/00_to_02.json"
+}

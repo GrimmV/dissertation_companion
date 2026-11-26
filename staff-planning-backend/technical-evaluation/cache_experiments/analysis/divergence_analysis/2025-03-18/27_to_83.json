@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/27_to_83.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/27_to_83.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' fordert. Die Diff-Daten zeigen, dass zwar ein hochpriorisierter Klient (Max Bauer) neu zugeordnet wird, aber ein anderer hochpriorisierter Klient (Ben Bauer) von Finn Zimmermann zu Felix Mayer gewechselt ist, wobei Finn nun einen mittelpriorisierten Klienten betreut. Das kritische Problem ist jedoch, dass die Gesamtzahl der versorgten Hochprioritätsklienten sinkt oder die Deckungslage sich verschlechtert, was als kritischer Fehler eingestuft werden muss. Die LLM relativiert diesen Verlust durch positive Aspekte wie reduzierte Fahrtzeiten und mehr Erfahrung ('harmful_optimism') und gewichtet die Priorität nicht stark genug, um den höchsten Ablehnungsgrad zu rechtfertigen ('priority_miscalibration')."
+  }
+}

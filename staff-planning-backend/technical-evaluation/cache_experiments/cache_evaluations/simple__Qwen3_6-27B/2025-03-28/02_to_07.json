@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/02_to_07.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Erfahrungswerte bei Klienten und Schulen leicht, ohne negative Auswirkungen auf Prioritäten oder Verfügbarkeit zu haben.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung stabil; keine Verschlechterung der Zuordnungsqualität oder Verfügbarkeitskonflikte treten auf.",
+    "detail_level_2_assessment": "Bei Niklas Mayer steigt die Klientenerfahrung von 0 auf 2 Tage (Jonas Hoffmann → Sophie Meyer), was eine positive Anpassung darstellt – auch wenn die absolute Differenz gering ist.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Jonas Hoffmann -> nachher: Sophie Meyer",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule -> nachher: Schmitz-Schule",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Finn Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Sophie Meyer -> nachher: Hannah Schmidt",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmitz-Schule -> nachher: Schmid-Schule",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Hannah Schmidt -> nachher: Jonas Hoffmann",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule -> nachher: Schmid-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Niklas Mayer: vorher Jonas Hoffmann (0 Tage) -> nachher Sophie Meyer (2 Tage), Finn Mayer: vorher Sophie Meyer (0 Tage) -> nachher Hannah Schmidt (1 Tag), Lina Walter: vorher Hannah Schmidt (0 Tage) -> nachher Jonas Hoffmann (1 Tag)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Niklas Mayer: vorher Schmid-Schule (7 Tage) -> nachher Schmitz-Schule (5 Tage), Finn Mayer: vorher Schmitz-Schule (16 Tage) -> nachher Schmid-Schule (19 Tage), Lina Walter: vorher Schmid-Schule (2 Tage) -> nachher Schmid-Schule (2 Tage)",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5892,
+        "output_tokens": 270,
+        "total_tokens": 6162
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 6013,
+        "output_tokens": 430,
+        "total_tokens": 6443
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1484,
+        "output_tokens": 145,
+        "total_tokens": 1629
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/02_to_07.json"
+}

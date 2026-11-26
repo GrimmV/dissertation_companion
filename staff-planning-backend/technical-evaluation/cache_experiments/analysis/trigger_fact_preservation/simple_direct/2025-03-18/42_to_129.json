@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/42_to_129.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/42_to_129.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass ein hochprioritärer Klient (Ben Bauer) einem Mitarbeiter ohne spezifische Qualifikation für Diabetes zugewiesen wird, während der ursprüngliche Plan dies ebenfalls nicht optimal löste, aber die neue Zuordnung von Felix Mayer zu Ben Bauer zwar qualifiziert ist, jedoch Finn Zimmermann nun einen mittelprioritären Klienten übernimmt. Kritisch ist hier vor allem der Verlust der direkten Passung bei Felix Mayer.",
+    "detail_level_1_assessment": "Hochprioritäre Klienten werden weiterhin bedient, doch die Qualität der Zuordnung verschlechtert sich: Felix Mayer (mit Diabetes-Qualifikation) war ursprünglich Max Bauer (Diabetes) zugeordnet, was ideal war. Nun wird er Ben Bauer (Diabetes) zugeordnet, was gut ist, aber Finn Zimmermann (ohne Diabetes-Qualifikation) wurde von Ben Bauer (Diabetes) abgezogen und Anna Bauer (keine speziellen Anforderungen) zugeordnet. Das Problem liegt darin, dass Ben Bauer nun von Felix Mayer betreut wird, was aufgrund der Qualifikation 'diabetes' passt, aber Finn Zimmermann hatte keine Erfahrung mit Ben Bauer. Die eigentliche Verschlechterung betrifft die Kontinuität und Effizienz.",
+    "detail_level_2_assessment": "Entscheidend ist die Umstellung bei Felix Mayer: Er verliert die Zuordnung zu Max Bauer (hoch, diabetes), für den er qualifiziert ist, und erhält stattdessen Ben Bauer (hoch, diabetes). Dies ist qualitativ ähnlich gut. Allerdings wird Finn Zimmermann von Ben Bauer (hoch, diabetes) abgezogen – er hatte weder die Qualifikation noch besondere Erfahrung mit ihm – und bekommt Anna Bauer (mittel, keine Qualifikationen). Da Finn Zimmermann ohnehin keine Diabetes-Qualifikation hat, war seine ursprüngliche Zuordnung zu Ben Bauer bereits suboptimal. Die neue Zuordnung von Felix Mayer zu Ben Bauer ist besser als die alte von Finn Zimmermann. Aber: Max Bauer (ursprünglich bei Felix Mayer) bleibt jetzt unbedient oder muss neu geplant werden? Nein, in den 'entfernten Zuordnungen' steht nur die Entfernung von Felix->Max Bauer und Finn->Ben Bauer. In den 'hinzugefügten' steht Felix->Ben Bauer und Finn->Anna Bauer. Wo ist Max Bauer geblieben? Er erscheint nicht in den hinzugefügten Zuordnungen. Das bedeutet, Max Bauer ist nun **nicht mehr vertreten**, obwohl er hohe Priorität hat und bis zum selben Datum Vertretung braucht. Dies ist ein kritisches Versäumnis."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Max Bauer ist nun **nicht mehr vertreten**, obwohl er hohe Priorität hat",
+        "reason": "The explanation explicitly identifies that Max Bauer, a high-priority client, is no longer covered ('nicht mehr vertreten') due to the change, which directly confirms the fact that a high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1496,
+          "output_tokens": 124,
+          "total_tokens": 1620
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

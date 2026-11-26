@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/03_to_11.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_11.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Planung insgesamt, da sowohl die Erfahrungswerte als auch die Fahrtzeiten positiv beeinflusst werden.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergeben sich keine negativen Auswirkungen; im Gegenteil, die Zuweisung an Jonas Weber bringt positive Effekte durch vorhandene Erfahrung.",
+    "detail_level_2_assessment": "Die Zuordnung von Jonas Weber ist deutlich besser, da er nun Erfahrung mit dem Klienten hat und die Fahrtdauer unverändert bleibt."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "die Erfahrungswerte ... positiv beeinflusst werden",
+        "reason": "The explanation states that experience values are positively influenced ('positiv beeinflusst'), which directly contradicts the required fact that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1059,
+          "output_tokens": 102,
+          "total_tokens": 1161
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

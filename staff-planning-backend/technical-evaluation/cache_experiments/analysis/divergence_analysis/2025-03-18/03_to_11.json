@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/03_to_11.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/03_to_11.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung mit 'eher ablehnen', während das Silver Label aufgrund der Regel 'high_priority_client_unassigned' strikt 'ablehnen' verlangt. Die Ground-Truth-Daten zeigen, dass zwei hochpriorisierte Klienten entfernt wurden, aber nur einer neu hinzugefügt wurde, was bedeutet, dass ein hochpriorisierter Klient unversorgt bleibt (oder die Deckung kritisch reduziert ist). Die LLM erkennt zwar den Verlust eines Hochprioritäts-Klienten ('geht ein hochpriorisierter Klient verloren'), stuft dies jedoch nicht als kritisches Problem ein, das eine sofortige Ablehnung rechtfertigt, sondern gewichtet stattdessen die positiven Aspekte (Fahrtzeit, Erfahrung) zu stark, was zu einem zu optimistischen Score führt."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-27/02_to_08.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/02_to_08.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "no_reason_found",
+    "explanation": "Die LLM bewertet die Änderung als 'eher ablehnen', weil sie den Verlust von Erfahrung bei hochpriorisierten Klienten (von 3 auf 2) überbewertet. Die Referenzrichtlinie besagt explizit, dass Erfahrung zwar wichtig ist, aber primär zählt, OB sich Mitarbeiter und Klient kennen, und weniger wie häufig. Da keine kritischen Probleme (wie unversorgte Hochprioritätsklienten oder extreme Fahrtzeiten >45 Min) vorliegen, wäre laut Silver Label 'eher akzeptieren' korrekt. Die LLM ignoriert zudem, dass die Fahrtzeiten insgesamt verbessert wurden."
+  }
+}

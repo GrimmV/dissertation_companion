@@ -1,0 +1,94 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 165,
+  "parent_index": 54,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/54_to_165.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung ist problematisch, da ein Klient mit hoher Priorität (Ben Bauer) durch einen Mitarbeiter mit geringerer Schulerfahrung bedient wird, während gleichzeitig ein anderer Hochprioritäts-Klient (Max Bauer) seinen erfahrenen Betreuer verliert. Zwar verbessert sich die Situation für Felix Mayer, aber der Verlust an Kontinuität und spezifischer Erfahrung bei Finn Zimmermann sowie der Umstieg auf einen mittelprioritären Klienten machen die Gesamtbilanz negativ.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten verschlechtert sich die Versorgungslage: Ben Bauer wechselt zu einem Mitarbeiter (Finn), der weniger Erfahrung an seiner bisherigen Schule hat, und Max Bauer verliert seine bestehende Zuordnung. Dies gefährdet die Qualität der Betreuung trotz stabiler Prioritätsabdeckung.",
+    "detail_level_2_assessment": "Besonders kritisch ist die Zuordnung von Finn Zimmermann zu Anna Bauer (mittel) statt Ben Bauer (hoch). Finn verlässt die Bauer-Schule, wo er 4 Tage Erfahrung hatte, und geht zur Schwarz-Schule. Obwohl er dort mehr allgemeine Erfahrung hat, wird die direkte Verbindung zum hohen Bedarf unterbrochen, ohne dass dies durch eine bessere Passung kompensiert wird.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (hoch) -> nachher: Anna Bauer (mittel)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (4 Tage Erfahrung) -> nachher: Schwarz-Schule (2 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (hoch, Schröder-Schule) -> nachher: Ben Bauer (hoch, Bauer-Schule)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (keine spezifische Erfahrungsangabe im Kontext der Hauptzuordnung, aber andere Schulen vorhanden) -> nachher: Bauer-Schule (8 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Finn Zimmermann: vorher Klient 'Ben Bauer' (Priorität: hoch) -> nachher Klient 'Anna Bauer' (Priorität: mittel); Felix Mayer: vorher Klient 'Max Bauer' (Priorität: hoch) -> nachher Klient 'Ben Bauer' (Priorität: hoch)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher keine Erfahrung mit 'Ben Bauer' (neuer Klient in removed-Liste impliziert durch Abwesenheit aus experience-Liste, aber Ben Bauer war dort zugewiesen) -> nachher keine Erfahrung mit 'Anna Bauer'; Felix Mayer: vorher keine Erfahrung mit 'Max Bauer' -> nachher keine Erfahrung mit 'Ben Bauer'",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher Schüler 'Bauer-Schule' (4 Tage Erfahrung laut Schulen-Dict? Nein, Finn hat bei Schulen: Bauer-Schule: 4) -> nachher Schüler 'Schwarz-Schule' (19 Tage Erfahrung). Felix Mayer: vorher Schüler 'Schröder-Schule (0)' (44 Tage Erfahrung) -> nachher Schüler 'Bauer-Schule' (22 Tage Erfahrung)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Keine expliziten Daten zur Fahrtzeit vorhanden, Annahme basierend auf Schulwechseln. Finn: Bauer-Schule -> Schwarz-Schule. Felix: Schröder-Schule(0) -> Bauer-Schule.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 440,
+        "total_tokens": 5218
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 344,
+        "total_tokens": 5243
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1595,
+        "output_tokens": 289,
+        "total_tokens": 1884
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/54_to_165.json"
+}

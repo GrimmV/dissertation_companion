@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/06_to_19.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_19.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da alle hochpriorisierten Klienten weiterhin bedient werden und keine kritischen Lücken entstehen. Es gibt jedoch negative Auswirkungen auf die Kontinuität der Betreuung bei mehreren Zuordnungen.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität wie Luisa Zimmermann, Nora Wolf und Jonas Wagner bleiben versorgt, wenngleich teilweise durch neue Mitarbeiter ohne bestehende Beziehung. Die Verfügbarkeit der eingesetzten Mitarbeiter reicht für die Anwesenheitszeiten aus.",
+    "detail_level_2_assessment": "Besonders problematisch ist die Zuordnung von Noah Peters zu Jonas Wagner sowie Tom Werner zu Moritz Köhler, da hier erfahrene Mitarbeiter (bzw. bekannte Kombinationen) durch solche ersetzt werden, die keine direkte Erfahrung mit diesen spezifischen Klienten haben, was das Risiko erhöht."
+  },
+  "facts": [
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses client continuity, staff experience, and availability, but makes no mention of commute times or travel duration thresholds.",
+        "token_usage": {
+          "input_tokens": 1135,
+          "output_tokens": 92,
+          "total_tokens": 1227
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

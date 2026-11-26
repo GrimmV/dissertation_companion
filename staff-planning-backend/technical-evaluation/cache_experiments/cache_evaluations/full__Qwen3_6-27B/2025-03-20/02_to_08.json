@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/02_to_08.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Planungslage für hochpriorisierte Klienten, da nun ein solcher Klient von einem Mitarbeiter ohne Schulerfahrung betreut wird. Zudem führt sie dazu, dass ein Mitarbeiter früher gehen muss als der Klient, was operationell problematisch ist.",
+    "detail_level_1_assessment": "Ein Hoch-Priorität-Klient wird nun von einem Mitarbeiter ohne Erfahrung mit der Schule versorgt, obwohl zuvor einer mit Erfahrung zugewiesen war. Dies stellt einen klaren Nachteil für die Versorgungsqualität dar.",
+    "detail_level_2_assessment": "Lina Walter erhält zwar mehr Klientenerfahrung, muss aber früher gehen als der Klient (um 1 Stunde und 15 Minuten), was zu einer unvollständigen Betreuung oder zusätzlichen Koordinationsaufwand führt.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:45 -> nachher: 13:45",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:45 -> nachher: 14:00",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit: vorher: 2:00 -> nachher: 5:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Hoch-Priorität-Klienten ohne Erfahrung: vorher: 0 -> nachher: 1, Hoch-Priorität-Klienten mit Erfahrung: vorher: 1 -> nachher: 0",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Hoch-Priorität-Klienten (teilweiser Zeitraum): vorher: 0 -> nachher: 1, Durchschnittlich früher: vorher: N/A -> nachher: -1:15",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2254,
+        "output_tokens": 241,
+        "total_tokens": 2495
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1392,
+        "output_tokens": 287,
+        "total_tokens": 1679
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1351,
+        "output_tokens": 188,
+        "total_tokens": 1539
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/02_to_08.json"
+}

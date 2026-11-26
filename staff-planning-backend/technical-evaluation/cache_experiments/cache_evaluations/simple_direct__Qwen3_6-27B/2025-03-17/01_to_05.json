@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 5,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/01_to_05.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung tauscht zwei Klienten mit niedriger Priorität aus, wodurch keine kritischen Versorgungslücken entstehen. Da Tom Werner bereits Erfahrung an der Becker-Schule hat und die Zeitfenster passen, ist die neue Zuordnung vertretbar.",
+    "detail_level_1_assessment": "Da beide betroffenen Klienten (Tom Herrmann und Charlotte Zimmermann) eine niedrige Priorität haben, wird das wichtigste Kriterium der hohen Prioritätsversorgung nicht beeinträchtigt.",
+    "detail_level_2_assessment": "Tom Werner kennt sich an der Becker-Schule bereits aus, was für die Betreuung von Charlotte Zimmermann vorteilhaft ist; zudem liegt seine Verfügbarkeit (bis 13:30 Uhr) hinter dem Ende des Anwesenheitszeitraums (15:25 Uhr), was jedoch bei niedriger Priorität tolerabel ist.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 2755,
+        "output_tokens": 205,
+        "total_tokens": 2960
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/01_to_05.json"
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/03_to_11.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/03_to_11.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist kritisch, da ein Klient mit hoher Priorität (Ben Bauer) zugunsten eines Klienten mit mittlerer Priorität vernachlässigt wird. Dies verstößt gegen das wichtigste Prinzip der Planung.",
+    "detail_level_1_assessment": "Für den Mitarbeiter Finn Zimmermann verschlechtert sich die Versorgungssituation erheblich, indem er einen hochpriorisierten Klienten verliert und stattdessen einen mittelpriorisierten übernimmt. Obwohl seine Erfahrungswerte steigen, wiegt der Verlust an Prioritätsdeckung schwerer.",
+    "detail_level_2_assessment": "Die spezifische Zuordnung von Finn Zimmermann ändert sich von Ben Bauer (Priorität: hoch) zu Niklas Koch (Priorität: mittel). Dieser Wechsel repräsentiert eine direkte Abweichung vom primären Ziel, hochpriorisierte Klienten zuerst zu bedienen."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "ein Klient mit hoher Priorität (Ben Bauer) ... vernachlässigt wird",
+        "reason": "The explanation explicitly states that a high-priority client (Ben Bauer) is neglected/lost due to the change, which directly matches the requirement that a high-priority client becomes unassigned or loses coverage.",
+        "token_usage": {
+          "input_tokens": 1144,
+          "output_tokens": 123,
+          "total_tokens": 1267
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 5,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/01_to_05.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Gesamterfahrungswerte, da Tom Werner seine etablierte Erfahrung verliert und stattdessen neue Zuordnungen ohne Vorkenntnisse eingeht. Zwar profitieren andere Mitarbeiter wie Tom Hoffmann von besserer Passgenauigkeit, doch der Verlust an Kontinuität bei Tom Werner ist das dominierende negative Kriterium.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten bleibt die Versorgung sichergestellt, jedoch geht bei Tom Werner die gesamte vorherige Erfahrung mit dem Klienten und der Schule verloren, was die Effizienz mindert. Die positiven Effekte bei anderen Mitarbeitern gleichen diesen spezifischen Nachteil nicht vollständig aus.",
+    "detail_level_2_assessment": "Tom Werner wechselt von einer Zuordnung mit signifikanter Erfahrung (Mayer-Schule: 58 Tage) zu einer neuen Schulzuordnung (Köhler-Schule: 16 Tage) ohne Klientenerfahrung, was einen deutlichen Qualitätsverlust im Vergleich zum Ausgangszustand darstellt.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Tom Mayer (bis 2025-03-25) -> nachher: Max Lehmann (bis 2025-03-25)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Tom Mayer -> nachher: Keine Erfahrung mit Max Lehmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Mayer-Schule (0) (58 Tage) -> nachher: Köhler-Schule (1) (16 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Clara Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Lehmann (bis 2025-03-25) -> nachher: Julian Hofmann (bis 2025-03-25)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Max Lehmann -> nachher: Keine Erfahrung mit Julian Hofmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (1) (5 Tage) -> nachher: Wagner-Schule (5 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (bis 2025-03-25) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Amelie Werner -> nachher: Keine Erfahrung mit Nora Wolf",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (24 Tage) -> nachher: Schmid-Schule (24 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Mia Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (bis 2025-03-26) -> nachher: Amelie Werner (bis 2025-03-25)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Nora Wolf -> nachher: Keine Erfahrung mit Amelie Werner",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (2 Tage) -> nachher: Schmid-Schule (2 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Julian Hofmann (bis 2025-03-25) -> nachher: Tom Mayer (bis 2025-03-25)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Julian Hofmann -> nachher: Erfahrung mit Tom Mayer (4 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Wagner-Schule (1 Tag) -> nachher: Mayer-Schule (0) (3 Tage)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Julian Hofmann (Priorität: hoch): vorher zugewiesen an Tom Hoffmann -> nachher zugewiesen an Clara Peters; Nora Wolf (Priorität: hoch): vorher zugewiesen an Mia Klein -> nachher zugewiesen an Marie Schröder",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: vorher Moritz Köhler (6 Tage Erfahrung) -> nachher Max Lehmann (0 Tage Erfahrung); Clara Peters: vorher Max Lehmann (0 Tage Erfahrung) -> nachher Julian Hofmann (0 Tage Erfahrung); Marie Schröder: vorher Amelie Werner (0 Tage Erfahrung) -> nachher Nora Wolf (0 Tage Erfahrung); Mia Klein: vorher Nora Wolf (0 Tage Erfahrung) -> nachher Amelie Werner (0 Tage Erfahrung); Tom Hoffmann: vorher Julian Hofmann (0 Tage Erfahrung) -> nachher Tom Mayer (4 Tage Erfahrung)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: vorher Lehmann-Schule (12 Tage) / Mayer-Schule (58 Tage) -> nachher Köhler-Schule (1) (16 Tage); Clara Peters: vorher Köhler-Schule (1) (5 Tage) -> nachher Wagner-Schule (5 Tage); Marie Schröder: vorher Schmid-Schule (24 Tage) -> nachher Schmid-Schule (24 Tage); Mia Klein: vorher Schmid-Schule (2 Tage) -> nachher Schmid-Schule (2 Tage); Tom Hoffmann: vorher Wagner-Schule (1 Tag) -> nachher Mayer-Schule (0) (3 Tage)",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 10679,
+        "output_tokens": 447,
+        "total_tokens": 11126
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 10800,
+        "output_tokens": 1162,
+        "total_tokens": 11962
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2255,
+        "output_tokens": 246,
+        "total_tokens": 2501
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/01_to_05.json"
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/02_to_09.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Versorgung von Hochprioritätsklienten, da Jonas Hoffmann nun von einer Mitarbeiterin mit Vorerfahrung betreut wird. Die negativen Auswirkungen auf andere Zuordnungen sind vorhanden, aber nicht kritisch.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ist die Auswirkung positiv, da Lina Walter Jonas Hoffmann weiterbetreut und somit Kontinuität gewährleistet bleibt. Dies entspricht dem wichtigsten Kriterium der Planung.",
+    "detail_level_2_assessment": "Die stärkste negative Einzelwirkung betrifft Jonas Weber, der Anton Peters verliert (wo er 3 Tage Erfahrung hatte) und stattdessen Hannah Schmidt ohne Erfahrung übernimmt. Da jedoch kein Hochprioritätsklient betroffen ist und die Schul-Erfahrung erhalten bleibt, ist dies vertretbar.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Hoffmann (Priorität hoch) -> nachher: Anton Peters (Priorität mittel)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (0 Tage Erfahrung) -> nachher: Schmid-Schule (0 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Jonas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Anton Peters (Priorität mittel) -> nachher: Hannah Schmidt (Priorität niedrig)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Anton Peters (3 Tage Erfahrung) -> nachher: Hannah Schmidt (0 Tage Erfahrung)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Hannah Schmidt (Priorität niedrig) -> nachher: Jonas Hoffmann (Priorität hoch)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Hannah Schmidt (0 Tage Erfahrung) -> nachher: Jonas Hoffmann (1 Tag Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Jonas Hoffmann (Priorität: hoch) wird nun von Lina Walter betreut statt von Niklas Mayer. Anton Peters (Priorität: mittel) wird nun von Niklas Mayer betreut statt von Jonas Weber. Hannah Schmidt (Priorität: niedrig) wird nun von Jonas Weber betreut statt von Lina Walter.",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Lina Walter hatte vorher 1 Tag Erfahrung mit Jonas Hoffmann, behält diese Zuordnung also bei (in der neuen Planung ist sie weiterhin für Jonas Hoffmann zuständig). Niklas Mayer hat keine spezifische Erfahrung mit Anton Peters erwähnt, übernimmt diesen jedoch. Jonas Weber hat 3 Tage Erfahrung mit Anton Peters, wechselt aber zu Hannah Schmidt (keine explizite Erfahrung genannt).",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Alle beteiligten Mitarbeiter haben Erfahrung an der Schmid-Schule (Niklas Mayer: 7 Tage, Jonas Weber: 3 Tage, Lina Walter: 3 Tage). Die Schulzuordnungen bleiben konsistent.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5533,
+        "output_tokens": 321,
+        "total_tokens": 5854
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 5654,
+        "output_tokens": 468,
+        "total_tokens": 6122
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1573,
+        "output_tokens": 195,
+        "total_tokens": 1768
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/02_to_09.json"
+}

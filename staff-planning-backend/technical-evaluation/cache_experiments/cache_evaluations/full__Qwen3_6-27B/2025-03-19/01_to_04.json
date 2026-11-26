@@ -1,0 +1,78 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 4,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/01_to_04.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einem Verlust an Kontinuität und Erfahrung bei der Betreuung, was negative Auswirkungen auf die Qualität hat. Die geringe Reduktion der Fahrtzeit rechtfertigt diesen Nachteil nicht.",
+    "detail_level_1_assessment": "Für den Klienten geht wertvolle Erfahrung verloren, da Julian Köhler weder den Klienten noch die Schule kennt, obwohl er dies zuvor tat. Dies ist besonders kritisch, wenn es sich um einen prioritären Fall handelt.",
+    "detail_level_2_assessment": "Die spezifische Zuordnung verliert den positiven Effekt der bestehenden Beziehung zwischen Mitarbeiter und Klient/Schule, während der Gewinn von 7 Minuten Fahrzeit vernachlässigbar ist.",
+    "änderungen": [
+      {
+        "ma": "Julian Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 9 min -> nachher: 2 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "durchschnitt: vorher: 9:00 -> nachher: 2:00",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "mit_erfahrung: vorher: 1 -> nachher: 0, ohne_erfahrung: vorher: 0 -> nachher: 1",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "mit_erfahrung: vorher: 1 -> nachher: 0, ohne_erfahrung: vorher: 0 -> nachher: 1",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2201,
+        "output_tokens": 210,
+        "total_tokens": 2411
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1276,
+        "output_tokens": 197,
+        "total_tokens": 1473
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1258,
+        "output_tokens": 172,
+        "total_tokens": 1430
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/01_to_04.json"
+}

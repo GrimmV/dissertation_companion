@@ -1,0 +1,68 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/02_to_08.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Planung durch den Einsatz eines erfahrenen Mitarbeiters, was besonders für Klienten mit hoher Priorität vorteilhaft ist. Es treten keine negativen oder kritischen Auswirkungen auf.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität stellt sich sicherzustellen, dass der Tagesplan kürzer ist als die Verfügbarkeit des Mitarbeiters; hier wird Finn Zimmermann eingesetzt, dessen Erfahrung positiv wirkt und die Versorgungssicherheit erhöht.",
+    "detail_level_2_assessment": "Die Zuordnung von Finn Zimmermann bringt einen klaren Vorteil: Er hat nun 2 Tage Erfahrung mit dem Klienten statt keiner zuvor, wodurch die Passgenauigkeit steigt – dies überwiegt den neutralen Effekt bei der Endzeit.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 2 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 9:30 -> nachher: 13:00",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "mit_erfahrung: vorher: 0 -> nachher: 1, ohne_erfahrung: vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "voller_zeitraum: hinzugefügt: 1, entfernt: 1 (Netto-Veränderung: 0)",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2207,
+        "output_tokens": 156,
+        "total_tokens": 2363
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1276,
+        "output_tokens": 152,
+        "total_tokens": 1428
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1182,
+        "output_tokens": 179,
+        "total_tokens": 1361
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/02_to_08.json"
+}

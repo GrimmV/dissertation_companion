@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/00_to_02.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Passgenauigkeit bei hochpriorisierten Klienten, da die Qualifikationsanforderungen und die bestehende Beziehungserfahrung ignoriert werden.",
+    "detail_level_1_assessment": "Zwei Klienten mit hoher Priorität (Sophie Meyer und Jonas Hoffmann) erhalten nun Mitarbeiter ohne spezifische Pflege-Qualifikation oder ohne vorherige direkte Betreuungserfahrung, was das Risiko für diese sensiblen Fälle erhöht.",
+    "detail_level_2_assessment": "Besonders kritisch ist die Zuordnung von Niklas Mayer zu Jonas Hoffmann: Der Klient benötigt 'pflege', der Mitarbeiter hat diese Qualifikation nicht und keine Erfahrung mit diesem Klienten, während er zuvor einen anderen hohen-Prioritäts-Klienten betreute.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 5994,
+        "output_tokens": 187,
+        "total_tokens": 6181
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/00_to_02.json"
+}

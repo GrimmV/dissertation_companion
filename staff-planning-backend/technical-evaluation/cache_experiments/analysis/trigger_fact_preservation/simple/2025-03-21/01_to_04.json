@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/01_to_04.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/01_to_04.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Planung durch den Verlust wichtiger Erfahrungen und eine niedrigere Klientenpriorität, obwohl sich der Vertretungszeitraum positiv verkürzt.",
+    "detail_level_1_assessment": "Für Tom Werner geht wertvolle Erfahrung mit der Lehmann-Schule und dem bekannten Klienten Moritz Köhler verloren, was das Risiko für Reibungsverluste erhöht.",
+    "detail_level_2_assessment": "Der Wechsel zu einem unbekannten Klienten (Charlotte Zimmermann) bei einer Schule mit minimaler Vorerfahrung (Becker-Schule) stellt einen deutlichen Qualitätsverlust gegenüber der vorherigen sicheren Zuordnung dar."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Der Wechsel zu einem unbekannten Klienten (Charlotte Zimmermann) bei einer Schule mit minimaler Vorerfahrung (Becker-Schule)",
+        "reason": "The explanation explicitly states that the change involves an unknown client and a school with minimal prior experience, which directly corresponds to the fact that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1091,
+          "output_tokens": 127,
+          "total_tokens": 1218
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

@@ -1,0 +1,79 @@
+{
+  "diff_key": "2025-03-17/03_to_11.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/03_to_11.json",
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/03_to_11.json",
+  "steps": {
+    "assignments_summary": {
+      "step": "assignments_summary",
+      "input": "vorher: | Mitarbeiter | Klient | Priorität | Klient Tag bis | Mitarbeiter Tag bis | Quali-Fit | Fahrtzeit | Erfahrung (Klient) | Erfahrung (Schule) | Klient nicht vertreten bis | Mitarbeiter kann vertreten bis |\n| ----------- | ------ | --------- | -------------- | ------------------- | --------- | --------- | ------------------ | ------------------ | -------------------------- | ------------------------------ |\n| Tom Werner | Niklas Hartmann | mittel | 13:00 | 13:30 | ✅ | 22 min ✅ | Keine | Keine | 2025-03-17 | 2025-03-17 \n| Niklas Weber | Moritz Köhler | mittel | 9:52 | 23:59 | ✅ | 4 min ✅ | 1 Tage | 1 Tage | 2025-03-17 | 2025-03-17 , nachher: | Mitarbeiter | Klient | Priorität | Klient Tag bis | Mitarbeiter Tag bis | Quali-Fit | Fahrtzeit | Erfahrung (Klient) | Erfahrung (Schule) | Klient nicht vertreten bis | Mitarbeiter kann vertreten bis |\n| ----------- | ------ | --------- | -------------- | ------------------- | --------- | --------- | ------------------ | ------------------ | -------------------------- | ------------------------------ |\n| Tom Werner | Moritz Köhler | mittel | 9:52 | 13:30 | ✅ | 8 min ✅ | 6 Tage | 12 Tage | 2025-03-17 | 2025-03-17 \n| Niklas Weber | Niklas Hartmann | mittel | 13:00 | 23:59 | ✅ | 15 min ✅ | Keine | Keine | 2025-03-17 | 2025-03-17 ",
+      "output": "[\n  {\n    \"ma\": \"Tom Werner\",\n    \"relevant_changes\": [\n      {\n        \"relevant_spalte\": \"Klient Tag bis\",\n        \"änderung\": \"vorher: 13:00 -> nachher: 9:52\",\n        \"effect\": \"positiv\"\n      },\n      {\n        \"relevant_spalte\": \"Erfahrung (Klient)\",\n        \"änderung\": \"vorher: Keine -> nachher: 6 Tage\",\n        \"effect\": \"positiv\"\n      }\n    ],\n    \"effect\": \"positiv\"\n  },\n  {\n    \"ma\": \"Niklas Weber\",\n    \"relevant_changes\": [\n      {\n        \"relevant_spalte\": \"Klient Tag bis\",\n        \"änderung\": \"vorher: 9:52 -> nachher: 13:00\",\n        \"effect\": \"negativ\"\n      },\n      {\n        \"relevant_spalte\": \"Fahrtzeit\",\n        \"änderung\": \"vorher: 4 min -> nachher: 15 min\",\n        \"effect\": \"neutral\"\n      }\n    ],\n    \"effect\": \"negativ\"\n  }\n]",
+      "clarity": {
+        "score": 10,
+        "explanation": "Die Ausgabe ist als JSON-Struktur extrem präzise und maschinenlesbar formatiert. Die relevanten Änderungen pro Mitarbeiter sind klar getrennt und die Effekte eindeutig benannt.",
+        "token_usage": {
+          "input_tokens": 1543,
+          "output_tokens": 58,
+          "total_tokens": 1601
+        }
+      },
+      "coherence": {
+        "score": 10,
+        "explanation": "Die Ausgabe extrahiert die Änderungen korrekt aus den Tabellen und bewertet sie kohärent basierend auf den gegebenen Regeln (z.B. ist eine frühere Endzeit für den Klienten positiv, da der Plan kürzer wird; die Erfahrungszunahme ist positiv). Die Logik der Effektbewertung stimmt exakt mit den Vorgaben überein.",
+        "token_usage": {
+          "input_tokens": 1567,
+          "output_tokens": 93,
+          "total_tokens": 1660
+        }
+      }
+    },
+    "statistics_summary": {
+      "step": "statistics_summary",
+      "input": "{\n  \"anzahl\": {\n    \"gesamt_vorher\": 17,\n    \"gesamt_nachher\": 17,\n    \"hinzugefügt\": 2,\n    \"entfernt\": 2\n  },\n  \"hoch\": {\n    \"felder\": {\n      \"Fahrtzeit in Minuten\": {\n        \"hinzugefügt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        },\n        \"entfernt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        }\n      },\n      \"Erfahrung mit dem Klienten\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Erfahrung mit der Schule\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Klienten-Priorität\": {\n        \"hinzugefügt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        },\n        \"entfernt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        }\n      },\n      \"Mitarbeiterverfügbarkeit in Tagen\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        }\n      },\n      \"Mitarbeiter muss früher gehen als der Klient\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        }\n      }\n    }\n  },\n  \"mittel\": {\n    \"felder\": {\n      \"Fahrtzeit in Minuten\": {\n        \"hinzugefügt\": {\n          \"durchschnitt\": \"11:30\",\n          \"max\": \"15:00\",\n          \"min\": \"8:00\"\n        },\n        \"entfernt\": {\n          \"durchschnitt\": \"13:00\",\n          \"max\": \"22:00\",\n          \"min\": \"4:00\"\n        }\n      },\n      \"Erfahrung mit dem Klienten\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 6\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 1\n        }\n      },\n      \"Erfahrung mit der Schule\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 12\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 1\n        }\n      },\n      \"Klienten-Priorität\": {\n        \"hinzugefügt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 2,\n            \"niedrig\": 0\n          }\n        },\n        \"entfernt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 2,\n            \"niedrig\": 0\n          }\n        }\n      },\n      \"Mitarbeiterverfügbarkeit in Tagen\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 2,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 2,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        }\n      },\n      \"Mitarbeiter muss früher gehen als der Klient\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 2,\n          \"teilweiser_zeitraum\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 2,\n          \"teilweiser_zeitraum\": 0\n        }\n      }\n    }\n  },\n  \"niedrig\": {\n    \"felder\": {\n      \"Fahrtzeit in Minuten\": {\n        \"hinzugefügt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        },\n        \"entfernt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        }\n      },\n      \"Erfahrung mit dem Klienten\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Erfahrung mit der Schule\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Klienten-Priorität\": {\n        \"hinzugefügt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        },\n        \"entfernt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        }\n      },\n      \"Mitarbeiterverfügbarkeit in Tagen\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        }\n      },\n      \"Mitarbeiter muss früher gehen als der Klient\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        }\n      }\n    }\n  }\n}",
+      "output": "{\n  \"relevant_changes\": [\n    {\n      \"relevant_feature\": \"Fahrtzeit in Minuten\",\n      \"änderung\": \"durchschnitt: vorher: '13:00' -> nachher: '11:30', max: vorher: '22:00' -> nachher: '15:00', min: vorher: '4:00' -> nachher: '8:00'\",\n      \"effect\": \"positiv\"\n    },\n    {\n      \"relevant_feature\": \"Erfahrung mit dem Klienten\",\n      \"änderung\": \"durchschnittlich_erfahrung: vorher: 1 -> nachher: 6\",\n      \"effect\": \"positiv\"\n    },\n    {\n      \"relevant_feature\": \"Erfahrung mit der Schule\",\n      \"änderung\": \"durchschnittlich_erfahrung: vorher: 1 -> nachher: 12\",\n      \"effect\": \"positiv\"\n    }\n  ],\n  \"effect\": \"positiv\"\n}",
+      "clarity": {
+        "score": 10,
+        "explanation": "Die Ausgabe ist extrem präzise und strukturiert. Sie filtert effektiv die irrelevanten Daten (hohe/niedrige Priorität mit Nullwerten) heraus und präsentiert die signifikanten Änderungen in den mittleren Prioritätskategorien klar und ohne Redundanzen.",
+        "token_usage": {
+          "input_tokens": 2977,
+          "output_tokens": 76,
+          "total_tokens": 3053
+        }
+      },
+      "coherence": {
+        "score": 10,
+        "explanation": "Die Ausgabe extrahiert korrekt die einzigen vorhandenen numerischen Daten aus der 'mittel'-Prioritäts-Kategorie der Eingabe und stellt die Veränderungen (Fahrtzeit, Erfahrung) präzise dar. Da keine anderen Kategorien relevante Werte enthalten, ist die Zusammenfassung vollständig und logisch konsistent.",
+        "token_usage": {
+          "input_tokens": 3001,
+          "output_tokens": 78,
+          "total_tokens": 3079
+        }
+      }
+    },
+    "assessment": {
+      "step": "assessment",
+      "input": "relevanteste Veränderungen: [{'ma': 'Tom Werner', 'relevant_changes': [{'relevant_spalte': 'Klient Tag bis', 'änderung': 'vorher: 13:00 -> nachher: 9:52', 'effect': 'positiv'}, {'relevant_spalte': 'Erfahrung (Klient)', 'änderung': 'vorher: Keine -> nachher: 6 Tage', 'effect': 'positiv'}], 'effect': 'positiv'}, {'ma': 'Niklas Weber', 'relevant_changes': [{'relevant_spalte': 'Klient Tag bis', 'änderung': 'vorher: 9:52 -> nachher: 13:00', 'effect': 'negativ'}, {'relevant_spalte': 'Fahrtzeit', 'änderung': 'vorher: 4 min -> nachher: 15 min', 'effect': 'neutral'}], 'effect': 'negativ'}], statistiken: [{'relevant_feature': 'Fahrtzeit in Minuten', 'änderung': \"durchschnitt: vorher: '13:00' -> nachher: '11:30', max: vorher: '22:00' -> nachher: '15:00', min: vorher: '4:00' -> nachher: '8:00'\", 'effect': 'positiv'}, {'relevant_feature': 'Erfahrung mit dem Klienten', 'änderung': 'durchschnittlich_erfahrung: vorher: 1 -> nachher: 6', 'effect': 'positiv'}, {'relevant_feature': 'Erfahrung mit der Schule', 'änderung': 'durchschnittlich_erfahrung: vorher: 1 -> nachher: 12', 'effect': 'positiv'}]",
+      "output": "{\n  \"score\": \"eher akzeptieren\",\n  \"general_assessment\": \"Die Änderung verbessert die Gesamteffizienz durch reduzierte Fahrtzeiten und erhöht die Erfahrungswerte, wobei der Nachteil für Niklas Weber durch die positiven Effekte für Tom Werner und das Systemgewicht überwogen wird.\",\n  \"detail_level_1_assessment\": \"Für hochpriorisierte Klienten ist keine direkte Verschlechterung erkennbar; stattdessen steigt die durchschnittliche Erfahrung mit Klient und Schule signifikant, was die Qualität der Betreuung stabilisiert oder verbessert.\",\n  \"detail_level_2_assessment\": \"Niklas Weber hat eine negative Auswirkung auf seine Arbeitszeit (Endzeit von 9:52 auf 13:00), jedoch bleibt die Fahrtzeit auch nach der Änderung gering (15 Minuten) und somit unkritisch, während Tom Werner deutlich profitiert.\"\n}",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist sehr klar strukturiert und präzise formuliert. Die Begründungen sind logisch nachvollziehbar und lassen sich für Fachpersonal schnell erfassen.",
+        "token_usage": {
+          "input_tokens": 1403,
+          "output_tokens": 55,
+          "total_tokens": 1458
+        }
+      },
+      "coherence": {
+        "score": 9,
+        "explanation": "Die Ausgabe leitet sich logisch aus den Eingabedaten ab: Sie interpretiert die Zeitangaben korrekt als Uhrzeiten (nicht Minuten), bewertet die Fahrtzeitänderung bei Niklas Weber basierend auf der Regel (<45 Min = neutral/unkritisch) und gewichtet die positiven Effekte für Tom Werner sowie die systemweiten Statistiken angemegen. Die Schlussfolgerung ist vollständig durch die Eingabe belegbar.",
+        "token_usage": {
+          "input_tokens": 1427,
+          "output_tokens": 107,
+          "total_tokens": 1534
+        }
+      }
+    }
+  }
+}

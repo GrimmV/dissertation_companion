@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/24_to_73.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/24_to_73.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Erfahrungswerte für beide Mitarbeiter, was positiv ist, jedoch wird Finn Zimmermann von einem hochpriorisierten Klienten zu einem niedrigpriorisierten umgeplant. Da keine kritischen Probleme entstehen und die Prioritätsversorgung insgesamt nicht gefährdet scheint (da Felix Mayer nun den anderen Hochprioritäten-Klienten übernimmt), ist die Änderung vertretbar.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten bleibt die Versorgung gewährleistet, da Felix Mayer weiterhin einen hohen Klienten betreut. Der Wechsel bei Finn Zimmermann betrifft primär den Verlust der Betreuung eines Hochprioritäten-Klienten zugunsten eines Niedrigprioritäten-Klienten, was zwar negativ wirkt, aber durch die gesteigerte Schul- und Klientenerfahrung kompensiert werden kann.",
+    "detail_level_2_assessment": "Bei Finn Zimmermann ist der Effekt am stärksten: Er verliert die Zuordnung zum hochpriorisierten Ben Bauer, gewinnt dafür jedoch signifikant an Erfahrung mit Lena Richter (von 0 auf 13 Tage) und der Klein-Schule. Dies stellt einen Trade-off zwischen Priorität und Effizienz/Erfahrung dar, wobei die erhöhte Passgenauigkeit durch Erfahrung die negative Prioritätsverschiebung teilweise ausgleicht."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Finn Zimmermann von einem hochpriorisierten Klienten zu einem niedrigpriorisierten umgeplant",
+        "reason": "The explanation explicitly states that Finn Zimmermann is reassigned from a high-priority client to a low-priority one, which directly confirms that a high-priority client loses coverage/assignment.",
+        "token_usage": {
+          "input_tokens": 1231,
+          "output_tokens": 125,
+          "total_tokens": 1356
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

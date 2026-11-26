@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/02_to_07.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung stellt einen neutralen Tausch dar, bei dem alle hochpriorisierten Klienten weiterhin bedient werden und keine kritischen Qualitätsverluste entstehen.",
+    "detail_level_1_assessment": "Alle Klienten mit hoher Priorität (Jonas Hoffmann, Sophie Meyer) bleiben in der Planung erhalten, sodass das wichtigste Kriterium erfüllt ist.",
+    "detail_level_2_assessment": "Der Wechsel von Finn Mayer zu Hannah Schmidt ist unkritisch, da es sich um eine niedrige Priorität handelt; Niklas Mayer übernimmt Sophie Meyer trotz fehlender Pflege-Qualifikation, was hier jedoch kein Hindernis ist.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 5994,
+        "output_tokens": 157,
+        "total_tokens": 6151
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/02_to_07.json"
+}

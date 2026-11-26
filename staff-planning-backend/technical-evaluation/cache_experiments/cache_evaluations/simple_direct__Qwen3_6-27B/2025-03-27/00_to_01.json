@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 1,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/00_to_01.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Versorgungssituation für einen Klienten mit hoher Priorität und ersetzt eine erfahrene Zuordnung durch eine ohne Vorerfahrung.",
+    "detail_level_1_assessment": "Der hochpriorisierte Klient Jonas Hoffmann wird nun von Emma Maier betreut, die zwar Schul-, aber keine spezifische Klientenerfahrung mit ihm hat, während Lina Walter (die ihn kennt) jetzt Laura Lehmann betreut. Zudem verliert Lukas Köhler seine bekannte Zuordnung Moritz Schneider zugunsten eines neuen Klienten.",
+    "detail_level_2_assessment": "Besonders kritisch ist die neue Zuordnung von Noah Meier zu Moritz Schneider: Noah Meier hat weder Erfahrung mit diesem Klienten noch an dieser Schule (Schmitt-Schule), was das Risiko erhöht, da Moritz Schneider mittlere Priorität hat und bisher von einem erfahrenen Mitarbeiter (Lukas Köhler) betreut wurde.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 12194,
+        "output_tokens": 224,
+        "total_tokens": 12418
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/00_to_01.json"
+}

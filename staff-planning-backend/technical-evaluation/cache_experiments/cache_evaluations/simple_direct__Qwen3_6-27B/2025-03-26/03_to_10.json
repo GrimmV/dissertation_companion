@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_10.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung stellt einen neutralen Austausch von Zuordnungen dar, bei dem alle Klienten weiterhin bedient werden und keine kritischen Prioritätsverletzungen auftreten. Zwar wird ein hochprioritärer Klient einem weniger erfahrenen Mitarbeiter zugeordnet, die zeitlichen Rahmenbedingungen bleiben jedoch intakt.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität bleibt die Versorgung gesichert; Nora Wolf (hoch) erhält zwar einen neuen Mitarbeiter ohne spezifische Erfahrung, aber innerhalb der verfügbaren Zeitfenster, während Luisa Zimmermann (hoch) nicht direkt betroffen ist.",
+    "detail_level_2_assessment": "Die stärkste negative Auswirkung liegt in der Neuzuordnung von Nora Wolf zu Noah Meier, da dieser weder Klient- noch Schulerfahrung besitzt, im Gegensatz zur vorherigen Zuordnung zu Emma Maier, welche sowohl Klient- als auch Schul-Erfahrung hatte.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 8854,
+        "output_tokens": 210,
+        "total_tokens": 9064
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/03_to_10.json"
+}

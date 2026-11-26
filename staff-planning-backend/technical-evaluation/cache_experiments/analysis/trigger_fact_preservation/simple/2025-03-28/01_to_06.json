@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/01_to_06.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Planungslage, da ein Mitarbeiter mit bestehender Erfahrung (Jonas Weber) einen Klienten mittlerer Priorität verliert und stattdessen einem Neuling zugeordnet wird, während der andere Mitarbeiter (Niklas Mayer) zwar aufsteigt, aber ohne Vorerfahrung beginnt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten gibt es keine direkten negativen Auswirkungen, da hier nur Klienten niedriger und mittlerer Priorität betroffen sind. Allerdings führt der Austausch dazu, dass Jonas Weber seine etablierte Beziehung zu Anton Peters aufgibt.",
+    "detail_level_2_assessment": "Die Zuweisung von Jonas Weber an Hannah Schmidt ist signifikant schlechter als zuvor, da er seine vorhandene Erfahrung mit Anton Peters verliert und nun einen neuen Klienten betreut, für den er keine Vorerfahrung hat."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "da er seine vorhandene Erfahrung mit Anton Peters verliert und nun einen neuen Klienten betreut, für den er keine Vorerfahrung hat",
+        "reason": "The explanation explicitly states that Jonas Weber loses his existing experience with a client and takes on a new client without prior experience, which directly corresponds to the fact that client familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1141,
+          "output_tokens": 130,
+          "total_tokens": 1271
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

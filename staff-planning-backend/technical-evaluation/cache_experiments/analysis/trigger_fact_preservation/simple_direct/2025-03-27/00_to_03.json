@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-27/00_to_03.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/00_to_03.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten weiterhin bedient werden und keine kritischen Prioritätsverletzungen auftreten. Es ergeben sich jedoch leichte Verschlechterungen bei der Passgenauigkeit von Erfahrungswerten und Verfügbarkeiten.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung sicher gewährleistet; Tom Lehmann deckt Jonas Hoffmann ab, Lina Walter Laura Lehmann. Bei mittel-priorisierten Klienten kommt es zu einem Austausch ohne gravierende Nachteile für die Gesamtversorgungssicherheit.",
+    "detail_level_2_assessment": "Besonders auffällig ist die Zuordnung von Leon Herrmann zu Moritz Schneider: Er hat weder Erfahrung mit dem Klienten noch mit dessen Schule (Schmitt-Schule), während er vorher Sarah Herrmann betreute, wo er sowohl Klient- als auch Schulerfahrung besaß. Zudem endet seine Verfügbarkeit um 16:00 Uhr, was knapp über der Anwesenheit des Klienten liegt, aber weniger Puffer bietet als zuvor."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Er hat weder Erfahrung mit dem Klienten noch mit dessen Schule (Schmitt-Schule), während er vorher Sarah Herrmann betreute, wo er sowohl Klient- als auch Schulerfahrung besaß.",
+        "reason": "The explanation explicitly states that Leon Herrmann has no experience with the client or school for his new assignment, whereas he previously had both. This directly confirms a substantial decrease in familiarity.",
+        "token_usage": {
+          "input_tokens": 1170,
+          "output_tokens": 142,
+          "total_tokens": 1312
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

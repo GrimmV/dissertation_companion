@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/06_to_19.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_19.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer kritischen Verschlechterung der Planungssicherheit, da mehrere hochpriorisierte Klienten nun von Mitarbeitern bedient werden, die weder Erfahrung mit dem Klienten noch mit der entsprechenden Schule haben.",
+    "detail_level_1_assessment": "Obwohl Tom Werner und Laura Meyer profitieren, leiden Noah Peters, Emma Maier und Lena Koch unter einem erheblichen Verlust an Kontinuität und Erfahrung bei der Betreuung ihrer zugewiesenen Personen.",
+    "detail_level_2_assessment": "Besonders problematisch ist die Zuweisung von Jonas Wagner an Noah Peters sowie von Lena Krüger an Emma Maier, da hier sowohl die kumulierte Erfahrung als auch das Vertrauensverhältnis komplett fehlen, was bei hoher Priorität ein hohes Risiko darstellt."
+  },
+  "facts": [
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses entirely on lack of experience, continuity, and trust relationships between staff and clients. It does not mention commute times, travel duration, or distance thresholds.",
+        "token_usage": {
+          "input_tokens": 1123,
+          "output_tokens": 101,
+          "total_tokens": 1224
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

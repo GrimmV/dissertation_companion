@@ -1,0 +1,111 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 3,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_03.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Gesamtsituation, da ein zusätzlicher Konflikt entsteht, bei dem ein Mitarbeiter früher gehen muss als der Klient, was die Servicequalität beeinträchtigt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ergeben sich keine direkten kritischen Probleme bezüglich der Abdeckungsdauer, jedoch wird die Effizienz durch den neuen Zeitkonflikt negativ beeinflusst.",
+    "detail_level_2_assessment": "Der signifikanteste negative Effekt ist das Hinzufügen eines Falls, in dem ein Mitarbeiter vor Ende des Kliententermins abtreten muss (von 1 auf 2 Vorkommnisse), während positive Aspekte wie erleichterte Endzeiten für einige Mitarbeiter dies nicht ausgleichen.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:45 -> nachher: 12:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Ben Schulz",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:05 -> nachher: 15:30",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Leon Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:30 -> nachher: 13:05",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 13:45",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage -> nachher: 2 Tage",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "'hinzugefügt' (voller_zeitraum): vorher: 1 -> nachher: 2, 'entfernt' (teilweiser_zeitraum): vorher: 1 -> nachher: 0",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2246,
+        "output_tokens": 109,
+        "total_tokens": 2355
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1647,
+        "output_tokens": 566,
+        "total_tokens": 2213
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1444,
+        "output_tokens": 182,
+        "total_tokens": 1626
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/00_to_03.json"
+}

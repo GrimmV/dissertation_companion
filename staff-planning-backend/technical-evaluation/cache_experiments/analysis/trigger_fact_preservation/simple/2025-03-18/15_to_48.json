@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/15_to_48.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/15_to_48.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Schul-Erfahrung für Finn Zimmermann, während die Prioritätsversorgung zwar erhalten bleibt, aber keine Verbesserung bietet. Da Finn bereits negative Effekte bei der Schule erfährt und nun auch einen Klienten mit niedrigerer Priorität betreut, überwiegen die Nachteile.",
+    "detail_level_1_assessment": "Für Finn Zimmermann ergibt sich eine klar negative Entwicklung: Er wechselt von einem hochpriorisierten Klienten (Ben Bauer) zu einem mittelpriorisierten (Anna Bauer) und verliert zudem an Erfahrung in der neuen Schule (Schwarz-Schule statt Bauer-Schule). Dies schwächt seine Positionierung ohne entsprechenden Gewinn.",
+    "detail_level_2_assessment": "Felix Mayer übernimmt Ben Bauer, was positiv ist, da dieser hochpriorisiert ist, doch er verlässt die Schröder-Schule (wo er lange gewirkt hat) zugunsten der Bauer-Schule – dies bringt ihm neue Erfahrungen, jedoch auf Kosten seiner bisherigen Kontinuität."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses reassignments of clients between staff members (e.g., Felix Mayer taking over Ben Bauer) and changes in school experience, but it does not state that any high-priority client becomes unassigned or loses coverage entirely. The focus is on staff workload and continuity, not on client abandonment.",
+        "token_usage": {
+          "input_tokens": 1181,
+          "output_tokens": 126,
+          "total_tokens": 1307
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

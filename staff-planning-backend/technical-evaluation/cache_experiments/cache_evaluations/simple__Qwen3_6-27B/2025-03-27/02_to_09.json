@@ -1,0 +1,153 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/02_to_09.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Abdeckung bei hochpriorisierten Klienten und reduziert die Erfahrungswerte mehrerer Mitarbeiter, ohne ausreichende Kompensation durch positive Effekte.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität werden teilweise schlechter bedient, da Lukas Köhler von einem Hochprioritäts-Klienten auf einen Mittelprioritäts-Klienten wechselt und Emily Herrmann ebenfalls ihre Zuweisung an einen Hochprioritäts-Klienten verliert. Zudem verlieren mehrere Mitarbeiter wertvolle Schul-Erfahrungen.",
+    "detail_level_2_assessment": "Besonders problematisch ist die Umstellung bei Leon Herrmann, der sowohl seine bisherige Schul-Erfahrung (Müller-Schule) als auch die Kontinuität zum bisherigen Klienten Sarah Herrmann verliert und stattdessen einen neuen Klienten ohne Vorerfahrung betreuen muss.",
+    "änderungen": [
+      {
+        "ma": "Lukas Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schwarz (bis 2025-03-28) -> nachher: Sarah Herrmann (bis 2025-03-27)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Hofmann-Schule (1 Tag) -> nachher: Müller-Schule (0 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Hoffmann (bis 2025-03-27) -> nachher: David Schwarz (bis 2025-03-28)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Jonas Hoffmann (1 Tag) -> nachher: David Schwarz (1 Tag)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Lehmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Julian Richter (bis 2025-03-27) -> nachher: Jonas Hoffmann (bis 2025-03-27)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Krüger-Schule (1 Tag) -> nachher: Schmid-Schule (0 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Leon Herrmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sarah Herrmann (bis 2025-03-27) -> nachher: Moritz Schneider (bis 2025-03-28)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Müller-Schule (3 Tage) -> nachher: Schmitt-Schule (0 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emily Herrmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Braun (bis 2025-03-28) -> nachher: Julian Richter (bis 2025-03-27)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Herrmann-Schule (1 Tag) -> nachher: Krüger-Schule (0 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Schneider (bis 2025-03-28) -> nachher: Lena Braun (bis 2025-03-28)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmitt-Schule (0 Tage) -> nachher: Herrmann-Schule (0 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Lukas Köhler: vorher Klient David Schwarz (Priorität: hoch) -> nachher Klient Sarah Herrmann (Priorität: mittel). Zuweisung Emma Köhler: vorher Klient Jonas Hoffmann (Priorität: hoch) -> nachher Klient David Schwarz (Priorität: hoch). Zuweisung Tom Lehmann: vorher Klient Julian Richter (Priorität: niedrig) -> nachher Klient Jonas Hoffmann (Priorität: hoch). Zuweisung Leon Herrmann: vorher Klient Sarah Herrmann (Priorität: mittel) -> nachher Klient Moritz Schneider (Priorität: mittel). Zuweisung Emily Herrmann: vorher Klient Lena Braun (Priorität: hoch) -> nachher Klient Julian Richter (Priorität: niedrig). Zuweisung Noah Meier: vorher Klient Moritz Schneider (Priorität: mittel) -> nachher Klient Lena Braun (Priorität: hoch).",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Lukas Köhler hat keine Erfahrung mit Sarah Herrmann. Emma Köhler hat Erfahrung mit David Schwarz (1 Tag). Tom Lehmann hat keine Erfahrung mit Jonas Hoffmann. Leon Herrmann hat keine Erfahrung mit Moritz Schneider. Emily Herrmann hat keine Erfahrung mit Julian Richter. Noah Meier hat keine Erfahrung mit Lena Braun.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Lukas Köhler hat keine Erfahrung mit Müller-Schule. Emma Köhler hat wenig Erfahrung mit Hofmann-Schule (2 Tage). Tom Lehmann hat keine Erfahrung mit Schmid-Schule. Leon Herrmann hat keine Erfahrung mit Schmitt-Schule. Emily Herrmann hat keine Erfahrung mit Krüger-Schule. Noah Meier hat keine Erfahrung mit Herrmann-Schule.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 11703,
+        "output_tokens": 459,
+        "total_tokens": 12162
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 11824,
+        "output_tokens": 1037,
+        "total_tokens": 12861
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2163,
+        "output_tokens": 215,
+        "total_tokens": 2378
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/02_to_09.json"
+}

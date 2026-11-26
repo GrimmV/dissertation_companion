@@ -1,0 +1,141 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 4,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/01_to_04.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert insgesamt die Versorgungssituation, da ein hochpriorisierter Klient nun bedient wird und zwei Mitarbeiter ihre Erfahrungswerte erhöhen. Der Nachteil für Tom Hoffmann ist durch den Verlust eines Hochprioritäts-Klienten gegeben, aber dies wird durch die positive Entwicklung bei Clara Peters kompensiert.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität werden besser berücksichtigt: Julian Hofmann (hoch) wird von Clara Peters übernommen, während Tom Hoffmann einen Niedrigprioritäts-Klienten erhält. Dies stellt sicher, dass der wichtigste Bedarf gedeckt ist.",
+    "detail_level_2_assessment": "Tom Werner profitiert stark durch neue Klienten- und Schulerfahrung (Moritz Köhler/Lehmann-Schule), was seine Kompetenz erhöht. Finn Bauer verliert zwar etwas Schulerfahrung, bleibt aber neutral im Gesamteffekt.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Tom Mayer (bis 2025-03-25) -> nachher: Moritz Köhler (bis 2025-03-27)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: keine Erfahrung mit Tom Mayer -> nachher: 6 Tage Erfahrung mit Moritz Köhler",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: keine spezifische Schulzuordnung genannt, aber Mayer-Schule(0) ist neu/unbekannt im Kontext der Haupterfahrung -> nachher: Lehmann-Schule (12 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Clara Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Lehmann (Priorität mittel, bis 2025-03-25) -> nachher: Julian Hofmann (Priorität hoch, bis 2025-03-25)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (1) (keine explizite Erfahrungseintrag für diese Schule in der Liste, nur allgemeine Schulen) -> nachher: Wagner-Schule (keine explizite Erfahrungseintrag für Wagner-Schule in schule_erfahrung, aber 5 Tage in 'schulen' dict)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "Information nicht direkt ausfahrbar ohne Koordinaten, aber Wechsel von Köhler-Schule zu Wagner-Schule.",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Finn Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Max Lehmann (bis 2025-03-25)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: keine Erfahrung mit Moritz Köhler -> nachher: keine Erfahrung mit Max Lehmann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (14 Tage in 'schulen') -> nachher: Köhler-Schule (1) (4 Tage in 'schulen')",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Julian Hofmann (Priorität hoch, bis 2025-03-25) -> nachher: Tom Mayer (Priorität niedrig, bis 2025-03-25)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: keine Erfahrung mit Julian Hofmann -> nachher: 4 Tage Erfahrung mit Tom Mayer",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Wagner-Schule (1 Tag Erfahrung) -> nachher: Mayer-Schule (0) (4 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Priorität: vorher: niedrig (Tom Mayer) -> nachher: mittel (Moritz Köhler), Priorität: vorher: mittel (Max Lehmann) -> nachher: hoch (Julian Hofmann)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tage: vorher: 0 -> nachher: 6 (Tom Werner/Moritz Köhler), Tage: vorher: 0 -> nachher: 4 (Tom Hoffmann/Tom Mayer)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tage: vorher: 0 -> nachher: 12 (Tom Werner/Lehmann-Schule), Tage: vorher: 0 -> nachher: 4 (Tom Hoffmann/Mayer-Schule (0))",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 8904,
+        "output_tokens": 269,
+        "total_tokens": 9173
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 9025,
+        "output_tokens": 1034,
+        "total_tokens": 10059
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2000,
+        "output_tokens": 211,
+        "total_tokens": 2211
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/01_to_04.json"
+}

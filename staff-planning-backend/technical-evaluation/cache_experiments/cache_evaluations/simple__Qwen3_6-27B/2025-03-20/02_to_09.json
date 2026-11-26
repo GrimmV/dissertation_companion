@@ -1,0 +1,152 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/02_to_09.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Versorgung eines hochpriorisierten Klienten (Jonas König) durch Lena Walter, was den wichtigsten Kriterium entspricht. Zwar verliert Lina Walter einen hohen Prioritäts-Klienten, gewinnt aber Erfahrung bei einem mittleren Klienten; netto ist der Effekt positiv aufgrund der hohen Priorität von Jonas König.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ergibt sich ein klarer Vorteil: Lena Walter übernimmt Jonas König (hoch), während sie zuvor Emily König (niedrig) betreute. Dies stellt sicher, dass ein wichtiger Klient besser bedient wird. Bei anderen Hochprioritäten bleibt die Situation stabil oder neutral.",
+    "detail_level_2_assessment": "Lena Walters neue Zuweisung zu Jonas König (hoch) ist trotz fehlender direkter Vorerfahrung vorteilhaft, da sie nun einen hochwertigen Klienten statt einem niedrig priorisierten betreut. Der Verlust von David Schneider (hoch) für Lina Walter wird durch ihre bereits vorhandene Erfahrung mit Amelie Werner (mittel) teilweise kompensiert, jedoch ist dies sekundär im Vergleich zur Verbesserung bei Jonas König.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Emily König (niedrig) -> nachher: Jonas König (hoch)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: keine Erfahrung mit Jonas König -> nachher: neue Klientenzuweisung",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Ben Schulz",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Anton Klein (mittel) -> nachher: Johanna Richter (mittel)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: keine Erfahrung mit Johanna Richter in dieser Zuordnung (hatte aber 1 Tag Erfahrung insgesamt) -> nachher: bekannte Klientin",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Leon Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Johanna Richter (mittel) -> nachher: Anton Klein (mittel)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: hatte Erfahrung mit Johanna Richter -> nachher: keine direkte Erfahrung mit Anton Klein",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas König (hoch) -> nachher: David Schneider (hoch)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: hatte Erfahrung mit Jonas König (2 Tage) -> nachher: hat Erfahrung mit David Schneider (2 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (hoch) -> nachher: Amelie Werner (mittel)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: keine spezifische Erfahrung mit David Schneider erwähnt (aber hohe Priorität Klient) -> nachher: hat Erfahrung mit Amelie Werner (1 Tag)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Lena Walter: vorher: Emily König (0 Tage) -> nachher: Jonas König (0 Tage), Ben Schulz: vorher: Anton Klein (0 Tage) -> nachher: Johanna Richter (1 Tag), Leon Hoffmann: vorher: Johanna Richter (1 Tag) -> nachher: Anton Klein (0 Tage), Emma Maier: vorher: Jonas König (2 Tage) -> nachher: David Schneider (2 Tage), Lina Walter: vorher: David Schneider (0 Tage) -> nachher: Amelie Werner (1 Tag)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Lena Walter: vorher: Schmid-Schule (5 Tage) -> nachher: Schmid-Schule (5 Tage), Ben Schulz: vorher: Meier-Schule (4 Tage) -> nachher: Meier-Schule (4 Tage), Leon Hoffmann: vorher: Meier-Schule (9 Tage) -> nachher: Meier-Schule (9 Tage), Emma Maier: vorher: Schmid-Schule (18 Tage) -> nachher: Schmid-Schule (18 Tage), Lina Walter: vorher: Schmid-Schule (2 Tage) -> nachher: Schmid-Schule (2 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 9485,
+        "output_tokens": 487,
+        "total_tokens": 9972
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 9606,
+        "output_tokens": 759,
+        "total_tokens": 10365
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1917,
+        "output_tokens": 259,
+        "total_tokens": 2176
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/02_to_09.json"
+}

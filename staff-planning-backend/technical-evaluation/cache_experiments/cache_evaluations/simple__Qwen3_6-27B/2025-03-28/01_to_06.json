@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 6,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/01_to_06.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verschlechtert die Planungslage, da ein Mitarbeiter mit bestehender Erfahrung (Jonas Weber) einen Klienten mittlerer Priorität verliert und stattdessen einem Neuling zugeordnet wird, während der andere Mitarbeiter (Niklas Mayer) zwar aufsteigt, aber ohne Vorerfahrung beginnt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten gibt es keine direkten negativen Auswirkungen, da hier nur Klienten niedriger und mittlerer Priorität betroffen sind. Allerdings führt der Austausch dazu, dass Jonas Weber seine etablierte Beziehung zu Anton Peters aufgibt.",
+    "detail_level_2_assessment": "Die Zuweisung von Jonas Weber an Hannah Schmidt ist signifikant schlechter als zuvor, da er seine vorhandene Erfahrung mit Anton Peters verliert und nun einen neuen Klienten betreut, für den er keine Vorerfahrung hat.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Hannah Schmidt -> nachher: Neue Klientenbeziehung zu Anton Peters",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (7 Tage) -> nachher: Schmid-Schule (7 Tage, aber neuer Kontext durch neuen Klienten)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Jonas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 3 Tage Erfahrung mit Anton Peters -> nachher: Keine Erfahrung mit Hannah Schmidt",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (3 Tage) -> nachher: Schmid-Schule (3 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Niklas Mayer: vorher Klient Hannah Schmidt (Priorität: niedrig) -> nachher Klient Anton Peters (Priorität: mittel). Zuweisung Jonas Weber: vorher Klient Anton Peters (Priorität: mittel) -> nachher Klient Hannah Schmidt (Priorität: niedrig)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Jonas Weber hat Erfahrung mit Anton Peters (3 Tage), verliert diese Zuweisung. Niklas Mayer hat keine Erfahrung mit Anton Peters.",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Niklas Mayer hat Erfahrung mit Schmitz-Schule (2 Tage), wird nun Schmid-Schule zugewiesen (keine explizite Erfahrungseintrag für Schmid-Schule in seiner Liste, aber Schulwert 7). Jonas Weber behält die Zuweisung zur Schmid-Schule (Wegfall von Anton Peters, Hinzufügen von Hannah Schmidt, beide gehen zur Schmid-Schule).",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 3985,
+        "output_tokens": 303,
+        "total_tokens": 4288
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4106,
+        "output_tokens": 325,
+        "total_tokens": 4431
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1451,
+        "output_tokens": 211,
+        "total_tokens": 1662
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/01_to_06.json"
+}

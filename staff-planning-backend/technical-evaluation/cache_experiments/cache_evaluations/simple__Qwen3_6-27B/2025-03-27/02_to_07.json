@@ -1,0 +1,120 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/02_to_07.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verbessert zwar die Situation für Lukas Köhler, führt jedoch zu negativen Auswirkungen bei Emma Köhler und Emma Maier, insbesondere durch neue Klientenzuweisungen ohne vorherige Erfahrung.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung stabil, da keine kritischen Lücken entstehen, aber die Erfahrungswerte verschlechtern sich teilweise.",
+    "detail_level_2_assessment": "Emma Maier erhält einen neuen Klienten (Jonas Hoffmann), was aufgrund fehlender Vorerfahrung ein negatives Risiko darstellt.",
+    "änderungen": [
+      {
+        "ma": "Lukas Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-28 -> nachher: 2025-03-27",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit David Schwarz -> nachher: Keine neue Erfahrung, aber Max Hartmann war bereits bekannt",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Hofmann-Schule -> nachher: Hofmann-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-28",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Erfahrung mit Jonas Hoffmann -> nachher: Erfahrung mit David Schwarz (bereits vorhanden)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule -> nachher: Hofmann-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-27",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Erfahrung mit Hannah Schmidt -> nachher: Neue Klient Jonas Hoffmann",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule -> nachher: Schmid-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5877,
+        "output_tokens": 128,
+        "total_tokens": 6005
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 5998,
+        "output_tokens": 646,
+        "total_tokens": 6644
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1523,
+        "output_tokens": 144,
+        "total_tokens": 1667
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/02_to_07.json"
+}

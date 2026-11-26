@@ -1,0 +1,126 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 12,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/03_to_12.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "ablehnen",
+    "general_assessment": "Die Änderung führt zu einer kritischen Unterversorgung eines hochpriorisierten Klienten, da Clara Peters ihre Verfügbarkeit überschreitet.",
+    "detail_level_1_assessment": "Während Tom Werner von einem Zeitkonflikt befreit wird, entsteht bei Clara Peters ein schwerwiegender Konflikt: Sie muss um 14:00 Uhr gehen, während der ihr zugewiesene Hochprioritäts-Klient Julian Hofmann bis 15:00 Uhr betreut werden muss.",
+    "detail_level_2_assessment": "Die Zuweisung von Clara Peters zu Julian Hofmann ist inakzeptabel, da die Mitarbeiterverfügbarkeit (bis 14:00) kürzer ist als der Betreuungsbedarf des Klienten (bis 15:00), was gegen die zwingende Regel für hohe Prioritäten verstößt.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Julian Hofmann (bis 2025-03-25) -> nachher: Max Lehmann (bis 2025-03-25)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Wagner-Schule (16 Tage Erfahrung) -> nachher: Köhler-Schule (1) (16 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Clara Peters",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Lehmann (bis 2025-03-25) -> nachher: Julian Hofmann (bis 2025-03-25)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (1) (5 Tage Erfahrung) -> nachher: Wagner-Schule (5 Tage Erfahrung)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (bis 2025-03-25) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (24 Tage Erfahrung) -> nachher: Schmid-Schule (24 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Mia Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (bis 2025-03-26) -> nachher: Amelie Werner (bis 2025-03-25)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (2 Tage Erfahrung) -> nachher: Schmid-Schule (2 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Tom Werner: vorher Klient Julian Hofmann (Priorität: hoch) -> nachher Klient Max Lehmann (Priorität: mittel); Clara Peters: vorher Klient Max Lehmann (Priorität: mittel) -> nachher Klient Julian Hofmann (Priorität: hoch)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: vorher Erfahrung mit Moritz Köhler (6 Tage), keine direkte Zuordnung zu Julian Hofmann erwähnt, aber Wechsel weg von ihm; Nachher Zuweisung zu Max Lehmann (keine explizite Erfahrungseintragung in der Liste, impliziert neu oder gering). Clara Peters: vorher Zuweisung zu Max Lehmann (keine Erfahrungseintrag für diesen spezifischen Klienten in der Kurzliste, nur Luisa Zimmermann), Nachher Zuweisung zu Julian Hofmann (keine Erfahrungseintrag). Marie Schröder: vorher Amelie Werner (neue Zuweisung?), Nachher Nora Wolf. Mia Klein: vorher Nora Wolf (hohe Priorität), Nachher Amelie Werner.",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: vorher Wagner-Schule (16 Tage Erfahrung) -> nachher Köhler-Schule (1) (16 Tage Erfahrung). Clara Peters: vorher Köhler-Schule (1) (5 Tage Erfahrung) -> nachher Wagner-Schule (5 Tage Erfahrung). Marie Schröder: vorher Schmid-Schule (24 Tage Erfahrung) -> nachher Schmid-Schule (bleibt gleich? Nein, Klient wechselt zu Nora Wolf, Schule bleibt Schmid-Schule. Warte, Marie Schröder war bei Amelie Werner (Schmid-Schule), jetzt bei Nora Wolf (Schmid-Schule). Also Schule bleibt gleich. Mia Klein: vorher Schmid-Schule (2 Tage Erfahrung) -> nachher Schmid-Schule (bleibt gleich).",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Tom Werner: Verfügbar bis 13.5 Uhr. Neuer Klient Max Lehmann Anwesenheit bis 12.83 Uhr. Passt. Alter Klient Julian Hofmann bis 15.0 Uhr. Tom Werner wäre hier überarbeitet gewesen (13.5 < 15.0)? Ja, das war ein Problem im alten Plan! Jetzt ist es besser. Clara Peters: Verfügbar bis 14.0 Uhr. Neuer Klient Julian Hofmann bis 15.0 Uhr. Das ist ein Problem! Mitarbeiter muss um 14.0 gehen, Klient braucht Betreuung bis 15.0. Alt: Max Lehmann bis 12.83 Uhr. Da passte es. Also hier verschlechtert sich die Situation massiv für einen Hochprioritäts-Klienten.",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 8633,
+        "output_tokens": 701,
+        "total_tokens": 9334
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 8754,
+        "output_tokens": 714,
+        "total_tokens": 9468
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2148,
+        "output_tokens": 203,
+        "total_tokens": 2351
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/03_to_12.json"
+}

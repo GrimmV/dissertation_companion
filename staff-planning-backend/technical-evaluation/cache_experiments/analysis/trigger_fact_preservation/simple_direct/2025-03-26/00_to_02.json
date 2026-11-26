@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/00_to_02.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/00_to_02.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass zwei Klienten mit hoher Priorität (Luisa Zimmermann und Lena Krüger) von Mitarbeitern übernommen werden, die weder spezifische Klientenerfahrung noch relevante Schulerfahrung in deren Schulen haben, was das Risiko für diese sensiblen Fälle erhöht.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität erhalten Zuordnungen zu Mitarbeitern ohne Vorerfahrung, während im ursprünglichen Plan teilweise erfahrene Mitarbeiter oder zumindest solche mit besserer Passung eingesetzt wurden; dies stellt eine Verschlechterung der Versorgungsqualität für die wichtigste Gruppe dar.",
+    "detail_level_2_assessment": "Insbesondere die neue Zuordnung von Tom Werner zu Luisa Zimmermann ist kritisch, da er keinerlei Erfahrung mit dieser Klientin oder der Braun-Schule hat, obwohl er zuvor Moritz Köhler betreute, bei dem er sowohl Klienten- als auch Schulerfahrung besaß."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "zwei Klienten ... von Mitarbeitern übernommen werden, die weder spezifische Klientenerfahrung noch relevante Schulerfahrung in deren Schulen haben",
+        "reason": "The explanation explicitly states that high-priority clients are assigned to employees lacking specific client and school experience, which directly communicates the substantial decrease in familiarity.",
+        "token_usage": {
+          "input_tokens": 1149,
+          "output_tokens": 120,
+          "total_tokens": 1269
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

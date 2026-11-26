@@ -1,0 +1,125 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 6,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/01_to_06.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da die Versorgung der hochpriorisierten Klienten durch einen Austausch zwischen Julian Köhler und Finn Mayer sichergestellt bleibt, obwohl Leon Richter eine Abwertung erfährt.",
+    "detail_level_1_assessment": "Für die hochpriorisierten Klienten Nora Wolf und David Schwarz ergibt sich kein Nachteil, da beide weiterhin von Mitarbeitern bedient werden, wobei Julian Köhler nun direkt für Nora Wolf zuständig ist.",
+    "detail_level_2_assessment": "Der Hauptnachteil liegt bei Leon Richter, der von einem Hochprioritäts-Klienten (David Schwarz) zu einem Mittelprioritäts-Klienten (Noah Huber) wechselt; dies wird jedoch durch seine bestehende Erfahrung mit Noah Huber und der Mayer-Schule teilweise kompensiert.",
+    "änderungen": [
+      {
+        "ma": "Julian Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sarah Herrmann (Priorität: mittel) -> nachher: Nora Wolf (Priorität: hoch)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Müller-Schule (1 Tag Erfahrung) -> nachher: Schmid-Schule (0 Tage Erfahrung)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: ~9 Min (Müller-Schule) -> nachher: ~5 Min (Schmid-Schule)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Leon Richter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schwarz (Priorität: hoch) -> nachher: Noah Huber (Priorität: mittel)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Unbekannt/Neu -> nachher: Noah Huber (10 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Hofmann-Schule (Unbekannte Erfahrung, aber hohe Priorität Klient) -> nachher: Mayer-Schule (10 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Finn Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (Priorität: hoch) -> nachher: David Schwarz (Priorität: hoch)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (1 Tag Erfahrung) -> nachher: Hofmann-Schule (Unbekannte Erfahrung)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Schmid-Schule -> nachher: Hofmann-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung Julian Köhler: vorher Klient Sarah Herrmann (Priorität: mittel) -> nachher Klient Nora Wolf (Priorität: hoch); Zuweisung Finn Mayer: vorher Klient Nora Wolf (Priorität: hoch) -> nachher Klient David Schwarz (Priorität: hoch)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Julian Köhler bei Nora Wolf: vorher keine Erfahrung -> nachher keine Erfahrung; Leon Richter bei Noah Huber: vorher 10 Tage Erfahrung -> nachher 10 Tage Erfahrung; Finn Mayer bei David Schwarz: vorher keine Erfahrung -> nachher keine Erfahrung",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Julian Köhler bei Schmid-Schule: vorher keine spezifische Schul-Erfahrung gelistet (nur Müller-Schule), Wert in Schulen-Dict ist niedrig (5) -> nachher gleiche Situation; Leon Richter bei Mayer-Schule: vorher 10 Tage Erfahrung -> nachher 10 Tage Erfahrung; Finn Mayer bei Hofmann-Schule: vorher keine spezifische Schul-Erfahrung gelisted, Wert in Schulen-Dict ist moderat (34) -> nachher gleiche Situation",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Keine expliziten Änderungen der Fahrtzeiten angegeben, aber Wechsel der Schulen impliziert neue Routen. Da keine konkreten Fahrtdauern >45 Min genannt sind, bleibt dies neutral bis leicht negativ falls Umwege entstehen.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 6122,
+        "output_tokens": 427,
+        "total_tokens": 6549
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 6243,
+        "output_tokens": 659,
+        "total_tokens": 6902
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1822,
+        "output_tokens": 190,
+        "total_tokens": 2012
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/01_to_06.json"
+}

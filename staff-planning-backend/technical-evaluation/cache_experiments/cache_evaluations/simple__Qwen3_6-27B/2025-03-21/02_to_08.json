@@ -1,0 +1,104 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/02_to_08.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Gesamtsituation durch eine höhere Prioritätsabdeckung und bessere Schulerfahrung, wird jedoch durch einen kritischen Verfügbarkeitskonflikt bei Tom Werner getrübt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist die Versorgung optimiert, da Julian Hofmann (hohe Priorität) nun zugewiesen wird. Allerdings entsteht ein kritisches Problem bei Tom Werner, dessen Verfügbarkeit um 30 Minuten kürzer ist als die Anwesenheit des Klienten.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Tom Werner zu Julian Hofmann besteht ein direkter Konflikt: Der Mitarbeiter muss 30 Minuten vor Ende der Klientenanwesenheit gehen, was gegen das Prinzip verstößt, dass der Plan innerhalb der Verfügbarkeit liegen muss.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Charlotte Zimmermann (neuer Klient) -> nachher: Julian Hofmann (neuer Klient)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Becker-Schule (1 Tag Erfahrung) -> nachher: Wagner-Schule (keine explizite Erfahrungseintragung, aber Schule bekannt)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-24 -> nachher: 2025-03-24",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Max König",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Julian Hofmann (neuer Klient) -> nachher: Nora Schmid (neuer Klient)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Wagner-Schule (3 Tage Erfahrung) -> nachher: Neumann-Schule (12 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-24 -> nachher: 2025-03-25",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Tom Werner: Klient-Priorität von 'niedrig' (Charlotte Zimmermann) auf 'hoch' (Julian Hofmann), Max König: Klient-Priorität von 'hoch' (Julian Hofmann) auf 'mittel' (Nora Schmid)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: Erfahrung mit Julian Hofmann von 0 Tage auf 0 Tage (neue Zuordnung, keine Vorerfahrung), Max König: Erfahrung mit Nora Schmid von 0 Tage auf 0 Tage (neue Zuordnung, keine Vorerfahrung). Tom Werner verliert Erfahrung mit Charlotte Zimmermann (0 Tage zuvor auch neu/unbekannt in der Liste, aber Priorität war niedrig). Wichtig ist hier der Wechsel der Personen.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: Schule von Becker-Schule (1 Tag Erfahrung) zu Wagner-Schule (16 Tage Erfahrung im Profil, aber spezifische Erfahrung nicht explizit hoch, jedoch höher als bei Becker?), Max König: Schule von Wagner-Schule (3 Tage Erfahrung im Profil? Nein, Max hat 3 Tage bei Wagner-Schule im Schulprofil, aber keine spezifische 'schule_erfahrung' Eintrag für Wagner, nur Huber/Hoffmann/Schröder. Nora Schmid ist Neumann-Schule, Max hat dort 12 Tage Erfahrung im Profil.) -> Korrektur: Tom Werner hat bei Becker-Schule 1 Tag Erfahrung, bei Wagner-Schule steht im Profil 16 Punkte/Wert? Die Datenstruktur zeigt 'schulen' als Dict mit Werten. Bei Tom: Becker=15, Wagner=16. Also leicht mehr Erfahrung/Passung bei Wagner. Max König: Von Wagner-Schule (Wert 3 im Profil) zu Neumann-Schule (Wert 12 im Profil). Hier steigt die Passung/Erfahrung deutlich.",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Tom Werner: Verfügbar bis 13.5 Uhr. Julian Hofmann Anwesenheit bis 14.0 Uhr. Mitarbeiter muss 0.5 Stunden früher gehen. Max König: Verfügbar bis ~24 Uhr. Nora Schmid Anwesenheit bis ~12.58 Uhr. Mitarbeiter bleibt länger da als nötig (kein Problem). Vorher: Tom Werner hatte Charlotte Zimmermann (bis 11.5 Uhr), also OK. Max König hatte Julian Hofmann (bis 14.0 Uhr), verfügbar bis 24 Uhr, also OK.",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4813,
+        "output_tokens": 658,
+        "total_tokens": 5471
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4934,
+        "output_tokens": 463,
+        "total_tokens": 5397
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1908,
+        "output_tokens": 194,
+        "total_tokens": 2102
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/02_to_08.json"
+}

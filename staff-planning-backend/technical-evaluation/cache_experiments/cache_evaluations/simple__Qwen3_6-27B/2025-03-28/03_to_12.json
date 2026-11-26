@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 12,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_12.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da der hochpriorisierte Klient Jonas Hoffmann nun einem Mitarbeiter (Niklas Mayer) zugewiesen wird, während die Abnahme bei Lina Walter durch einen Niedrigprioritäts-Klienten kompensiert wird. Zwar geht Erfahrung verloren, aber das Kriterium der Prioritätsversorgung wird verbessert.",
+    "detail_level_1_assessment": "Für hohe Priorität Klienten verbessert sich die Situation, da Jonas Hoffmann (hoch) jetzt von Niklas Mayer bedient wird, anstatt dass Lina Walter ihn bediente und dafür Hannah Schmidt (niedrig) übernimmt. Die Versorgung der wichtigsten Fälle steht im Vordergrund.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Lina Walter verschlechtert sich die Lage negativ, da sie vom Hochprioritäts-Klienten Jonas Hoffmann zum Niedrigprioritäts-Klienten Hannah Schmidt wechselt und dabei ihre geringe bestehende Erfahrung verliert. Dies ist jedoch akzeptabel, da Niklas Mayer den Hochprioritätsfall übernimmt.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Anton Peters (Priorität: mittel) -> nachher: Jonas Hoffmann (Priorität: hoch)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Jonas Hoffmann -> nachher: Neue Klientenzuweisung",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Jonas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Hannah Schmidt (Priorität: niedrig) -> nachher: Anton Peters (Priorität: mittel)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 3 Tage Erfahrung mit Hannah Schmidt -> nachher: Bekannter Klient (Anton Peters), aber neue Kombination in diesem Kontext",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Hoffmann (Priorität: hoch, Qualifikation: pflege) -> nachher: Hannah Schmidt (Priorität: niedrig, keine speziellen Qualifikationen)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tag Erfahrung mit Jonas Hoffmann -> nachher: Neue Klientenzuweisung (Hannah Schmidt)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung: vorher: Anton Peters (mittel), Hannah Schmidt (niedrig), Jonas Hoffmann (hoch) -> nachher: Jonas Hoffmann (hoch), Anton Peters (mittel), Hannah Schmidt (niedrig)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Niklas Mayer: vorher Sophie Meyer (2 Tage) -> nachher Jonas Hoffmann (0 Tage); Jonas Weber: vorher Hannah Schmidt (unbekannt/0) -> nachher Anton Peters (3 Tage); Lina Walter: vorher Jonas Hoffmann (1 Tag) -> nachher Hannah Schmidt (unbekannt/0)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Alle Mitarbeiter bleiben an derselben Schule (Schmid-Schule). Erfahrungswerte ändern sich nicht signifikant in Bezug auf die Schulzuordnung.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5533,
+        "output_tokens": 276,
+        "total_tokens": 5809
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 5654,
+        "output_tokens": 488,
+        "total_tokens": 6142
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1548,
+        "output_tokens": 240,
+        "total_tokens": 1788
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/03_to_12.json"
+}

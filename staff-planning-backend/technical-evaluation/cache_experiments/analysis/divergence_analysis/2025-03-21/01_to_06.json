@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-21/01_to_06.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/01_to_06.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM bewertet die Änderung als 'eher akzeptieren', während das Silver Label aufgrund eines substantiellen Erfahrungsverlusts ('experience_drop_substantial') 'eher ablehnen' lautet. Die LLM überschätzt den positiven Effekt der reduzierten Fahrtzeiten und ignoriert dabei den signifikanten Verlust an Erfahrung bei mittel-priorisierten Klienten (von 6 auf 0 Tage), was laut Richtlinie ein klarer negativer Effekt ist. Zudem gewichtet die LLM die neuen Erfahrungen bei hoch-priorisierten Klienten übermäßig stark, um den negativen Aspekt auszugleichen, obwohl die Richtlinie betont, dass Erfahrung vor allem relevant ist, wenn Mitarbeiter und Klient sich bereits kennen (was hier oft nicht der Fall ist oder verloren geht)."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/15_to_46.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/15_to_46.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist problematisch, da Finn Zimmermann von einem hochpriorisierten Klienten zu einem niedrigpriorisierten gewechselt wird, was gegen das wichtigste Kriterium verstößt. Zwar verbessert sich seine Erfahrungssituation, doch die Prioritätsverschlechterung überwiegt.",
+    "detail_level_1_assessment": "Für Mitarbeiter mit hoher Verantwortung wie Finn Zimmermann führt der Wechsel vom hochpriorisierten Ben Bauer zum niedrigpriorisierten Lena Richter zu einer deutlichen Verschlechterung der Versorgungssicherheit für kritische Fälle.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Finn Zimmermann geht die Bedienung eines Hochrisiko-Klienten verloren; obwohl er nun bekannte Erfahrung mit Lena Richter hat, ist die Nichtversorgung des hohen Bedarfs bei Ben Bauer (der stattdessen von Felix Mayer übernommen wird) ein signifikanter Nachteil."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "geht die Bedienung eines Hochrisiko-Klienten verloren",
+        "reason": "The explanation explicitly states that the service of a high-risk (high-priority) client is lost ('verloren'), which directly corresponds to the fact that a high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1144,
+          "output_tokens": 118,
+          "total_tokens": 1262
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

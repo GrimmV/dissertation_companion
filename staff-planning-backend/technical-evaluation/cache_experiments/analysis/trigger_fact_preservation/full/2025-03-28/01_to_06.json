@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/01_to_06.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Qualität der Zuordnungen leicht, da eine Zuordnung mit bestehender Klientenerfahrung durch eine ohne ersetzt wird, was gegen das Prinzip der Kontinuität verstößt.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung sichergestellt, jedoch geht bei einer Zuordnung wertvolle Vorerfahrung verloren, was die Effizienz und den Komfort für den Klienten mindert.",
+    "detail_level_2_assessment": "Eine spezifische Zuordnung verliert den Status 'Erfahrung vorhanden' zugunsten eines Neulings-Status, obwohl die Fahrtzeiten neutral bleiben; dieser Verlust an Vertrautheit ist negativ zu bewerten."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "geht bei einer Zuordnung wertvolle Vorerfahrung verloren",
+        "reason": "The explanation explicitly states that valuable prior experience is lost ('wertvolle Vorerfahrung verloren') for an assignment, which directly corresponds to the fact that client/school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1101,
+          "output_tokens": 112,
+          "total_tokens": 1213
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

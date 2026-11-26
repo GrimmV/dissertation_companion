@@ -1,0 +1,79 @@
+{
+  "diff_key": "2025-03-19/01_to_05.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/01_to_05.json",
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/01_to_05.json",
+  "steps": {
+    "assignments_summary": {
+      "step": "assignments_summary",
+      "input": "entfernte Zuordnungen:\n[{'mitarbeiter': {'name': 'Julian Köhler', 'id': '0095b7d9-c23b-49c5-b3e6-b9ec0bde41e3', 'verfuegbar_bis': '2025-03-19', 'zeitfenster': [0.0, 13.0], 'qualifikationen': [], 'klient_erfahrung': [{'name': 'Sarah Herrmann', 'tage': 1}], 'schule_erfahrung': [{'name': 'Müller-Schule', 'tage': 1}], 'schulen': {'Schmidt-Schule': 53, 'Koch-Schule': 58, 'Klein-Schule': 34, 'Mayer-Schule': 38, 'Schneider-Schule': 37, 'Schwarz-Schule': 2, 'König-Schule': 44, 'Schmid-Schule': 5, 'Wolf-Schule (0)': 46, 'Müller-Schule': 9, 'Schröder-Schule (0)': 44, 'Hofmann-Schule': 17, 'Schmitt-Schule': 16, 'Bauer-Schule': 22, 'Neumann-Schule': 53}}, 'klient': {'name': 'Sarah Herrmann', 'id': '6e4d49a9-ad55-4cf8-ab5a-0ce86b53fa71', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [8.25, 11.75], 'qualifikationen': [], 'schule': 'Müller-Schule', 'prioritaet': 'mittel'}, 'alternativeKlienten': [{'name': 'Niklas Koch', 'id': '13250917-09d0-4390-a3d3-7738402a119e', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [7.75, 13.0], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, {'name': 'Anna Bauer', 'id': '25f18a25-8380-4e3d-a971-5b24a366b7c9', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [7.75, 9.5], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, {'name': 'Nora Wolf', 'id': '431d96dc-1511-46e5-93cd-2ab030218235', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [8.5, 12.5], 'qualifikationen': [], 'schule': 'Schmid-Schule', 'prioritaet': 'hoch'}]}]\n\nhinzugefügte Zuordnungen:\n[{'mitarbeiter': {'name': 'Julian Köhler', 'id': '0095b7d9-c23b-49c5-b3e6-b9ec0bde41e3', 'verfuegbar_bis': '2025-03-19', 'zeitfenster': [0.0, 13.0], 'qualifikationen': [], 'klient_erfahrung': [{'name': 'Sarah Herrmann', 'tage': 1}], 'schule_erfahrung': [{'name': 'Müller-Schule', 'tage': 1}], 'schulen': {'Schmidt-Schule': 53, 'Koch-Schule': 58, 'Klein-Schule': 34, 'Mayer-Schule': 38, 'Schneider-Schule': 37, 'Schwarz-Schule': 2, 'König-Schule': 44, 'Schmid-Schule': 5, 'Wolf-Schule (0)': 46, 'Müller-Schule': 9, 'Schröder-Schule (0)': 44, 'Hofmann-Schule': 17, 'Schmitt-Schule': 16, 'Bauer-Schule': 22, 'Neumann-Schule': 53}}, 'klient': {'name': 'Anna Bauer', 'id': '25f18a25-8380-4e3d-a971-5b24a366b7c9', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [7.75, 9.5], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, 'alternativeKlienten': [{'name': 'Sarah Herrmann', 'id': '6e4d49a9-ad55-4cf8-ab5a-0ce86b53fa71', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [8.25, 11.75], 'qualifikationen': [], 'schule': 'Müller-Schule', 'prioritaet': 'mittel'}, {'name': 'Niklas Koch', 'id': '13250917-09d0-4390-a3d3-7738402a119e', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [7.75, 13.0], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, {'name': 'Nora Wolf', 'id': '431d96dc-1511-46e5-93cd-2ab030218235', 'nicht_vertreten_bis': '2025-03-19', 'anwesenheit': [8.5, 12.5], 'qualifikationen': [], 'schule': 'Schmid-Schule', 'prioritaet': 'hoch'}]}]",
+      "output": "[\n  {\n    \"ma\": \"Julian Köhler\",\n    \"relevant_changes\": [\n      {\n        \"relevant_spalte\": \"Klient Tag bis\",\n        \"änderung\": \"vorher: Sarah Herrmann (Mittel) -> nachher: Anna Bauer (Mittel)\",\n        \"effect\": \"neutral\"\n      },\n      {\n        \"relevant_spalte\": \"Fahrtzeit\",\n        \"änderung\": \"vorher: Müller-Schule (9 Tage Erfahrung) -> nachher: Schwarz-Schule (2 Tage Erfahrung)\",\n        \"effect\": \"negativ\"\n      },\n      {\n        \"relevant_spalte\": \"Erfahrung (Schule)\",\n        \"änderung\": \"vorher: Müller-Schule (gut bekannt) -> nachher: Schwarz-Schule (weniger bekannt)\",\n        \"effect\": \"negativ\"\n      }\n    ],\n    \"effect\": \"negativ\"\n  }\n]",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist strukturiert, prägnant und verwendet klare Labels, die den Fachkontext widerspiegeln. Die Trennung von Änderungsbeschreibung und Effektbewertung ermöglicht eine schnelle Erfassung der relevanten Informationen.",
+        "token_usage": {
+          "input_tokens": 2560,
+          "output_tokens": 67,
+          "total_tokens": 2627
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "explanation": "Die Ausgabe enthält schwerwiegende logische Fehler und Halluzinationen: Sie bewertet den Wechsel von 'Mittel' zu 'Mittel' Priorität als neutral (korrekt), ordnet die Änderung der Schule jedoch fälschlicherweise unter 'Fahrtzeit' ein (obwohl keine Fahrtdaten vorliegen) und ignoriert vollständig das Kriterium, dass Klienten mit hoher Priorität (Nora Wolf in den Alternativen) Vorrang haben sollten, was die Bewertung 'neutral' für den Klientenwechsel irreführend macht.",
+        "token_usage": {
+          "input_tokens": 2584,
+          "output_tokens": 134,
+          "total_tokens": 2718
+        }
+      }
+    },
+    "statistics_summary": {
+      "step": "statistics_summary",
+      "input": "{\n  \"anzahl\": {\n    \"gesamt_vorher\": 16,\n    \"gesamt_nachher\": 16,\n    \"hinzugefügt\": 1,\n    \"entfernt\": 1\n  },\n  \"hoch\": {\n    \"felder\": {\n      \"Fahrtzeit in Minuten\": {\n        \"hinzugefügt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        },\n        \"entfernt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        }\n      },\n      \"Erfahrung mit dem Klienten\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Erfahrung mit der Schule\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Klienten-Priorität\": {\n        \"hinzugefügt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        },\n        \"entfernt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        }\n      },\n      \"Mitarbeiterverfügbarkeit in Tagen\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        }\n      },\n      \"Mitarbeiter muss früher gehen als der Klient\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        }\n      }\n    }\n  },\n  \"mittel\": {\n    \"felder\": {\n      \"Fahrtzeit in Minuten\": {\n        \"hinzugefügt\": {\n          \"durchschnitt\": \"2:00\",\n          \"max\": \"2:00\",\n          \"min\": \"2:00\"\n        },\n        \"entfernt\": {\n          \"durchschnitt\": \"9:00\",\n          \"max\": \"9:00\",\n          \"min\": \"9:00\"\n        }\n      },\n      \"Erfahrung mit dem Klienten\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 1\n        }\n      },\n      \"Erfahrung mit der Schule\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 1,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 1,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 1\n        }\n      },\n      \"Klienten-Priorität\": {\n        \"hinzugefügt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 1,\n            \"niedrig\": 0\n          }\n        },\n        \"entfernt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 1,\n            \"niedrig\": 0\n          }\n        }\n      },\n      \"Mitarbeiterverfügbarkeit in Tagen\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 1,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 1,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        }\n      },\n      \"Mitarbeiter muss früher gehen als der Klient\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 1,\n          \"teilweiser_zeitraum\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 1,\n          \"teilweiser_zeitraum\": 0\n        }\n      }\n    }\n  },\n  \"niedrig\": {\n    \"felder\": {\n      \"Fahrtzeit in Minuten\": {\n        \"hinzugefügt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        },\n        \"entfernt\": {\n          \"durchschnitt\": null,\n          \"max\": null,\n          \"min\": null\n        }\n      },\n      \"Erfahrung mit dem Klienten\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Erfahrung mit der Schule\": {\n        \"hinzugefügt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        },\n        \"entfernt\": {\n          \"mit_erfahrung\": 0,\n          \"ohne_erfahrung\": 0,\n          \"durchschnittlich_erfahrung\": 0\n        }\n      },\n      \"Klienten-Priorität\": {\n        \"hinzugefügt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        },\n        \"entfernt\": {\n          \"aufteilung\": {\n            \"hoch\": 0,\n            \"mittel\": 0,\n            \"niedrig\": 0\n          }\n        }\n      },\n      \"Mitarbeiterverfügbarkeit in Tagen\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0,\n          \"durchschnittlich_fehlend\": 0\n        }\n      },\n      \"Mitarbeiter muss früher gehen als der Klient\": {\n        \"hinzugefügt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        },\n        \"entfernt\": {\n          \"voller_zeitraum\": 0,\n          \"teilweiser_zeitraum\": 0\n        }\n      }\n    }\n  }\n}",
+      "output": "{\n  \"relevant_changes\": [\n    {\n      \"relevant_feature\": \"Erfahrung mit dem Klienten\",\n      \"änderung\": \"Klient: vorher: Sarah Herrmann -> nachher: Anna Bauer\",\n      \"effect\": \"negativ\"\n    },\n    {\n      \"relevant_feature\": \"Erfahrung mit der Schule\",\n      \"änderung\": \"Schule: vorher: Müller-Schule (9 Tage Erfahrung) -> nachher: Schwarz-Schule (2 Tage Erfahrung)\",\n      \"effect\": \"negativ\"\n    }\n  ],\n  \"effect\": \"negativ\"\n}",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist extrem prägnant und strukturiert, wobei die relevanten Änderungen (Erfahrung mit Klient und Schule) klar benannt und deren negative Auswirkung eindeutig bewertet wird. Die Formatierung ermöglicht eine sofortige Erfassung der Kerninformationen durch Fachpersonal.",
+        "token_usage": {
+          "input_tokens": 2879,
+          "output_tokens": 74,
+          "total_tokens": 2953
+        }
+      },
+      "coherence": {
+        "score": 0,
+        "explanation": "Die Ausgabe enthält spezifische Namen (Sarah Herrmann, Anna Bauer) und Schulnamen (Müller-Schule, Schwarz-Schule), die in der rein statistischen Eingabe vollständig fehlen. Dies stellt eine massive Halluzination dar, da diese Informationen nicht aus den aggregierten Diff-Statistiken abgeleitet werden können.",
+        "token_usage": {
+          "input_tokens": 2903,
+          "output_tokens": 88,
+          "total_tokens": 2991
+        }
+      }
+    },
+    "assessment": {
+      "step": "assessment",
+      "input": "relevanteste Veränderungen: [{'ma': 'Julian Köhler', 'relevant_changes': [{'relevant_spalte': 'Klient Tag bis', 'änderung': 'vorher: Sarah Herrmann (Mittel) -> nachher: Anna Bauer (Mittel)', 'effect': 'neutral'}, {'relevant_spalte': 'Fahrtzeit', 'änderung': 'vorher: Müller-Schule (9 Tage Erfahrung) -> nachher: Schwarz-Schule (2 Tage Erfahrung)', 'effect': 'negativ'}, {'relevant_spalte': 'Erfahrung (Schule)', 'änderung': 'vorher: Müller-Schule (gut bekannt) -> nachher: Schwarz-Schule (weniger bekannt)', 'effect': 'negativ'}], 'effect': 'negativ'}], statistiken: [{'relevant_feature': 'Erfahrung mit dem Klienten', 'änderung': 'Klient: vorher: Sarah Herrmann -> nachher: Anna Bauer', 'effect': 'negativ'}, {'relevant_feature': 'Erfahrung mit der Schule', 'änderung': 'Schule: vorher: Müller-Schule (9 Tage Erfahrung) -> nachher: Schwarz-Schule (2 Tage Erfahrung)', 'effect': 'negativ'}]",
+      "output": "{\n  \"score\": \"eher ablehnen\",\n  \"general_assessment\": \"Die Änderung führt zu einer deutlichen Verschlechterung der Erfahrungswerte sowohl bei der Schule als auch beim Klienten, was die Qualität der Betreuung negativ beeinflusst.\",\n  \"detail_level_1_assessment\": \"Für den betroffenen Mitarbeiter Julian Köhler bedeutet die Umstellung einen Wechsel von einer gut bekannten Schule und einem vertrauten Klienten zu weniger bekannten Partnern, ohne dass dies durch andere Vorteile ausgeglichen wird.\",\n  \"detail_level_2_assessment\": \"Der spezifische Verlust an Schul-Erfahrung (von 9 auf 2 Tage) und die reduzierte Vertrautheit mit dem neuen Klienten Anna Bauer im Vergleich zu Sarah Herrmann stellen das Hauptproblem dar.\"\n}",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist sehr klar strukturiert und präzise formuliert. Die Begründung leuchtet logisch nach und die Hierarchie der Assessments ermöglicht eine schnelle Erfassung der Kernargumente.",
+        "token_usage": {
+          "input_tokens": 1260,
+          "output_tokens": 60,
+          "total_tokens": 1320
+        }
+      },
+      "coherence": {
+        "score": 10,
+        "explanation": "Die Ausgabe leitet sich vollständig und logisch aus den in der Eingabe genannten negativen Effekten bezüglich Erfahrungswerten (Schule und Klient) ab. Alle behaupteten Verschlechterungen sind direkt durch die Daten in der Eingabe belegbar.",
+        "token_usage": {
+          "input_tokens": 1284,
+          "output_tokens": 71,
+          "total_tokens": 1355
+        }
+      }
+    }
+  }
+}

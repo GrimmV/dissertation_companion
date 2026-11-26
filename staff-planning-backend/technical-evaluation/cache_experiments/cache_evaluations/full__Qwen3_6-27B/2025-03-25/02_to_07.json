@@ -1,0 +1,106 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/02_to_07.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verbessert zwar die Fahrzeiten und Pünktlichkeit, führt jedoch dazu, dass ein hochpriorisierter Klient nun von einem Mitarbeiter ohne jegliche Erfahrung betreut wird.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ist dies kritisch, da Tom Werner nun einen solchen Fall ohne Vorerfahrung übernimmt, was das Risiko für Störungen erhöht.",
+    "detail_level_2_assessment": "Die Zuordnung von Tom Werner zum neuen Klienten stellt den größten Nachteil dar, da der Gewinn an Fahrtzeit (8 Min) und frühere Beendigung bei Marie Schröder die fehlende Beziehungserfahrung zu einem sensiblen Klienten nicht kompensieren kann.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 6 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 16 min -> nachher: 8 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 15:30",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Mia Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:30 -> nachher: 12:30",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Finn Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 14 min -> nachher: 4 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit (hoch): vorher: 24:00 -> nachher: 2:00, Durchschnittliche Fahrtzeit (mittel): vorher: 10:39 -> nachher: 12:00",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Hoch-Priorität ohne Erfahrung: vorher: 0 -> nachher: 1, Mittel-Priorität mit Erfahrung: vorher: 0 -> nachher: 2",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Mittel-Priorität durchschnittlich früher: vorher: -2:30 -> nachher: 0",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2249,
+        "output_tokens": 244,
+        "total_tokens": 2493
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1639,
+        "output_tokens": 410,
+        "total_tokens": 2049
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1436,
+        "output_tokens": 170,
+        "total_tokens": 1606
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/02_to_07.json"
+}

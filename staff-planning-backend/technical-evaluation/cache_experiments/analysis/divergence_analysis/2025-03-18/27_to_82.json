@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/27_to_82.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/27_to_82.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "critical_omission",
+    "explanation": "Das Silver Label verlangt 'ablehnen', da ein hochprioritärer Klient unversorgt bleibt (high_priority_client_unassigned). Die LLM bewertet dies jedoch nur mit 'eher ablehnen'. Dies stellt harmful_optimism dar, da die Schwere des kritischen Fehlers (Unversorgtheit vs. bloße Verschlechterung) unterschätzt wird. Zudem fehlt in der Begründung die explizite Nennung, dass Max Bauer nun komplett unzugeteilt ist (critical_omission), stattdessen spricht die LLM vage von einer Reduktion der abgedeckten Fälle."
+  }
+}

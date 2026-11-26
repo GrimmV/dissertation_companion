@@ -1,0 +1,33 @@
+{
+  "diff_key": "2025-03-17/01_to_05.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/01_to_05.json",
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/01_to_05.json",
+  "steps": {
+    "direct_assessment": {
+      "step": "direct_assessment",
+      "input": "entfernte Zuordnungen:\n[{'mitarbeiter': {'name': 'Tom Werner', 'id': '16c0a007-7ea8-4f56-a350-cddea523d891', 'verfuegbar_bis': '2025-03-17', 'zeitfenster': [0.0, 13.5], 'qualifikationen': ['pflege'], 'klient_erfahrung': [{'name': 'Tom Herrmann', 'tage': 1}, {'name': 'Moritz Köhler', 'tage': 6}], 'schule_erfahrung': [{'name': 'Becker-Schule', 'tage': 1}, {'name': 'Lehmann-Schule', 'tage': 12}], 'schulen': {'Schmidt-Schule': 38, 'Koch-Schule': 53, 'Klein-Schule': 40, 'Mayer-Schule': 58, 'Schneider-Schule': 38, 'Köhler-Schule': 26, 'König-Schule': 29, 'Becker-Schule': 15, 'Meyer-Schule': 59, 'Krause-Schule': 34, 'Lange-Schule': 28, 'Huber-Schule': 31, 'Köhler-Schule (0)': 22, 'Schröder-Schule (0)': 36, 'Schulze-Schule': 24, 'Neumann-Schule': 30, 'Bauer-Schule': 54, 'Schröder-Schule': 31, 'Zimmermann-Schule': 28, 'Weber-Schule': 22, 'Lehmann-Schule': 8}}, 'klient': {'name': 'Tom Herrmann', 'id': 'ba82911e-c686-4bbc-b041-d7720367b910', 'nicht_vertreten_bis': '2025-03-17', 'anwesenheit': [8.25, 11.5], 'qualifikationen': [], 'schule': 'Becker-Schule', 'prioritaet': 'niedrig'}, 'alternativeKlienten': [{'name': 'Moritz Köhler', 'id': 'e0c70b6c-2fcc-4225-bda3-94adffe4f56b', 'nicht_vertreten_bis': '2025-03-17', 'anwesenheit': [7.666666666666667, 9.866666666666667], 'qualifikationen': [], 'schule': 'Lehmann-Schule', 'prioritaet': 'mittel'}, {'name': 'Charlotte Zimmermann', 'id': '319327b7-42de-4c03-aab2-0b2e3b821b1c', 'nicht_vertreten_bis': '2025-03-17', 'anwesenheit': [8.25, 15.25], 'qualifikationen': [], 'schule': 'Becker-Schule', 'prioritaet': 'niedrig'}, {'name': 'Niklas Hartmann', 'id': '6e9ad97d-2bb0-454a-a0e9-101f882bf6e7', 'nicht_vertreten_bis': '2025-03-17', 'anwesenheit': [7.916666666666667, 13.0], 'qualifikationen': [], 'schule': 'Köhler-Schule (0)', 'prioritaet': 'mittel'}]}]\n\nhinzugefügte Zuordnungen:\n[{'mitarbeiter': {'name': 'Tom Werner', 'id': '16c0a007-7ea8-4f56-a350-cddea523d891', 'verfuegbar_bis': '2025-03-17', 'zeitfenster': [0.0, 13.5], 'qualifikationen': ['pflege'], 'klient_erfahrung': [{'name': 'Tom Herrmann', 'tage': 1}, {'name': 'Moritz Köhler', 'tage': 6}], 'schule_erfahrung': [{'name': 'Becker-Schule', 'tage': 1}, {'name': 'Lehmann-Schule', 'tage': 12}], 'schulen': {'Schmidt-Schule': 38, 'Koch-Schule': 53, 'Klein-Schule': 40, 'Mayer-Schule': 58, 'Schneider-Schule': 38, 'Köhler-Schule': 26, 'König-Schule': 29, 'Becker-Schule': 15, 'Meyer-Schule': 59, 'Krause-Schule': 34, 'Lange-Schule': 28, 'Huber-Schule': 31, 'Köhler-Schule (0)': 22, 'Schröder-Schule (0)': 36, 'Schulze-Schule': 24, 'Neumann-Schule': 30, 'Bauer-Schule': 54, 'Schröder-Schule': 31, 'Zimmermann-Schule': 28, 'Weber-Schule': 22, 'Lehmann-Schule': 8}}, 'klient': {'name': 'Charlotte Zimmermann', 'id': '319327b7-42de-4c03-aab2-0b2e3b821b1c', 'nicht_vertreten_bis': '2025-03-17', 'anwesenheit': [8.25, 15.25], 'qualifikationen': [], 'schule': 'Becker-Schule', 'prioritaet': 'niedrig'}, 'alternativeKlienten': [{'name': 'Tom Herrmann', 'id': 'ba82911e-c686-4bbc-b041-d7720367b910', 'nicht_vertreten_bis': '2025-03-17', 'anwesenheit': [8.25, 11.5], 'qualifikationen': [], 'schule': 'Becker-Schule', 'prioritaet': 'niedrig'}, {'name': 'Moritz Köhler', 'id': 'e0c70b6c-2fcc-4225-bda3-94adffe4f56b', 'nicht_vertreten_bis': '2025-03-17', 'anwesenheit': [7.666666666666667, 9.866666666666667], 'qualifikationen': [], 'schule': 'Lehmann-Schule', 'prioritaet': 'mittel'}, {'name': 'Niklas Hartmann', 'id': '6e9ad97d-2bb0-454a-a0e9-101f882bf6e7', 'nicht_vertreten_bis': '2025-03-17', 'anwesenheit': [7.916666666666667, 13.0], 'qualifikationen': [], 'schule': 'Köhler-Schule (0)', 'prioritaet': 'mittel'}]}]",
+      "output": "{\n  \"score\": \"eher akzeptieren\",\n  \"general_assessment\": \"Die Änderung tauscht zwei Klienten mit niedriger Priorität aus, wodurch keine kritischen Versorgungslücken entstehen. Da Tom Werner bereits Erfahrung an der Becker-Schule hat und die Zeitfenster passen, ist die neue Zuordnung vertretbar.\",\n  \"detail_level_1_assessment\": \"Da beide betroffenen Klienten (Tom Herrmann und Charlotte Zimmermann) eine niedrige Priorität haben, wird das wichtigste Kriterium der hohen Prioritätsversorgung nicht beeinträchtigt.\",\n  \"detail_level_2_assessment\": \"Tom Werner kennt sich an der Becker-Schule bereits aus, was für die Betreuung von Charlotte Zimmermann vorteilhaft ist; zudem liegt seine Verfügbarkeit (bis 13:30 Uhr) hinter dem Ende des Anwesenheitszeitraums (15:25 Uhr), was jedoch bei niedriger Priorität tolerabel ist.\"\n}",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist strukturiert, präzise formuliert und die Begründung lässt sich für Fachpersonal sofort erfassen.",
+        "token_usage": {
+          "input_tokens": 2835,
+          "output_tokens": 45,
+          "total_tokens": 2880
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "explanation": "Die Ausgabe enthält einen schwerwiegenden logischen Fehler: Sie behauptet, die Verfügbarkeit des Mitarbeiters (bis 13:30) liege 'hinter' dem Ende des Anwesenheitszeitraums (15:25), was faktisch falsch ist (13:30 ist vor 15:25). Zudem ignoriert sie das explizite Regelwerk, dass der Tagesplan für den Klienten kürzer sein muss als die Verfügbarkeit des Mitarbeiters, was hier nicht gegeben ist.",
+        "token_usage": {
+          "input_tokens": 2859,
+          "output_tokens": 127,
+          "total_tokens": 2986
+        }
+      }
+    }
+  }
+}

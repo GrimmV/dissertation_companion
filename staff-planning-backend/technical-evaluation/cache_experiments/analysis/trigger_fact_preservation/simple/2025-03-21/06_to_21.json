@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/06_to_21.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_21.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu kritischen Verfügbarkeitskonflikten bei mehreren hochpriorisierten Klienten und einem deutlichen Verlust an spezifischer Erfahrungswissen, was die Planungsstabilität gefährdet.",
+    "detail_level_1_assessment": "Hochpriorisierte Klienten wie Lena Krüger, Lena Braun und Nora Schmid werden von Mitarbeitern betreut, deren Verfügbarkeit vor dem Ende der benötigten Vertretungsfrist endet, was Lücken in der Versorgung schafft.",
+    "detail_level_2_assessment": "Insbesondere die Zuordnung von Emma Maier (verfügbar bis 2025-03-22) zur Klientin Lena Krüger (Bedarf bis 2025-03-29) stellt ein kritisches Problem dar, da die Betreuung für sieben Tage nicht gewährleistet ist."
+  },
+  "facts": [
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses entirely on availability conflicts and lack of specific experience/knowledge. It does not mention commute times or travel duration at any point.",
+        "token_usage": {
+          "input_tokens": 1136,
+          "output_tokens": 96,
+          "total_tokens": 1232
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

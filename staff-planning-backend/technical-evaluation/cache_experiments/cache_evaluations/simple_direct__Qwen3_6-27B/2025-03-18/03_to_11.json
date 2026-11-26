@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 11,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/03_to_11.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da alle hochpriorisierten Klienten weiterhin bedient werden und die Qualifikationsanforderungen erfüllt sind. Es entstehen jedoch negative Effekte durch den Verlust von Erfahrungswerten bei einer Zuordnung.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität (Ben Bauer und Max Bauer) bleiben versorgt; Ben Bauer wird nun sogar einem Mitarbeiter (Felix Mayer) zugeordnet, der über die spezifische Diabetes-Qualifikation verfügt, was positiv ist.",
+    "detail_level_2_assessment": "Bei der neuen Zuordnung von Finn Zimmermann zu Niklas Koch geht die vorhandene Klientenerfahrung verloren, während Felix Mayer zwar qualifiziert ist für Ben Bauer, aber keine direkte Vorerfahrung mit diesem spezifischen Klienten hat.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 190,
+        "total_tokens": 5070
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/03_to_11.json"
+}

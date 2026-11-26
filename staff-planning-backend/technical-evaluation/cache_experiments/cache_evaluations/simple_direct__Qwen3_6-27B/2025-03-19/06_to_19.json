@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 19,
+  "parent_index": 6,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_19.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Versorgungssicherheit für hochpriorisierte Klienten, da Julian Köhler aufgrund seiner begrenzten Verfügbarkeit (bis 13:00 Uhr) nicht ideal für den neuen Einsatz geeignet ist und Leon Richter einen hohen Prioritäts-Klienten ohne spezifische Erfahrung übernimmt.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität sind betroffen: Nora Wolf wird nun von Finn Mayer betreut (was akzeptabel ist), aber David Schwarz wird von Leon Richter übernommen, der keine Vorerfahrung mit diesem Klienten oder der Hofmann-Schule hat. Zudem verliert Julian Köhler seinen ursprünglichen Hoch-Prioritäten-Klienten Nora Wolf zugunsten eines Mittel-Prioritäten-Klienten, obwohl er zeitlich stark eingeschränkt ist.",
+    "detail_level_2_assessment": "Die Zuordnung von Leon Richter zu David Schwarz (hohe Priorität) ist problematisch, da Leon Richter weder Klient- noch Schule-Erfahrung mit dieser Kombination hat, während er zuvor Noah Huber (mittlere Priorität) mit guter Passform betreute. Gleichzeitig wird Julian Köhler, dessen Zeitfenster bis 13:00 endet, Sarah Herrmann zugeordnet; dies ist zwar machbar, aber die Verlagerung der Verantwortung für den Hoch-Risiko-Klienten Nora Wolf auf Finn Mayer ist nur bedingt besser, da auch Finn Mayer keine direkte Erfahrung mit Nora Wolf hat.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 6224,
+        "output_tokens": 332,
+        "total_tokens": 6556
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/06_to_19.json"
+}

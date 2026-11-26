@@ -1,0 +1,16 @@
+{
+  "diff_key": "2025-03-19/01_to_04.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher akzeptieren",
+  "assessment_score": "eher ablehnen",
+  "ordinal_deviation": 1,
+  "triggered_rules": [],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/01_to_04.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "priority_miscalibration",
+    "explanation": "Das LLM bewertet die Änderung als 'eher ablehnen', weil es den Verlust der Erfahrung (Klient und Schule) überbewertet, obwohl die Referenzrichtlinie festlegt, dass dies nur eine Rolle spielt, wenn sich Mitarbeiter und Klient kennen (hier ja/nein), aber nicht primär durch die Häufigkeit bestimmt wird. Zudem ignoriert das LLM, dass es sich um einen Klienten mit mittlerer Priorität handelt und keine kritischen Probleme vorliegen, was laut Richtlinie zu 'eher akzeptieren' führen sollte."
+  }
+}

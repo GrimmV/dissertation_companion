@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/02_to_07.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/02_to_07.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung gewährleistet weiterhin die Versorgung aller hochpriorisierten Klienten, wobei Tom Werner durch die Entlastung von Luisa Zimmermann Kapazitäten für Moritz Köhler schafft. Es entstehen keine kritischen Lücken, jedoch verliert Lena Klein ihre direkte Zuordnung zu einem Pflegefall zugunsten einer neuen Zuordnung.",
+    "detail_level_1_assessment": "Hochpriorisierte Klienten wie Nora Wolf, David Schneider und Luisa Zimmermann bleiben versorgt; die Umstellung betrifft primär mittel- bis niedrigpriorisierte Fälle oder tauscht Prioritäten aus ohne Versorgungsdefizite bei den Top-Klienten zu erzeugen.",
+    "detail_level_2_assessment": "Besonders relevant ist der Wechsel bei Ben Schulz: Er übernimmt nun Lena Krüger (hoch, pflege), was aufgrund seiner Pflege-Qualifikation gut passt, während er Johanna Richter (mittel) abgibt. Dies verbessert die Passgenauigkeit für einen Hochrisiko-Fall."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses capacity shifts, priority maintenance, and qualification matching (e.g., Ben Schulz's care qualification), but it does not state that client or school familiarity decreases substantially for any assignment.",
+        "token_usage": {
+          "input_tokens": 1160,
+          "output_tokens": 104,
+          "total_tokens": 1264
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

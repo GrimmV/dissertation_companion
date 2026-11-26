@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 5,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/01_to_05.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung ist problematisch, da sie zwar einen positiven Effekt für Niklas Mayer hat, aber gleichzeitig die Versorgungssituation für Lina Walter verschlechtert und dabei wichtige Erfahrungsaspekte bei Hochprioritäts-Klienten verloren gehen.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten wird eine bestehende Zuordnung mit Erfahrung durch eine ohne Erfahrung ersetzt, was gegen das Prinzip der Kontinuität und Sicherheit verstößt. Zwar bleibt die Gesamtstruktur stabil, doch der Verlust von Erfahrungswissen bei sensiblen Fällen ist kritisch.",
+    "detail_level_2_assessment": "Bei Lina Walter geht sowohl die Klientenerfahrung als auch die Schulerfahrung verloren, während Jonas Hoffmann neu hinzukommt – dies stellt ein deutliches Risiko für die Qualität der Betreuung dar.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Hannah Schmidt (niedrig) -> nachher: Jonas Hoffmann (hoch)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Hoffmann (hoch) -> nachher: Hannah Schmidt (niedrig)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnitt: vorher: 4:30 -> nachher: 4:30 (hoch: +5 Min, niedrig: -5 Min)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Hoch-Priorität: mit Erfahrung entfernt, ohne Erfahrung hinzugefügt; Niedrig-Priorität: keine Änderung",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Hoch-Priorität: mit Erfahrung entfernt, ohne Erfahrung hinzugefügt; Niedrig-Priorität: mit Erfahrung hinzugefügt, ohne Erfahrung entfernt",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2226,
+        "output_tokens": 222,
+        "total_tokens": 2448
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1395,
+        "output_tokens": 290,
+        "total_tokens": 1685
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1335,
+        "output_tokens": 195,
+        "total_tokens": 1530
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/01_to_05.json"
+}

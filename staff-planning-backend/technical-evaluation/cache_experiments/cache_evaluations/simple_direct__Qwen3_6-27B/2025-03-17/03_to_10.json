@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/03_to_10.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung führt zu einer Umverteilung der Aufgaben ohne kritische Ausfälle, wobei die Priorisierung von Klienten mit mittlerer und niedriger Priorität gewahrt bleibt. Es entstehen keine neuen Risiken für hochpriorisierte Fälle.",
+    "detail_level_1_assessment": "Alle betroffenen Klienten haben eine mittlere oder niedrige Priorität; somit wird kein hochpriorisierter Bedarf vernachlässigt. Die zeitlichen Verfügbarkeiten der Mitarbeiter decken die Anwesenheitszeiten der neu zugewiesenen Klienten vollständig ab.",
+    "detail_level_2_assessment": "Tom Werner wechselt von Niklas Hartmann (mittel) zu Tom Herrmann (niedrig), was zwar einen Verlust an Erfahrung bedeutet, aber aufgrund der geringeren Priorität des neuen Klienten vertretbar ist. Marie Schröder übernimmt Nora Schmid (mittel) statt Sarah Herrmann (mittel), wodurch ihre Schul-Erfahrung bei der Neumann-Schule genutzt wird.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 6438,
+        "output_tokens": 223,
+        "total_tokens": 6661
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/03_to_10.json"
+}

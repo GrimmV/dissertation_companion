@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-19/06_to_19.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_19.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert zwar die Logistik für Julian Köhler, führt aber zu einem Nettoverlust an Schul-Erfahrung und stört bestehende Klienten-Mitarbeiter-Beziehungen ohne kompensierenden Vorteil bei der Prioritätsabdeckung.",
+    "detail_level_1_assessment": "Obwohl alle hochpriorisierten Klienten weiterhin bedient werden, verschlechtert sich das Gesamtbild durch den Verlust etablierter Schul-Kenntnisse (insbesondere bei Leon Richter) und die Unterbrechung von bereits begonnenen Klienten-Beziehungen.",
+    "detail_level_2_assessment": "Leon Richter verliert seine wertvolle Erfahrung an der Mayer-Schule zugunsten einer neuen Zuweisung, was langfristig ineffizient ist; zudem wird die Kontinuität bei mehreren Klientenzuordnungen unnötig unterbrochen."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Verlust etablierter Schul-Kenntnisse (insbesondere bei Leon Richter)",
+        "reason": "The explanation explicitly states that established school knowledge/experience is lost ('Verlust etablierter Schul-Kenntnisse'), which directly corresponds to the fact that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1131,
+          "output_tokens": 119,
+          "total_tokens": 1250
+        }
+      },
+      "correctly_preserved": true
+    },
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses school experience loss, client continuity, and priority coverage, but makes no mention of commute times or thresholds.",
+        "token_usage": {
+          "input_tokens": 1136,
+          "output_tokens": 92,
+          "total_tokens": 1228
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": false
+}

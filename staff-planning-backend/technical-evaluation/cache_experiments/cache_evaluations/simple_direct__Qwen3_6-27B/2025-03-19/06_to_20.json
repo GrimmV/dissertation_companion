@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 20,
+  "parent_index": 6,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/06_to_20.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt dazu, dass zwei Klienten mit hoher Priorität (Nora Wolf und David Schwarz) von Mitarbeitern ohne spezifische Erfahrung an diesen Schulen übernommen werden, während zuvor erfahrene Mitarbeiter eingesetzt wurden. Zwar bleibt die Versorgung der Hochprioritätsklienten gewährleistet, aber die Abweichung vom erfahrenen Personal stellt ein Risiko für die Qualität dar.",
+    "detail_level_1_assessment": "Für die hochprioritären Klienten Nora Wolf und David Schwarz wird das Fachpersonal ersetzt: Julian Köhler hatte keine Schul-Erfahrung an der Schmid-Schule, Finn Mayer ebenfalls nicht an der Hofmann-Schule. Die neuen Zuordnungen zu Leon Richter und Finn Mayer bieten zwar Verfügbarkeit, aber kein etabliertes Vertrauensverhältnis oder Schul-Know-how für diese spezifischen Fälle.",
+    "detail_level_2_assessment": "Besonders kritisch ist die neue Zuordnung von Finn Mayer zu Nora Wolf (hoch priorisiert). Finn Mayer hat zwar Pflege-Qualifikation, aber keinerlei Erfahrung mit Nora Wolf oder der Schmid-Schule. Im Gegensatz dazu wurde Nora Wolf ursprünglich von Julian Köhler betreut, der dort auch nur wenig Erfahrung hatte, aber nun wird sie einem komplett neuen Kontext zugeordnet, was bei hohen Anforderungen riskant ist.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 6224,
+        "output_tokens": 288,
+        "total_tokens": 6512
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/06_to_20.json"
+}

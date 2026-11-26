@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-19",
+  "recommendation_index": 6,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-19/01_to_06.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Abdeckung von Klienten mit hoher Priorität und bricht etablierte Erfahrungen, ohne dies durch bessere Alternativen auszugleichen.",
+    "detail_level_1_assessment": "Zwei Klienten mit hoher Priorität (Nora Wolf, David Schwarz) werden zwar weiterhin bedient, jedoch durch Mitarbeiter ohne spezifische Vorerfahrung an diesen Schulen oder mit diesen Klienten ersetzt, was das Risiko erhöht. Zudem wird ein mittelprioritärer Klient (Sarah Herrmann) zugunsten eines hochprioritären umgeschichtet, was akzeptabel ist, aber die anderen Nachteile nicht kompensiert.",
+    "detail_level_2_assessment": "Besonders kritisch ist die Zuordnung von Finn Mayer zu David Schwarz (hohe Priorität). Finn Mayer hat keinerlei Erfahrung mit dem Klienten oder der Hofmann-Schule, während Leon Richter zuvor diese Aufgabe übernommen hätte. Obwohl Leon Richter nun Noah Huber betreut, verliert man hier die starke Bindung zwischen Leon Richter und Noah Huber (10 Tage Erfahrung), was eine signifikante Qualitätsverschlechterung im Vergleich zum Originalplan darstellt.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 6224,
+        "output_tokens": 265,
+        "total_tokens": 6489
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-19/01_to_06.json"
+}

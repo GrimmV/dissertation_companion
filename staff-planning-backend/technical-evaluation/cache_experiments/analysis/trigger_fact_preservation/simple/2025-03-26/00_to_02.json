@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/00_to_02.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/00_to_02.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer kritischen Verfügbarkeitslücke, da Lena Klein einen Klienten betreuen soll, dessen Vertretungsbedarf bis zum 29. März reicht, obwohl sie selbst nur bis zum 26. März verfügbar ist.",
+    "detail_level_1_assessment": "Obwohl die Erfahrungswerte neutral bleiben und Ben Schulz profitiert, wird die Versorgungssicherheit durch den gravierenden Konflikt bei Lena Klein gefährdet, was gegen das Prinzip der sicheren Deckung verstößt.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Lena Klein entsteht ein Defizit von drei Tagen zwischen ihrer Verfügbarkeit (bis 2025-03-26) und dem Bedarf des Klienten (bis 2025-03-29), was eine nicht akzeptable Lücke in der Betreuung darstellt."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation focuses entirely on availability gaps and scheduling conflicts (Lena Klein's dates vs. client needs). It explicitly states that 'experience values remain neutral' ('Erfahrungswerte neutral bleiben'), which indicates the fact regarding a substantial decrease in familiarity/experience is not present.",
+        "token_usage": {
+          "input_tokens": 1138,
+          "output_tokens": 121,
+          "total_tokens": 1259
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-18/01_to_06.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/01_to_06.json",
+  "divergence": {
+    "primary_divergence_type": "harmful_optimism",
+    "secondary_divergence_type": "experience_over_weighting",
+    "explanation": "Die LLM bewertet die Änderung als 'eher akzeptieren', während das Silver Label aufgrund eines substanziellen Erfahrungsverlusts ('experience_drop_substantial') 'eher ablehnen' lautet. Dies stellt einen schädlichen Optimismus dar, da die LLM den Verlust der gesamten Erfahrung (von 13 bzw. 8 Tagen auf Null) bei hochpriorisierten Klienten unterschätzt und stattdessen fälschlicherweise annimmt, dass die Versorgungszahl allein ausreicht. Zudem wird der Faktor 'Erfahrung' zwar erwähnt, aber im Kontext der Priorisierung falsch gewichtet, indem er gegen eine vermeintliche Verbesserung der Abdeckung abgewogen wird, obwohl die Richtlinie Erfahrung als sehr wichtiges Kriterium definiert."
+  }
+}

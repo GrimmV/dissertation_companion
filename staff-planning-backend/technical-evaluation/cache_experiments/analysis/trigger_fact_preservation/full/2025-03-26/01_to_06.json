@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/01_to_06.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert die Situation für hochpriorisierte Klienten durch erhöhte Erfahrungswerte und reduzierte Fahrtzeiten, was den wichtigsten Kriterien entspricht. Die negativen Auswirkungen auf Tim Maier sind vorhanden, aber da keine kritischen Probleme entstehen und der Gesamteffekt positiv ist, ist die Änderung vertretbar.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität wird die Zuordnung zu Tom Hoffmann optimiert, indem sowohl die Erfahrung mit dem Klienten als auch mit der Schule von 'Keine' auf '4 Tage' steigt und die Fahrtzeit deutlich sinkt. Dies stellt sicher, dass diese Klienten besser bedient werden.",
+    "detail_level_2_assessment": "Tim Maier verliert seine bisherigen Erfahrungen mit einem Klienten und einer Schule (von 4 Tagen auf 'Keine'), was eine Verschlechterung darstellt. Allerdings bleibt die Fahrtzeit im neutralen Bereich und es gibt keine Hinweise auf andere kritische Beeinträchtigungen."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tim Maier verliert seine bisherigen Erfahrungen mit einem Klienten und einer Schule (von 4 Tagen auf 'Keine')",
+        "reason": "The explanation explicitly states that Tim Maier loses his previous experience with a client and school, dropping from 4 days to 'None', which directly corresponds to the fact that familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1162,
+          "output_tokens": 129,
+          "total_tokens": 1291
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

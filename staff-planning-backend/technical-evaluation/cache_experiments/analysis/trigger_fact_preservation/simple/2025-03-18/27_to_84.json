@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/27_to_84.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/27_to_84.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Versorgungssituation für einen hochpriorisierten Klienten (Ben Bauer), da er von einem erfahrenen Mitarbeiter auf einen weniger erfahrenen umgestellt wird, während der Gewinn bei Felix Mayer nur marginal ist.",
+    "detail_level_1_assessment": "Für den hochpriorisierten Klienten Ben Bauer entsteht ein negatives Risiko, da Finn Zimmermann ihn verlässt und durch Anna Bauer ersetzt wird, was zu einer Abnahme der Schul-Erfahrung führt. Zwar bleibt die Klientenerfahrung neutral, aber der Verlust an Kontinuität bei der Schule ist kritisch.",
+    "detail_level_2_assessment": "Die spezifische Zuordnung von Finn Zimmermann ändert sich negativ: Er wechselt vom Bauers-Klientenkontext zur Schwarz-Schule mit halber Erfahrung (von 4 auf 2 Tage). Dies steht im Kontrast zum positiven Effekt bei Felix Mayer, der jedoch keinen neuen Hochprioritäts-Klienten übernimmt, sondern lediglich einen anderen."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": false,
+        "polarity_correct": false,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses a degradation in service quality (switching from an experienced to a less experienced employee) for a high-priority client, but it does not state that the client becomes unassigned or loses coverage entirely. The client remains assigned, just to a different provider.",
+        "token_usage": {
+          "input_tokens": 1169,
+          "output_tokens": 120,
+          "total_tokens": 1289
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

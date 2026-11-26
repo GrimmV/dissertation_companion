@@ -1,0 +1,18 @@
+{
+  "diff_key": "2025-03-26/03_to_10.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "assessment_score": "eher akzeptieren",
+  "ordinal_deviation": 1,
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_10.json",
+  "divergence": {
+    "primary_divergence_type": "experience_over_weighting",
+    "secondary_divergence_type": "abstraction_drift",
+    "explanation": "Das Silver Label ('eher ablehnen') wird durch den Verlust von Schulerfahrung für den hochpriorisierten Klienten (Nora Wolf) ausgelöst. Die LLM bewertet dies jedoch als 'eher akzeptieren', da sie den positiven Erfahrungsgewinn bei den mittelpriorisierten Klienten überbewertet und den negativen Effekt beim Hochprioritäts-Klienten ignoriert. Zudem führt die Zusammenfassung in den Statistiken dazu, dass der spezifische Verlust bei 'hoch' verschleiert wird, während der Gewinn bei 'mittel' betont wird."
+  }
+}

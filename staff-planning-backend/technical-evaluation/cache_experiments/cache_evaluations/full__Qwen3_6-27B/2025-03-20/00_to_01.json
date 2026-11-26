@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-20",
+  "recommendation_index": 1,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-20/00_to_01.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Gesamteffizienz durch reduzierte Fahrtzeiten und erhöht die Erfahrungswerte bei wichtigen Zuordnungen, obwohl ein Mitarbeiter nun früher enden muss als der Klient.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist die Versorgung weiterhin gesichert; Lena Walter erhält eine positivere Zuordnung mit mehr Erfahrung und früherem Ende, was die Qualität steigert.",
+    "detail_level_2_assessment": "Lena Walters neue Zuordnung ist deutlich besser (mehr Erfahrung, früherer Abschluss), während Lina Walter zwar weniger Erfahrung hat, aber dafür auch früher endet, was das Risiko mindert.",
+    "änderungen": [
+      {
+        "ma": "Lena Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:45 -> nachher: 11:45",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 2 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 13:45",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 18 min -> nachher: 18 min",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 14:00 -> nachher: 12:30",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnitt: vorher: 11:30 -> nachher: 10:00, Max: vorher: 18:00 -> nachher: 18:00, Min: vorher: 5:00 -> nachher: 2:00",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mit Erfahrung (hoch): vorher: 1 -> nachher: 2, Ohne Erfahrung (hoch): vorher: 1 -> nachher: 0, Durchschnittlich Erfahrung (mittel): vorher: 3 -> nachher: 2",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Voller Zeitraum (hoch): vorher: 1 -> nachher: 2, Teilweiser Zeitraum (hoch): vorher: 1 -> nachher: 0, Durchschnittlich früher (hoch): entfernt",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2248,
+        "output_tokens": 286,
+        "total_tokens": 2534
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1528,
+        "output_tokens": 428,
+        "total_tokens": 1956
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1499,
+        "output_tokens": 158,
+        "total_tokens": 1657
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-20/00_to_01.json"
+}

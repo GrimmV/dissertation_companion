@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-28/03_to_11.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_11.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung stellt einen neutralen Tausch zwischen zwei Klienten mittlerer bzw. niedriger Priorität dar, ohne dass hochpriorisierte Fälle betroffen sind oder kritische Ressourcenengpässe entstehen.",
+    "detail_level_1_assessment": "Da keine Klienten mit hoher Priorität durch diese Anpassung direkt beeinträchtigt werden und die Verfügbarkeit der Mitarbeiter sowie die Schulzuordnungen stabil bleiben, gibt es keine negativen Auswirkungen auf die Kernziele der Planung.",
+    "detail_level_2_assessment": "Der Austausch betrifft Niklas Mayer (von Anton Peters zu Hannah Schmidt) und Jonas Weber (von Hannah Schmidt zu Anton Peters); beide neuen Zuordnungen sind aufgrund fehlender spezifischer Vorerfahrung mit den jeweiligen Klienten leicht suboptimal im Vergleich zur Erfahrungstiefe von Jonas Weber bei Anton Peters, aber da die Prioritäten niedrig/mittel sind und die Schulen identisch bleiben, ist dies vertretbar."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "implicit",
+        "contradiction": false,
+        "evidence_quote": "beide neuen Zuordnungen sind aufgrund fehlender spezifischer Vorerfahrung mit den jeweiligen Klienten leicht suboptimal im Vergleich zur Erfahrungstiefe von Jonas Weber bei Anton Peters",
+        "reason": "The explanation acknowledges that the new assignments lack specific prior experience compared to the previous setup ('fehlender spezifischer Vorerfahrung'), which aligns with the fact that familiarity/experience decreases. However, it characterizes this drop as 'leicht suboptimal' (slightly suboptimal) rather than 'substantial,' making the communication implicit regarding the severity, though the direction of the change (decrease in experience/familiarity) is correctly stated.",
+        "token_usage": {
+          "input_tokens": 1146,
+          "output_tokens": 193,
+          "total_tokens": 1339
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

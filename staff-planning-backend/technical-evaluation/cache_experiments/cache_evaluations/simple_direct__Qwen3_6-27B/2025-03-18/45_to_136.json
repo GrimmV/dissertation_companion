@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 136,
+  "parent_index": 45,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/45_to_136.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer kritischen Qualifikationslücke bei einem hochpriorisierten Klienten und schwächt die Zuordnung eines weiteren Hochrisiko-Klienten durch den Verlust von Erfahrungswissen.",
+    "detail_level_1_assessment": "Klient Max Bauer (Priorität: hoch) verliert seinen qualifizierten Betreuer Felix Mayer, der über die nötige Diabetes-Qualifikation verfügt; der neue Mitarbeiter Finn Zimmermann besitzt diese Qualifikation nicht. Zudem wird Ben Bauer (Priorität: hoch) nun von einem neuen Mitarbeiter ohne Vorerfahrung betreut.",
+    "detail_level_2_assessment": "Bei der neu hinzugefügten Zuordnung von Finn Zimmermann zu Max Bauer fehlt die essentielle 'diabetes'-Qualifikation, was ein direktes Sicherheitsrisiko für einen Klienten mit hoher Priorität darstellt.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 4880,
+        "output_tokens": 199,
+        "total_tokens": 5079
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/45_to_136.json"
+}

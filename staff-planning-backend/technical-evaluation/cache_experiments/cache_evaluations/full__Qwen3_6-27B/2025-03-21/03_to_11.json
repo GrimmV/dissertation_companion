@@ -1,0 +1,84 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 11,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/03_to_11.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Effizienz und Erfahrungswerte signifikant, führt jedoch zu einem kritischen Konflikt bei einer hochpriorisierten Klientenzuordnung.",
+    "detail_level_1_assessment": "Während die durchschnittliche Fahrtzeit sinkt und Tom Werner positive Erfahrungen sammelt, entsteht ein Problem für einen Hochprioritäts-Klienten, da dessen Betreuer nun früher gehen muss als der Klient verfügbar ist.",
+    "detail_level_2_assessment": "Der neue Fall eines Mitarbeiters, der bei einem Hochprioritäts-Klienten vollständig früher geht als dieser, verstößt gegen das strikte Regelwerk, dass der Tagesplan kürzer sein muss als die Verfügbarkeit.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 14:00 -> nachher: 11:30",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Max König",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 12 min -> nachher: 3 min",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-25 -> nachher: 2025-03-24",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit: vorher: 13:00 -> nachher: 9:00 (Hoch-Priorität reduziert sich von 16:00 auf 3:00, Mittel-Priorität entfernt 12:00, Niedrig-Priorität hinzugefügt 15:00)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Anzahl der Fälle wo Mitarbeiter früher gehen muss: vorher: 1 (teilweise) -> nachher: 2 (vollständig). Bei Hoch-Priorität: vorher 0 vollständig/0 teilweise -> nachher 1 vollständig. Bei Mittel-Priorität: vorher 1 vollständig -> nachher 0.",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2249,
+        "output_tokens": 233,
+        "total_tokens": 2482
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1390,
+        "output_tokens": 300,
+        "total_tokens": 1690
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1369,
+        "output_tokens": 167,
+        "total_tokens": 1536
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/03_to_11.json"
+}

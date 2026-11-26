@@ -1,0 +1,110 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/00_to_02.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einem Nettoverlust an Erfahrungswerten bei den Klientenzuordnungen, da Jakob Bauer einen bekannten Klienten gegen einen neuen austauscht. Obwohl Emma Köhler profitiert, überwiegt das Risiko der unbekannten Kombination bei Jakob Bauer.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten bleibt die Versorgung gesichert, jedoch verschlechtert sich die Passgenauigkeit bei Jakob Bauer deutlich, während Finn Zimmermann neutral bleibt und Emma Köhler leicht verbessert wird.",
+    "detail_level_2_assessment": "Die Zuordnung von Jakob Bauer ist kritisch betroffen: Er verliert seine bestehende Erfahrung mit Jonas König (1 Tag) und übernimmt stattdessen Jonas Fischer ohne explizite Erfahrungsangabe, was das Risiko für Reibungsverluste erhöht.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Niklas Koch (bis 2025-03-18) -> nachher: Anna Bauer (bis 2025-03-18)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schwarz-Schule (2 Tage Erfahrung) -> nachher: Schwarz-Schule (2 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emma Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas Fischer (hoch, bis 2025-03-18) -> nachher: Jonas König (hoch, bis 2025-03-18)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Jonas Fischer (neu/keine explizite Erfahrungsangabe in Liste, aber Pflege-Qualifikation passt) -> nachher: Jonas König (1 Tag Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Jakob Bauer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Jonas König (hoch, bis 2025-03-18) -> nachher: Jonas Fischer (hoch, bis 2025-03-18)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Jonas König (1 Tag Erfahrung) -> nachher: Jonas Fischer (neu/keine explizite Erfahrungsangabe in Liste)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher Niklas Koch (2 Tage) -> nachher Anna Bauer (0 Tage), Emma Köhler: vorher Jonas Fischer (0 Tage) -> nachher Jonas König (1 Tag), Jakob Bauer: vorher Jonas König (1 Tag) -> nachher Jonas Fischer (0 Tage)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher Schwarz-Schule (2 Tage) -> nachher Schwarz-Schule (2 Tage), Emma Köhler: vorher Schmid-Schule (10 Tage) -> nachher Schmid-Schule (10 Tage), Jakob Bauer: vorher Schmid-Schule (2 Tage) -> nachher Schmid-Schule (2 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5792,
+        "output_tokens": 301,
+        "total_tokens": 6093
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 5913,
+        "output_tokens": 553,
+        "total_tokens": 6466
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1626,
+        "output_tokens": 197,
+        "total_tokens": 1823
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/00_to_02.json"
+}

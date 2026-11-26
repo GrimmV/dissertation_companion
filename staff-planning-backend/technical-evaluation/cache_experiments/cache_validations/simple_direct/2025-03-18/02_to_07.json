@@ -1,0 +1,33 @@
+{
+  "diff_key": "2025-03-18/02_to_07.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/02_to_07.json",
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/02_to_07.json",
+  "steps": {
+    "direct_assessment": {
+      "step": "direct_assessment",
+      "input": "entfernte Zuordnungen:\n[{'mitarbeiter': {'name': 'Finn Zimmermann', 'id': '1afaeba1-bd3c-4b8c-91a7-ec46a222c129', 'verfuegbar_bis': '2025-03-18', 'zeitfenster': [0.0, 23.983333333333334], 'qualifikationen': [], 'klient_erfahrung': [{'name': 'Lena Richter', 'tage': 13}, {'name': 'Niklas Koch', 'tage': 2}], 'schule_erfahrung': [{'name': 'Schwarz-Schule', 'tage': 2}, {'name': 'Klein-Schule', 'tage': 13}], 'schulen': {'Schmidt-Schule': 34, 'Koch-Schule': 41, 'Klein-Schule': 17, 'Mayer-Schule': 24, 'Schneider-Schule': 17, 'Schwarz-Schule': 19, 'König-Schule': 27, 'Müller-Schule': 22, 'Köhler-Schule (0)': 55, 'Schröder-Schule (0)': 31, 'Schmid-Schule': 19, 'Koch-Schule (0)': 41, 'Schmitt-Schule': 33, 'König-Schule (0)': 26, 'Bauer-Schule': 4, 'Schulze-Schule': 47, 'Neumann-Schule': 33, 'Schröder-Schule': 51, 'Wolf-Schule': 55, 'Richter-Schule': 38, 'Zimmermann-Schule': 28, 'Weber-Schule': 55, 'Braun-Schule': 45, 'Hofmann-Schule': 33}}, 'klient': {'name': 'Anna Bauer', 'id': '25f18a25-8380-4e3d-a971-5b24a366b7c9', 'nicht_vertreten_bis': '2025-03-18', 'anwesenheit': [7.75, 9.5], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, 'alternativeKlienten': [{'name': 'Lena Richter', 'id': '0ba5e25a-e7de-4dee-aa1f-090160f6e380', 'nicht_vertreten_bis': '2025-03-18', 'anwesenheit': [8.083333333333334, 13.166666666666666], 'qualifikationen': [], 'schule': 'Klein-Schule', 'prioritaet': 'niedrig'}, {'name': 'Niklas Koch', 'id': '13250917-09d0-4390-a3d3-7738402a119e', 'nicht_vertreten_bis': '2025-03-18', 'anwesenheit': [7.75, 13.0], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, {'name': 'Ben Bauer', 'id': '9012f21d-00c9-4bf7-9810-482a6a56a20d', 'nicht_vertreten_bis': '2025-03-18', 'anwesenheit': [7.75, 15.0], 'qualifikationen': ['diabetes'], 'schule': 'Bauer-Schule', 'prioritaet': 'hoch'}]}]\n\nhinzugefügte Zuordnungen:\n[{'mitarbeiter': {'name': 'Finn Zimmermann', 'id': '1afaeba1-bd3c-4b8c-91a7-ec46a222c129', 'verfuegbar_bis': '2025-03-18', 'zeitfenster': [0.0, 23.983333333333334], 'qualifikationen': [], 'klient_erfahrung': [{'name': 'Lena Richter', 'tage': 13}, {'name': 'Niklas Koch', 'tage': 2}], 'schule_erfahrung': [{'name': 'Schwarz-Schule', 'tage': 2}, {'name': 'Klein-Schule', 'tage': 13}], 'schulen': {'Schmidt-Schule': 34, 'Koch-Schule': 41, 'Klein-Schule': 17, 'Mayer-Schule': 24, 'Schneider-Schule': 17, 'Schwarz-Schule': 19, 'König-Schule': 27, 'Müller-Schule': 22, 'Köhler-Schule (0)': 55, 'Schröder-Schule (0)': 31, 'Schmid-Schule': 19, 'Koch-Schule (0)': 41, 'Schmitt-Schule': 33, 'König-Schule (0)': 26, 'Bauer-Schule': 4, 'Schulze-Schule': 47, 'Neumann-Schule': 33, 'Schröder-Schule': 51, 'Wolf-Schule': 55, 'Richter-Schule': 38, 'Zimmermann-Schule': 28, 'Weber-Schule': 55, 'Braun-Schule': 45, 'Hofmann-Schule': 33}}, 'klient': {'name': 'Lena Richter', 'id': '0ba5e25a-e7de-4dee-aa1f-090160f6e380', 'nicht_vertreten_bis': '2025-03-18', 'anwesenheit': [8.083333333333334, 13.166666666666666], 'qualifikationen': [], 'schule': 'Klein-Schule', 'prioritaet': 'niedrig'}, 'alternativeKlienten': [{'name': 'Niklas Koch', 'id': '13250917-09d0-4390-a3d3-7738402a119e', 'nicht_vertreten_bis': '2025-03-18', 'anwesenheit': [7.75, 13.0], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, {'name': 'Anna Bauer', 'id': '25f18a25-8380-4e3d-a971-5b24a366b7c9', 'nicht_vertreten_bis': '2025-03-18', 'anwesenheit': [7.75, 9.5], 'qualifikationen': [], 'schule': 'Schwarz-Schule', 'prioritaet': 'mittel'}, {'name': 'Ben Bauer', 'id': '9012f21d-00c9-4bf7-9810-482a6a56a20d', 'nicht_vertreten_bis': '2025-03-18', 'anwesenheit': [7.75, 15.0], 'qualifikationen': ['diabetes'], 'schule': 'Bauer-Schule', 'prioritaet': 'hoch'}]}]",
+      "output": "{\n  \"score\": \"eher ablehnen\",\n  \"general_assessment\": \"Die Änderung ersetzt eine Zuordnung zu einem Klienten mit mittlerer Priorität durch einen Klienten mit niedriger Priorität, was die Effizienz der Ressourcenallokation leicht verringert.\",\n  \"detail_level_1_assessment\": \"Klienten mit hoher Priorität sind von dieser spezifischen Austauschaktion nicht direkt betroffen, da weder Anna Bauer noch Lena Richter diese Kategorie zugeordnet haben; das Risiko für kritische Versorgungslücken bleibt gering.\",\n  \"detail_level_2_assessment\": \"Die neue Zuordnung Finn Zimmermanns zu Lena Richter (niedrige Priorität) ist weniger wertvoll als die ursprüngliche zu Anna Bauer (mittlere Priorität), obwohl die Schulerfahrung bei Klein-Schule gut ist, während die verlorene Erfahrung bei Schwarz-Schule und die höhere Priorität von Anna Bauer entgehen.\"\n}",
+      "clarity": {
+        "score": 9,
+        "explanation": "Die Ausgabe ist klar strukturiert und präzise formuliert. Die Begründungen sind logisch nachvollziehbar und lassen sich schnell erfassen.",
+        "token_usage": {
+          "input_tokens": 2899,
+          "output_tokens": 51,
+          "total_tokens": 2950
+        }
+      },
+      "coherence": {
+        "score": 9,
+        "explanation": "Die Ausgabe analysiert korrekt die Prioritätsänderung (mittel zu niedrig) und berücksichtigt die Erfahrungswerte basierend auf den Eingabedaten. Die Schlussfolgerung, dass der Wechsel von einer mittleren zu einer niedrigen Priorität ineffizient ist, folgt logisch aus dem primären Regelwerk.",
+        "token_usage": {
+          "input_tokens": 2923,
+          "output_tokens": 82,
+          "total_tokens": 3005
+        }
+      }
+    }
+  }
+}

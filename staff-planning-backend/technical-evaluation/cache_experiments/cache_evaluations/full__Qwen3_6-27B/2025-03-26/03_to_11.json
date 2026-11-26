@@ -1,0 +1,142 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 11,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_11.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Erfahrungswerte bei den Klienten und reduziert einige Fahrtzeiten, was positiv ist. Allerdings verschlechtert sich die Vertretungssituation für Tom Hoffmann leicht und die Schul-Erfahrung sinkt insgesamt, was jedoch keine kritischen Probleme darstellt.",
+    "detail_level_1_assessment": "Für hohe Priorität Klienten bleibt die Versorgung stabil; es gibt keine Verschlechterung der Kernkriterien wie Verfügbarkeit oder Tagesplanlänge im Verhältnis zur Mitarbeiterverfügbarkeit.",
+    "detail_level_2_assessment": "Tom Hoffmanns 'Klient nicht vertreten bis' verlängert sich um einen Tag (von 2025-03-26 auf 2025-03-27), was negativ bewertet wird, da dies das Risiko erhöht, dass er länger als geplant benötigt wird. Gleichzeitig steigt seine Fahrtzeit von 3 auf 14 Minuten, was zwar positiv wirkt, aber aufgrund der kurzen Dauer (<45 Min.) nur gering ins Gewicht fällt.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 13:00 -> nachher: 11:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 22 min -> nachher: 13 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Tim Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 4 Tage",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 19 min -> nachher: 10 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:30 -> nachher: 15:30",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Tom Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-26 -> nachher: 2025-03-27",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 3 min -> nachher: 14 min",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:30 -> nachher: 12:30",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit hoch: vorher: 18:00 -> nachher: 30:00, Durchschnittliche Fahrtzeit mittel: vorher: 23:40 -> nachher: 14:00, Durchschnittliche Fahrtzeit niedrig: vorher: 3:00 -> nachher: 13:00",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Mitte (mit Erfahrung): vorher: 0 -> nachher: 1, Mitte (ohne Erfahrung): vorher: 3 -> nachher: 2, Niedrig (mit Erfahrung): vorher: 1 -> nachher: 0, Niedrig (ohne Erfahrung): vorher: 0 -> nachher: 1",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Hoch (mit Erfahrung): vorher: 1 -> nachher: 0, Hoch (durchschnittlich Erfahrung): vorher: 11 -> nachher: 0, Mittel (mit Erfahrung): vorher: 0 -> nachher: 2, Mittel (durchschnittlich Erfahrung): vorher: 0 -> nachher: 7.5, Niedrig (mit Erfahrung): vorher: 1 -> nachher: 0, Niedrig (durchschnittlich Erfahrung): vorher: 4 -> nachher: 0",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Keine Änderung in der Verteilung der Prioritäten.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Keine signifikante Änderung in der Verfügbarkeit.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Keine Änderung in den Zeitrahmen-Konflikten.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2269,
+        "output_tokens": 524,
+        "total_tokens": 2793
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1773,
+        "output_tokens": 613,
+        "total_tokens": 2386
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1831,
+        "output_tokens": 235,
+        "total_tokens": 2066
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/03_to_11.json"
+}

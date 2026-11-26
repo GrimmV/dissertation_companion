@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 11,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_11.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da sie die Erfahrungslücke für Niklas Mayer durch die Nutzung der vorhandenen Expertise von Jonas Weber kompensiert.",
+    "detail_level_1_assessment": "Für Mitarbeiter mit hoher Priorität gibt es keine kritischen Verschlechterungen; stattdessen wird ein erfahrener Mitarbeiter (Jonas) einem bekannten Klienten zugeordnet.",
+    "detail_level_2_assessment": "Während Niklas Mayer einen neuen Klienten ohne Vorerfahrung übernimmt, profitiert Jonas Weber davon, dass seine bestehende Erfahrung mit Anton Peters nun effektiv genutzt wird.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Anton Peters (Priorität: mittel) -> nachher: Hannah Schmidt (Priorität: niedrig)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Anton Peters -> nachher: Keine Erfahrung mit Hannah Schmidt",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Jonas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Hannah Schmidt (Priorität: niedrig) -> nachher: Anton Peters (Priorität: mittel)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 3 Tage Erfahrung mit Anton Peters, aber nicht zugewiesen -> nachher: Zugewiesen zu Anton Peters (bekannter Klient)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung: vorher: Niklas Mayer -> Anton Peters (mittel), Jonas Weber -> Hannah Schmidt (niedrig); nachher: Niklas Mayer -> Hannah Schmidt (niedrig), Jonas Weber -> Anton Peters (mittel)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Niklas Mayer: vorher: keine Erfahrung mit Hannah Schmidt, nachher: neue Zuweisung; Jonas Weber: vorher: 3 Tage Erfahrung mit Anton Peters, nachher: behält Anton Peters",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Niklas Mayer: vorher: Schmitz-Schule (2 Tage), Schmid-Schule (7 Tage in Schulprofil); nachher: übernimmt Hannah Schmidt an Schmid-Schule. Jonas Weber: bleibt bei Schmid-Schule.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 3985,
+        "output_tokens": 268,
+        "total_tokens": 4253
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4106,
+        "output_tokens": 323,
+        "total_tokens": 4429
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1414,
+        "output_tokens": 146,
+        "total_tokens": 1560
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/03_to_11.json"
+}

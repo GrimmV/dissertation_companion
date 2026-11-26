@@ -1,0 +1,78 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 5,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/01_to_05.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer signifikanten Verschlechterung der Effizienz durch drastisch erhöhte Fahrtzeiten und einen Verlust an spezifischer Klientenerfahrung, was die Qualität der Betreuung potenziell gefährdet.",
+    "detail_level_1_assessment": "Für den Klienten Tom Herrmann bedeutet der Wechsel von einem erfahrenen Mitarbeiter (Tom Werner) zu einem neuen Mitarbeiter (Charlotte Zimmermann) das Fehlen bestehender Beziehungserfahrung, was besonders bei prioritären Fällen kritisch ist.",
+    "detail_level_2_assessment": "Der Austausch resultiert in einer Verdoppelung der geschätzten Fahrtdauer auf ca. 7 Stunden, was weit über dem akzeptablen Limit liegt und gleichzeitig die Kontinuität der Betreuung unterbricht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Tom Herrmann -> nachher: Charlotte Zimmermann",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Becker-Schule (1 Tag) -> nachher: Becker-Schule (1 Tag)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: ca. 3h 25min (geschätzt basierend auf Zeitfenstern) -> nachher: ca. 7h (geschätzt basierend auf Zeitfenstern)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Klient: vorher: Tom Herrmann (1 Tag Erfahrung) -> nachher: Charlotte Zimmermann (0 Tage Erfahrung)",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Schule: vorher: Becker-Schule (1 Tag Erfahrung) -> nachher: Becker-Schule (1 Tag Erfahrung)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Keine explizite Änderung der Fahrtzeit, da beide Klienten an derselben Schule (Becker-Schule) betreut werden.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2653,
+        "output_tokens": 211,
+        "total_tokens": 2864
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 2774,
+        "output_tokens": 232,
+        "total_tokens": 3006
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1293,
+        "output_tokens": 180,
+        "total_tokens": 1473
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/01_to_05.json"
+}

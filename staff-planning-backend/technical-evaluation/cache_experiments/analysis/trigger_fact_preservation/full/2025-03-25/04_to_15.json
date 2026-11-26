@@ -1,0 +1,65 @@
+{
+  "diff_key": "2025-03-25/04_to_15.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial",
+    "high_priority_früher_goes_down"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_15.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer deutlichen Verschlechterung der Planung für mittel priorisierte Klienten durch Verlust von Erfahrungswerten und reduzierter Verfügbarkeit, während die hoch priorisierten Klienten zwar negativ betroffen sind, aber keine kritischen Ausfälle erleiden.",
+    "detail_level_1_assessment": "Für hoch priorisierte Klienten ergibt sich eine negative Beeinflussung bei Tom Werner (Endzeit verlängert), jedoch bleiben die anderen Zuordnungen stabil oder verbessern sich leicht; insgesamt ist dies vertretbar, da keine kritischen Engpässe entstehen.",
+    "detail_level_2_assessment": "Der stärkste negative Effekt tritt bei Finn Bauer auf: Die Fahrtzeit steigt stark an (4 → 14 min) und es kommt zum vollständigen Verlust von Erfahrung mit dem Klienten und der Schule, was die Qualität der Betreuung mindert."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "es kommt zum vollständigen Verlust von Erfahrung mit dem Klienten und der Schule",
+        "reason": "The explanation explicitly states that there is a 'complete loss of experience with the client and the school' for Finn Bauer, which directly corresponds to the fact that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1132,
+          "output_tokens": 118,
+          "total_tokens": 1250
+        }
+      },
+      "correctly_preserved": true
+    },
+    {
+      "fact_id": "high_priority_früher_goes_down",
+      "rule_name": "high_priority_früher_goes_down",
+      "severity": "caution",
+      "statement": "The timing or availability situation worsens for high-priority clients.",
+      "judgment": {
+        "fact_id": "high_priority_früher_goes_down",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "während die hoch priorisierten Klienten zwar negativ betroffen sind",
+        "reason": "The explanation explicitly states that high-priority clients are negatively affected ('negativ betroffen'), which aligns with the fact that their situation worsens.",
+        "token_usage": {
+          "input_tokens": 1140,
+          "output_tokens": 111,
+          "total_tokens": 1251
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 2,
+  "n_correctly_preserved": 2,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

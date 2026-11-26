@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-17/00_to_01.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/00_to_01.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Versorgungssituation für den Klienten Moritz Köhler, dessen Priorität von mittel auf niedrig sinkt und der zudem einen erfahrenen Betreuer verliert. Zwar profitieren andere Mitarbeiter von besseren Erfahrungswerten, dies kompensiert jedoch den Verlust an Kontinuität und Priorisierung bei einem bestehenden Fall nicht vollständig.",
+    "detail_level_1_assessment": "Für hochpriorisierte oder bestehende Klienten wie Moritz Köhler ist die Reduzierung der Betreuungserfahrung (von 6 auf 0 Tage) und die damit verbundene Herabstufung der Priorität negativ, da die Beziehung zum bisherigen Betreuer unterbrochen wird.",
+    "detail_level_2_assessment": "Die Zuordnung von Tom Werner zu Tom Herrmann statt Moritz Köhler führt dazu, dass Moritz Köhler keinen erfahrenden Betreuer mehr hat und seine Priorität gesenkt wird, was ein klares negatives Signal für die Qualität der Planung darstellt."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Moritz Köhler keinen erfahrenden Betreuer mehr hat",
+        "reason": "The explanation explicitly states that the client loses an experienced caregiver ('keinen erfahrenden Betreuer mehr hat') and cites a drop in experience days from 6 to 0, which directly confirms the substantial decrease in familiarity/experience.",
+        "token_usage": {
+          "input_tokens": 1168,
+          "output_tokens": 129,
+          "total_tokens": 1297
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

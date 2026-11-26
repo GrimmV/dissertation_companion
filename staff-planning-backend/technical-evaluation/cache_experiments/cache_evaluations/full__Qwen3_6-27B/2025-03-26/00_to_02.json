@@ -1,0 +1,156 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 2,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/00_to_02.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung führt zu einer signifikanten Verschlechterung der Erfahrungswerte bei Klienten mit mittlerer Priorität und erhöht die durchschnittliche Fahrtzeit, was ineffizient ist. Zwar verbessert sich die Verfügbarkeit leicht, doch dies kompensiert den Verlust an Kontinuität und Effizienz nicht.",
+    "detail_level_1_assessment": "Bei Klienten mit hoher Priorität bleibt die Versorgung stabil, da keine negativen Auswirkungen auf deren spezifische Zuordnungen oder Verfügbarkeiten berichtet werden; das Hauptproblem liegt bei der Mittelpriorität.",
+    "detail_level_2_assessment": "Tom Werner verliert seine bestehende Erfahrung (von 6 Tagen auf 'Keine') für einen Klienten, was die Qualität der Betreuung mindert, während gleichzeitig die Fahrtdauer von 8 auf 17 Minuten steigt, ohne dass ein kritischer Vorteil entsteht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 9:52 -> nachher: 12:54",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 8 min -> nachher: 17 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 6 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Ben Schulz",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:00 -> nachher: 15:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 15 min -> nachher: 4 min",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lena Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 12:54 -> nachher: 15:00",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 1 min -> nachher: 11 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Leon Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:30 -> nachher: 9:52",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 9 min -> nachher: 19 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 1 Tage -> nachher: Keine",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit (hoch): vorher: 8:00 -> nachher: 14:00, Durchschnittliche Fahrtzeit (mittel): vorher: 8:30 -> nachher: 11:30",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Mittlere Priorität - Mit Erfahrung: vorher: 2 -> nachher: 1, Mittlere Priorität - Ohne Erfahrung: vorher: 0 -> nachher: 1",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Mittlere Priorität - Durchschnittlich Erfahrung: vorher: 6.5 -> nachher: 1",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Keine Änderung in der Verteilung der Prioritäten.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Mitarbeiterverfügbarkeit in Tagen",
+          "änderung": "Mittlere Priorität - Voller Zeitraum: vorher: 2 -> nachher: 1, Mittlere Priorität - Teilweiser Zeitraum: vorher: 0 -> nachher: 1, Mittlere Priorität - Durchschnittlich Fehlend: vorher: 0 -> nachher: -1",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Keine Änderung.",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "negativ"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2236,
+        "output_tokens": 433,
+        "total_tokens": 2669
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1649,
+        "output_tokens": 753,
+        "total_tokens": 2402
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1847,
+        "output_tokens": 203,
+        "total_tokens": 2050
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/00_to_02.json"
+}

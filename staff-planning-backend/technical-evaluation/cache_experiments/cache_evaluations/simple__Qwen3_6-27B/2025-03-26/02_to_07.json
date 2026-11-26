@@ -1,0 +1,174 @@
+{
+  "date": "2025-03-26",
+  "recommendation_index": 7,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/02_to_07.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da alle hochpriorisierten Klienten weiterhin bedient werden und keine kritischen Verfügbarkeitskonflikte entstehen. Zwar gibt es negative Auswirkungen auf die Erfahrungswerte bei einzelnen Mitarbeitern, dies wird jedoch durch positive Effekte bei anderen ausgeglichen.",
+    "detail_level_1_assessment": "Bei den hochpriorisierten Klienten (Luisa Zimmermann, Nora Wolf, David Schneider) bleibt die Versorgung gesichert; zwar wechseln die zuständigen Mitarbeiter, aber es bestehen keine gravierenden Nachteile bezüglich Verfügbarkeit oder grundlegendem Erfahrungsdefizit.",
+    "detail_level_2_assessment": "Der signifikanteste Nachteil liegt bei Emma Maier, die von einem bekannten Klienten (David Schneider, 2 Tage Erfahrung) zu einem unbekannten (Amelie Werner) wechselt, was das Risiko erhöht; dieser Punkt wird jedoch durch die verbesserte Passung bei Tom Werner (6 Tage Erfahrung mit Moritz Köhler) und Samuel Meier teilweise kompensiert.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Luisa Zimmermann (bis 2025-03-26) -> nachher: Moritz Köhler (bis 2025-03-27)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Luisa Zimmermann -> nachher: 6 Tage Erfahrung mit Moritz Köhler",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Ben Schulz",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Johanna Richter (bis 2025-03-27) -> nachher: Lena Krüger (bis 2025-03-29)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Meier-Schule -> nachher: Walter-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Samuel Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Nora Wolf (bis 2025-03-26) -> nachher: David Schneider (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Nora Wolf -> nachher: 2 Tage Erfahrung mit David Schneider",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lena Klein",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Lena Krüger (bis 2025-03-29) -> nachher: Luisa Zimmermann (bis 2025-03-26)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Keine spezifische Erfahrung erwähnt für Braun-Schule -> nachher: Braucht Erfahrung für Braun-Schule (keine explizite Erfahrung gelistet, aber Priorität hoch)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Leon Hoffmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Moritz Köhler (bis 2025-03-27) -> nachher: Johanna Richter (bis 2025-03-27)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Moritz Köhler -> nachher: 1 Tag Erfahrung mit Johanna Richter",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: David Schneider (bis 2025-03-26) -> nachher: Amelie Werner (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 2 Tage Erfahrung mit David Schneider -> nachher: Keine Erfahrung mit Amelie Werner",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Amelie Werner (bis 2025-03-26) -> nachher: Nora Wolf (bis 2025-03-26)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine Erfahrung mit Amelie Werner -> nachher: Keine Erfahrung mit Nora Wolf",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Luisa Zimmermann (Priorität: hoch): vorher von Tom Werner bedient -> nachher von Lena Klein bedient; Nora Wolf (Priorität: hoch): vorher von Samuel Meier bedient -> nachher von Noah Meier bedient; David Schneider (Priorität: hoch): vorher von Emma Maier bedient -> nachher von Samuel Meier bedient; Amelie Werner (Priorität: mittel) und Moritz Köhler (Priorität: mittel) wurden ebenfalls umverteilt.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner hat Erfahrung mit Moritz Köhler (6 Tage), jetzt wird er diesen Klienten bedienen. Ben Schulz hatte keine spezifische Erfahrung mit Lena Krüger, nimmt diese Aufgabe nun auf. Samuel Meier hat Erfahrung mit David Schneider (2 Tage), bleibt bei diesem Klienten. Leon Hoffmann hat Erfahrung mit Johanna Richter (1 Tag), nimmt diese Aufgabe nun auf. Emma Maier verliert den erfahrenen Klienten David Schneider, erhält stattdessen Amelie Werner (keine Erfahrung). Noah Meier bekommt Nora Wolf (keine Erfahrung).",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner hat 12 Tage Erfahrung an der Lehmann-Schule (Moritz Köhlers Schule). Lena Klein hat kaum Erfahrung an der Braun-Schule (1 Tag) für Luisa Zimmermann. Noah Meier hat keine Erfahrung an der Schmid-Schule (Nora Wolfs Schule). Samuel Meier hat 2 Tage Erfahrung an der Schmid-Schule (David Schneiders Schule).",
+          "effect": "negativ"
+        },
+        {
+          "relevant_feature": "Mitarbeiter muss früher gehen als der Klient",
+          "änderung": "Tom Werner ist bis 13.5 Uhr verfügbar, Moritz Köhler ist bis 9.88 Uhr anwesend (OK). Lena Klein ist ganztags verfügbar, Luisa Zimmermann bis 12.91 Uhr (OK). Samuel Meier ist ganztags verfügbar, David Schneider bis 15.25 Uhr (OK). Ben Schulz ist ganztags verfügbar, Lena Krüger bis 15.0 Uhr (OK). Leon Hoffmann ist ganztags verfügbar, Johanna Richter bis 15.5 Uhr (OK). Emma Maier ist ganztags verfügbar, Amelie Werner bis 15.5 Uhr (OK). Noah Meier ist ganztags verfügbar, Nora Wolf bis 12.5 Uhr (OK).",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 14274,
+        "output_tokens": 637,
+        "total_tokens": 14911
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 14395,
+        "output_tokens": 1210,
+        "total_tokens": 15605
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 2464,
+        "output_tokens": 236,
+        "total_tokens": 2700
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-26/02_to_07.json"
+}

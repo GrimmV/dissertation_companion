@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/01_to_04.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/01_to_04.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass ein Klient mit mittlerer Priorität zugunsten eines Klienten mit niedriger Priorität nicht bedient wird, was gegen das primäre Ziel der Versorgung hoher Prioritäten verstößt.",
+    "detail_level_1_assessment": "Es werden keine Klienten mit hoher Priorität direkt betroffen oder entlassen; jedoch wird die Bedienung eines mittelprioritären Klienten aufgegeben, ohne dass ein höherprioritärer Bedarf dringend erfüllt wird.",
+    "detail_level_2_assessment": "Der Mitarbeiter Tom Werner verliert die Zuordnung zu Moritz Köhler (Priorität: mittel), bei dem er bereits Erfahrung hat, und erhält stattdessen eine Zuordnung zu Charlotte Zimmermann (Priorität: niedrig); dies stellt einen Rückschritt in der Prioritätsabfolge dar."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Der Mitarbeiter Tom Werner verliert die Zuordnung zu Moritz Köhler (Priorität: mittel), bei dem er bereits Erfahrung hat",
+        "reason": "The explanation explicitly states that the employee loses an assignment to a client with whom he already has experience ('bei dem er bereits Erfahrung hat'), which directly communicates that client/school familiarity decreases.",
+        "token_usage": {
+          "input_tokens": 1124,
+          "output_tokens": 130,
+          "total_tokens": 1254
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

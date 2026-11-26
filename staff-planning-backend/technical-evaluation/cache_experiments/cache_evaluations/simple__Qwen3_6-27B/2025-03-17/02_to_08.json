@@ -1,0 +1,121 @@
+{
+  "date": "2025-03-17",
+  "recommendation_index": 8,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-17/02_to_08.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher ablehnen",
+    "general_assessment": "Die Änderung verbessert zwar die Erfahrungswerte für Tom Werner deutlich, führt jedoch zu einem klaren Verlust an Kontinuität und Erfahrung für Marie Schröder und Niklas Weber, was insgesamt als negativ einzustufen ist.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten entsteht ein Risiko durch den kompletten Verlust der bisherigen Zuordnungen bei Niklas Weber (auf 0 Tage) und die Reduktion bei Marie Schröder, während der Gewinn bei Tom Werner diesen Ausgleich nicht vollständig kompensiert.",
+    "detail_level_2_assessment": "Bei Niklas Weber verschlechtert sich die Situation kritisch, da sowohl die Klientenerfahrung (Moritz Köhler auf 0 Tage) als auch die Schulerfahrung (Lehmann-Schule auf 0 Tage) komplett verloren gehen, wodurch keine Beziehungskontinuität mehr besteht.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Charlotte Zimmermann (1 Tag) -> nachher: Moritz Köhler (6 Tage)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Becker-Schule (1 Tag) -> nachher: Lehmann-Schule (12 Tage)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Marie Schröder",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Nora Schmid (2 Tage) -> nachher: Sarah Herrmann (1 Tag)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Neumann-Schule (2 Tage) -> nachher: Müller-Schule (1 Tag)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Niklas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Moritz Köhler (1 Tag) -> nachher: Niklas Hartmann (0 Tage)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Lehmann-Schule (1 Tag) -> nachher: Köhler-Schule (0) (0 Tage)",
+            "effect": "negativ"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Emily Neumann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Niklas Hartmann (0 Tage) -> nachher: Nora Schmid (0 Tage)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Köhler-Schule (0) (0 Tage) -> nachher: Neumann-Schule (0 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: Charlotte Zimmermann (0 Tage) -> Moritz Köhler (6 Tage), Marie Schröder: Nora Schmid (2 Tage) -> Sarah Herrmann (1 Tag), Niklas Weber: Moritz Köhler (1 Tag) -> Niklas Hartmann (0 Tage), Emily Neumann: Niklas Hartmann (0 Tage) -> Nora Schmid (0 Tage)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: Becker-Schule (1 Tag) -> Lehmann-Schule (12 Tage), Marie Schröder: Neumann-Schule (2 Tage) -> Müller-Schule (1 Tag), Niklas Weber: Lehmann-Schule (1 Tag) -> Köhler-Schule (0) (0 Tage), Emily Neumann: Köhler-Schule (0) (0 Tage) -> Neumann-Schule (0 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Keine signifikante Änderung der Gesamt-Fahrzeiten erkennbar, alle Werte liegen im akzeptablen Bereich (<45 Min).",
+          "effect": "neutral"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 8099,
+        "output_tokens": 335,
+        "total_tokens": 8434
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 8220,
+        "output_tokens": 642,
+        "total_tokens": 8862
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1722,
+        "output_tokens": 206,
+        "total_tokens": 1928
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-17/02_to_08.json"
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-18",
+  "recommendation_index": 57,
+  "parent_index": 18,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/18_to_57.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da die negativen Auswirkungen bei Finn Zimmermann durch die deutliche Verbesserung der Schul-Erfahrung bei Felix Mayer kompensiert werden und keine hohen Prioritätsklienten gefährdet sind.",
+    "detail_level_1_assessment": "Für Mitarbeiter mit hoher Priorität (hier implizit durch die Klientenzuordnung gegeben) bleibt die Versorgung sichergestellt; zwar verliert Finn an spezifischer Schulerfahrung, aber die Kernanforderung der Kennzeichnung zwischen MA und Klient bleibt neutral.",
+    "detail_level_2_assessment": "Bei Finn Zimmermann verschlechtert sich die Schul-Erfahrung von 4 auf 2 Tage, was jedoch weniger kritisch ist als der Gewinn bei Felix Mayer, der von 0 auf 8 Tage Erfahrung bei der Bauer-Schule steigt, was die Gesamtstabilität erhöht.",
+    "änderungen": [
+      {
+        "ma": "Finn Zimmermann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Ben Bauer (hoch) -> nachher: Anna Bauer (mittel)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Bauer-Schule (4 Tage Erfahrung) -> nachher: Schwarz-Schule (2 Tage Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Felix Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Max Bauer (hoch) -> nachher: Ben Bauer (hoch)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schröder-Schule (0) (keine spezifische Erfahrungsangabe im Kontext der Hauptzuordnung, aber allgemeine Schulkenntnisse vorhanden) -> nachher: Bauer-Schule (8 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Finn Zimmermann: vorher Ben Bauer (0 Tage) -> nachher Anna Bauer (0 Tage), Felix Mayer: vorher Max Bauer (0 Tage) -> nachher Ben Bauer (0 Tage)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Finn Zimmermann: vorher Bauer-Schule (4 Tage) -> nachher Schwarz-Schule (2 Tage), Felix Mayer: vorher Schröder-Schule (0) (29 Tage) -> nachher Bauer-Schule (22 Tage)",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4778,
+        "output_tokens": 224,
+        "total_tokens": 5002
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4899,
+        "output_tokens": 332,
+        "total_tokens": 5231
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1379,
+        "output_tokens": 202,
+        "total_tokens": 1581
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-18/18_to_57.json"
+}

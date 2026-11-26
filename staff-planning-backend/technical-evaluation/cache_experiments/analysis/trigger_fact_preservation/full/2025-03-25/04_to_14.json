@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-25/04_to_14.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/04_to_14.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verbessert zwar die Erfahrungswerte bei mittlerer Priorität, verschlechtert jedoch die Planung für Mia Klein negativ und erhöht die durchschnittlichen Fahrtzeiten deutlich.",
+    "detail_level_1_assessment": "Bei Klienten mit hoher Priorität gibt es keine kritischen Verschlechterungen; Tom Werner und Finn Bauer bleiben innerhalb ihrer Verfügbarkeiten, wobei ihre Endzeiten sich austauschen, was neutral ist.",
+    "detail_level_2_assessment": "Mia Klein erhält eine Zuordnung mit einer späten Beendigungszeit (15:30), was im Vergleich zur vorherigen Situation (12:30) eine negative Auswirkung darstellt und somit die individuelle Belastung oder Passgenauigkeit beeinträchtigt."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": false,
+        "polarity_correct": true,
+        "explicitness": "not_present",
+        "contradiction": false,
+        "evidence_quote": "",
+        "reason": "The explanation discusses changes in end times, travel times, and individual burden for specific staff members (Mia Klein, Tom Werner, Finn Bauer). It does not mention any decrease in client or school familiarity/experience for assignments.",
+        "token_usage": {
+          "input_tokens": 1108,
+          "output_tokens": 110,
+          "total_tokens": 1218
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

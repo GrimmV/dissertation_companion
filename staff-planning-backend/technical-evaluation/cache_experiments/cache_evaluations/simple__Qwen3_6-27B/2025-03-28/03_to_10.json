@@ -1,0 +1,105 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/03_to_10.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da der hochpriorisierte Klient Sophie Meyer nun einem erfahrenen Mitarbeiter (Niklas Mayer) zugeordnet wird, was die Qualitätssicherung verbessert. Der negative Effekt bei Finn Mayer betrifft einen niedrig priorisierten Klienten und kompensiert sich durch die gewonnenen Erfahrungen.",
+    "detail_level_1_assessment": "Für die hohen Prioritäten ist die Änderung vorteilhaft, da Niklas Mayer sowohl Schul- als auch Klientenerfahrung mit Sophie Meyer hat, während die Neuzuordnung von Jonas Weber neutral bleibt.",
+    "detail_level_2_assessment": "Bei Finn Mayer verschlechtert sich die Situation negativ, da er Hannah Schmidt übernimmt, obwohl er bereits Erfahrung an der gleichen Schule hatte; jedoch ist dieser Klient niedriger Priorität und der Verlust der direkten Klientenerfahrung weniger kritisch als der Gewinn bei der Hochprioritätszuordnung.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Anton Peters -> nachher: Sophie Meyer",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (0 Tage) -> nachher: Schmitz-Schule (2 Tage)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Jonas Weber",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Hannah Schmidt -> nachher: Anton Peters",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Hannah Schmidt (3 Tage) -> nachher: Anton Peters (3 Tage)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Finn Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sophie Meyer -> nachher: Hannah Schmidt",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmitz-Schule (0 Tage Erfahrung in Daten, aber Zuordnung existiert) -> nachher: Schmid-Schule (1 Tag)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Sophie Meyer (Priorität: hoch) war ursprünglich Finn Mayer zugeordnet, wird nun Niklas Mayer zugewiesen. Hannah Schmidt (Priorität: niedrig) war Jonas Weber zugeordnet, wird nun Finn Mayer zugewiesen. Anton Peters (Priorität: mittel) war Niklas Mayer zugeordnet, wird nun Jonas Weber zugewiesen.",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Niklas Mayer hat Erfahrung mit Sophie Meyer (2 Tage). Finn Mayer hatte Erfahrung mit Hannah Schmidt (1 Tag), verliert diese Zuordnung. Jonas Weber behält die Erfahrung mit Anton Peters (3 Tage).",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Niklas Mayer hat Erfahrung mit Schmitz-Schule (2 Tage), wo Sophie Meyer betreut wird. Finn Mayer hatte Erfahrung mit Schmid-Schule (1 Tag), betreut nun auch dort Hannah Schmidt. Jonas Weber hat Erfahrung mit Schmid-Schule (3 Tage), betreut weiterhin dort Anton Peters.",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 5884,
+        "output_tokens": 314,
+        "total_tokens": 6198
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 6005,
+        "output_tokens": 446,
+        "total_tokens": 6451
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1544,
+        "output_tokens": 207,
+        "total_tokens": 1751
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/03_to_10.json"
+}

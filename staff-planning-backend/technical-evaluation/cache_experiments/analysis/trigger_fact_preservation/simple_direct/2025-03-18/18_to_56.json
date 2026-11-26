@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/18_to_56.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/18_to_56.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung tauscht zwei hochpriorisierte Klienten gegen einen mittel- und einen hochpriorisierten aus, was die Gesamtversorgung der Hochprioritäten verschlechtert. Zudem verliert Felix Mayer seine qualifikationsgerechte Zuordnung für Diabetes-Patienten.",
+    "detail_level_1_assessment": "Es wird ein Klient mit hoher Priorität (Max Bauer) zugunsten eines Klienten mit mittlerer Priorität (Niklas Koch) entlassen, während gleichzeitig Ben Bauer (hoch) von einem qualifizierten auf einen nicht qualifizierten Mitarbeiter wechselt.",
+    "detail_level_2_assessment": "Felix Mayer hat die Qualifikation 'diabetes' und war zuvor Max Bauer (hoch, diabetes) zugeordnet; nun betreut er Ben Bauer (hoch, diabetes), ist aber Finn Zimmermann ohne diese Qualifikation wurde ebenfalls neu zugeordnet, wobei hier zwar kein direkter Konflikt besteht, das Gesamtbild jedoch durch den Verlust der optimalen Passung bei Max Bauer negativ beeinflusst wird."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Es wird ein Klient mit hoher Priorität (Max Bauer) ... entlassen",
+        "reason": "The explanation explicitly states that a high-priority client (Max Bauer) is dismissed ('entlassen'), which directly corresponds to the fact that a high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1174,
+          "output_tokens": 117,
+          "total_tokens": 1291
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

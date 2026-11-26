@@ -1,0 +1,99 @@
+{
+  "date": "2025-03-28",
+  "recommendation_index": 4,
+  "parent_index": 1,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-28/01_to_04.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Versorgungssituation insgesamt, da ein Klient mit hoher Priorität nun einem Mitarbeiter zugewiesen wird, während zuvor eine niedrige Priorität bedient wurde. Die negativen Auswirkungen auf den anderen Mitarbeiter sind geringfügig und werden durch die positiven Effekte bei der prioritären Zuordnung sowie die gesteigerte Erfahrungsausstattung ausgeglichen.",
+    "detail_level_1_assessment": "Für Niklas Mayer ergibt sich eine deutliche Verbesserung, da er nun einen hochpriorisierten Klienten betreut und dabei sowohl schulische als auch klientenspezifische Vorerfahrung nutzt. Dies stellt sicher, dass der wichtigste Bedarf effizient und kompetent gedeckt wird.",
+    "detail_level_2_assessment": "Obwohl Finn Mayer von einer hohen zu einer niedrigen Priorität wechselt, bleibt seine neue Zuweisung aufgrund vorhandener Erfahrungen neutral bis positiv im Kontext seiner Qualifikation, sodass kein kritisches Defizit entsteht.",
+    "änderungen": [
+      {
+        "ma": "Niklas Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Hannah Schmidt (niedrige Priorität) -> nachher: Sophie Meyer (hohe Priorität)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmid-Schule (0 Tage Erfahrung) -> nachher: Schmitz-Schule (2 Tage Erfahrung)",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Hannah Schmidt (0 Tage Erfahrung) -> nachher: Sophie Meyer (2 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Finn Mayer",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: Sophie Meyer (hohe Priorität) -> nachher: Hannah Schmidt (niedrige Priorität)",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Schmitz-Schule (0 Tage Erfahrung) -> nachher: Schmid-Schule (1 Tag Erfahrung)",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Sophie Meyer (0 Tage Erfahrung) -> nachher: Hannah Schmidt (1 Tag Erfahrung)",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Zuweisung: vorher: Hannah Schmidt (niedrig) -> nachher: Sophie Meyer (hoch)",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Niklas Mayer zu Sophie Meyer: vorher: 0 Tage -> nachher: 2 Tage; Finn Mayer zu Hannah Schmidt: vorher: 0 Tage -> nachher: 1 Tag",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Niklas Mayer bei Schmitz-Schule: vorher: 0 Tage -> nachher: 2 Tage; Finn Mayer bei Schmid-Schule: vorher: 0 Tage -> nachher: 1 Tag",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4344,
+        "output_tokens": 240,
+        "total_tokens": 4584
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4465,
+        "output_tokens": 445,
+        "total_tokens": 4910
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1484,
+        "output_tokens": 220,
+        "total_tokens": 1704
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-28/01_to_04.json"
+}

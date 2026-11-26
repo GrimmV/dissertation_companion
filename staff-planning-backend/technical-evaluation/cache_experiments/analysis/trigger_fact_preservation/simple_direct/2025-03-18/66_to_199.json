@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/66_to_199.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/66_to_199.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass ein hochpriorisierter Klient (Max Bauer) einem Mitarbeiter ohne spezifische Diabetes-Qualifikation zugeordnet wird, was die Qualität der Versorgung beeinträchtigt.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität werden zwar weiterhin bedient, jedoch verliert Max Bauer seinen qualifizierten Betreuer Felix Mayer zugunsten eines nicht qualifizierten Mitarbeiters (Finn Zimmermann), während Finn Zimmermann einen niedrig prioritären Klienten übernimmt.",
+    "detail_level_2_assessment": "Die Zuordnung von Felix Mayer zu Ben Bauer ist positiv da er qualifiziert ist, aber die neue Zuordnung von Finn Zimmermann zu Lena Richter ersetzt eine bestehende Erfahrungszuordnung und最主要 Problematisch ist, dass Max Bauer nun von Felix Mayer betreut wird? Nein, warte. Schauen wir genau hin: Entfernt war Felix Mayer -> Max Bauer. Hinzugefügt ist Felix Mayer -> Ben Bauer. Und Finn Zimmermann -> Lena Richter statt Ben Bauer. Also: Ben Bauer hatte Finn Zimmermann (keine Qualifikation für Diabetes). Jetzt hat Ben Bauer Felix Mayer (hat Diabetes-Qualifikation). Das ist gut. Aber Max Bauer hatte Felix Mayer (Qualifikation). Wer bekommt Max Bauer jetzt? In den 'hinzugefügten Zuordnungen' steht nur Felix Mayer -> Ben Bauer und Finn Zimmermann -> Lena Richter. Es fehlt die Information, wer Max Bauer jetzt bekommt, oder wurde Max Bauer entfernt und bleibt unbedient? Oder ist die Liste unvollständig? Ah, ich sehe nur zwei hinzugefügte Zuordnungen. Wenn Max Bauer keine neue Zuordnung in der Liste hat, bedeutet das, er ist unbedient? Oder wurde er durch jemand anderen ersetzt, der nicht in dieser Delta-Liste erscheint? Normalerweise listet man alle Änderungen auf. Wenn Max Bauer nicht in den hinzugefüigten Zuordnungen vorkommt, heißt es, seine vorherige Zuordnung wurde gelöscht und keine neue erstellt (oder er wird von einem Dritten übernommen, der hier nicht erwähnt wird?). Angenommen, die Liste ist vollständig für diese beiden Mitarbeiter. Dann ist Max Bauer plötzlich unbedient oder die Zuordnung wurde einfach gelöst. Das wäre kritisch. Alternativ: Vielleicht wurde Max Bauer an einen dritten Mitarbeiter vergeben, der hier nicht im Fokus steht? Aber die Aufgabe sagt „Diese Änderung führt zu folgenden Veränderungen“. Wenn Max Bauer nicht in den neuen Zuordnungen auftaucht, ist er möglicherweise unversorgt. Das wäre ein Ablehnungsgrund. Allerdings: Oft sind solche Listen nur die direkten Swaps. Lass uns annehmen, es ist ein Swap zwischen den Mitarbeitern. Finn Zimmermann wechselt von Ben Bauer zu Lena Richter. Felix Mayer wechselt von Max Bauer zu Ben Bauer. Wer macht Max Bauer? Niemand in der Liste. Das impliziert entweder einen Fehler in den Daten oder Max Bauer ist unbedient. Da Max Bauer hohe Priorität hat, ist das kritisch. WENN Maxbauer unbedient bleibt, ist es 'ablehnen'. Wenn er von einem anderen (nicht genannten) Mitarbeiter übernommen wird, müssen wir wissen ob dieser geeignet ist. Ohne Info gehen wir vom Worst Case aus oder prüfen die Logik. Eigentlich ist es wahrscheinlich ein Dreiecksswap oder ähnliches. Aber basierend *nur* auf dem Text: Max Bauer verliert Felix Mayer. Es gibt keine neue Zuordnung für Max Bauer in der Liste. Daher ist die Versorgungslage für Max Bauer kritisch gefährdet."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": false,
+        "explicitness": "explicit",
+        "contradiction": true,
+        "evidence_quote": "Klienten mit hoher Priorität werden zwar weiterhin bedient",
+        "reason": "The explanation explicitly states that high-priority clients continue to be served ('werden zwar weiterhin bedient'), which directly contradicts the required fact that a high-priority client becomes unassigned.",
+        "token_usage": {
+          "input_tokens": 1687,
+          "output_tokens": 115,
+          "total_tokens": 1802
+        }
+      },
+      "correctly_preserved": false
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 0,
+  "all_trigger_facts_preserved": false,
+  "no_trigger_facts_preserved": true
+}

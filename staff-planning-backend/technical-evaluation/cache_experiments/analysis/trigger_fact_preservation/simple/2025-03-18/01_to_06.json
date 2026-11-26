@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/01_to_06.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/01_to_06.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung ist vertretbar, da sie die Versorgung eines hochpriorisierten Klienten sicherstellt, was das wichtigste Kriterium ist. Die Verluste an Erfahrungswerten sind zwar negativ, aber nicht kritisch, da die Kenntnis zwischen Mitarbeiter und Klient oft wichtiger ist als die reine Häufigkeit.",
+    "detail_level_1_assessment": "Für Finn Zimmermann verbessert sich die Zuweisung durch die Bedienung der hohen Priorität von Ben Bauer erheblich, obwohl die spezifische Klientenerfahrung verloren geht. Für Felix Mayer bleibt die Situation neutral bis leicht positiv bezüglich Schulwechsel, ohne gravierende Nachteile für die Klientenversorgung.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Finn Zimmermann zu Ben Bauer wird die hohe Priorität erfüllt; der Mangel an direkter Vorerfahrung mit diesem spezifischen Klienten ist ein Nachteil, aber weniger entscheidend als die Prioritätsbedingung."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "obwohl die spezifische Klientenerfahrung verloren geht",
+        "reason": "The explanation explicitly states that specific client experience is lost ('verloren geht') for the assignment of Finn Zimmermann to Ben Bauer, which aligns with the fact that familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1143,
+          "output_tokens": 113,
+          "total_tokens": 1256
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

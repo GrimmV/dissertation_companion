@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-21/06_to_21.json",
+  "evaluation_mode": "full",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "commute_above_50_minutes"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/06_to_21.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung verschlechtert die Gesamtplanung erheblich durch massive Zunahme der Fahrtzeiten und kritische Reduktion der Mitarbeiterverfügbarkeit, was zu Lücken in der Versorgung führen kann.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten besteht das Risiko unzureichender Betreuung, da mehrere Mitarbeiter (Noah Peters, Emma Maier) ihre spezifische Erfahrung verlieren und gleichzeitig die allgemeine Verfügbarkeit im Team sinkt.",
+    "detail_level_2_assessment": "Besonders problematisch ist die Zuordnung von Emma Maier, deren Fahrtzeit drastisch auf 58 Minuten ansteigt und die zudem ihre Schul-Erfahrung verliert; dies kombiniert mit Lena Kochs verlängerten Nichtvertretungsfrist stellt ein kritisches Problem dar."
+  },
+  "facts": [
+    {
+      "fact_id": "commute_above_50_minutes",
+      "rule_name": "commute_above_50_minutes",
+      "severity": "caution",
+      "statement": "At least one added assignment creates a long commute above the relevant threshold.",
+      "judgment": {
+        "fact_id": "commute_above_50_minutes",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "deren Fahrtzeit drastisch auf 58 Minuten ansteigt",
+        "reason": "The explanation explicitly states that Emma Maier's commute time increases to 58 minutes, which is above the 50-minute threshold, directly confirming the fact.",
+        "token_usage": {
+          "input_tokens": 1117,
+          "output_tokens": 113,
+          "total_tokens": 1230
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

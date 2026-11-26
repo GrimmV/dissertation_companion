@@ -1,0 +1,142 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 1,
+  "parent_index": 0,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/00_to_01.json",
+  "evaluation_mode": "full",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung verbessert die Gesamteffizienz durch reduzierte Fahrtzeiten und erhöht die Erfahrungswerte bei den meisten Beteiligten, was positive Effekte überwiegt.",
+    "detail_level_1_assessment": "Für Klienten mit hoher Priorität ergibt sich kein Nachteil; im Gegenteil, die Zuordnungserfahrung wird bei mehreren Mitarbeitern positiv beeinflusst oder bleibt neutral.",
+    "detail_level_2_assessment": "Bei Emma Maier geht zwar die Klientenerfahrung verloren (von 3 auf 0 Tage), da jedoch keine neuen negativen Faktoren wie lange Fahrtzeiten oder fehlende Vertretung entstehen und andere Mitarbeiter profitieren, ist dieser Einzelfall nicht kritisch.",
+    "änderungen": [
+      {
+        "ma": "Lukas Köhler",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 15:00 -> nachher: 15:30",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Emma Maier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: 3 Tage -> nachher: Keine",
+            "effect": "negativ"
+          },
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-27 -> nachher: 2025-03-27",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "negativ"
+      },
+      {
+        "ma": "Tom Lehmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 25 min -> nachher: 10 min",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Lina Walter",
+        "relevant_changes": [],
+        "effect": "neutral"
+      },
+      {
+        "ma": "Emily Herrmann",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 1 min -> nachher: 18 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: 1 Tage",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Noah Meier",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: 30 min -> nachher: 45 min",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Klient)",
+            "änderung": "vorher: Keine -> nachher: Keine",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Fahrtzeit in Minuten",
+          "änderung": "Durchschnittliche Fahrtzeit hoch: vorher: 19:00 -> nachher: 12:39, Durchschnittliche Fahrtzeit niedrig: vorher: 9:30 -> nachher: 5:30",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Anzahl ohne Erfahrung (hoch): vorher: 2 -> nachher: 1, Anzahl ohne Erfahrung (niedrig): vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Anzahl ohne Erfahrung (hoch): vorher: 2 -> nachher: 0, Anzahl ohne Erfahrung (mittel): unverändert (1), Anzahl ohne Erfahrung (niedrig): vorher: 1 -> nachher: 0",
+          "effect": "positiv"
+        }
+      ],
+      "effect": "positiv"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 2261,
+        "output_tokens": 265,
+        "total_tokens": 2526
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 1902,
+        "output_tokens": 730,
+        "total_tokens": 2632
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1689,
+        "output_tokens": 163,
+        "total_tokens": 1852
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/00_to_01.json"
+}

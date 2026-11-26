@@ -1,0 +1,89 @@
+{
+  "date": "2025-03-21",
+  "recommendation_index": 10,
+  "parent_index": 3,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-21/03_to_10.json",
+  "evaluation_mode": "simple",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da der hochpriorisierte Klient Julian Hofmann weiterhin bedient wird und Tom Werner nun positive Erfahrungswerte mit seinem neuen Klienten bringt. Der Verlust an Schulerfahrung wird durch die gesteigerte Effizienz bei der Klientenzuordnung kompensiert.",
+    "detail_level_1_assessment": "Für die hohe Priorität bleibt die Versorgung gesichert, da Max König jetzt den hochrangigen Klienten Julian Hofmann betreut, während Tom Werner einen mittelpriorisierten Klienten übernimmt. Dies stellt sicher, dass die wichtigste Ressource auf das kritischste Ziel gerichtet ist.",
+    "detail_level_2_assessment": "Obwohl Tom Werner seine langjährige Erfahrung an der Wagner-Schule verliert, gewinnt er entscheidend an Sicherheit durch die bestehende Beziehung zu Moritz Köhler (6 Tage Erfahrung) im Gegensatz zur vorherigen Null-Erfahrung mit Julian Hofmann.",
+    "änderungen": [
+      {
+        "ma": "Tom Werner",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient Tag bis",
+            "änderung": "vorher: 2025-03-24 -> nachher: 2025-03-27",
+            "effect": "positiv"
+          },
+          {
+            "relevant_spalte": "Erfahrung (Schule)",
+            "änderung": "vorher: Wagner-Schule (keine Erfahrung) -> nachher: Lehmann-Schule (12 Tage Erfahrung)",
+            "effect": "positiv"
+          }
+        ],
+        "effect": "positiv"
+      },
+      {
+        "ma": "Max König",
+        "relevant_changes": [
+          {
+            "relevant_spalte": "Klient nicht vertreten bis",
+            "änderung": "vorher: 2025-03-25 -> nachher: 2025-03-24",
+            "effect": "neutral"
+          },
+          {
+            "relevant_spalte": "Fahrtzeit",
+            "änderung": "vorher: Neumann-Schule -> nachher: Wagner-Schule",
+            "effect": "neutral"
+          }
+        ],
+        "effect": "neutral"
+      }
+    ],
+    "statistiken": {
+      "relevant_changes": [
+        {
+          "relevant_feature": "Klienten-Priorität",
+          "änderung": "Tom Werner: vorher Klient Julian Hofmann (Priorität: hoch) -> nachher Klient Moritz Köhler (Priorität: mittel), Max König: vorher Klient Nora Schmid (Priorität: mittel) -> nachher Klient Julian Hofmann (Priorität: hoch)",
+          "effect": "neutral"
+        },
+        {
+          "relevant_feature": "Erfahrung mit dem Klienten",
+          "änderung": "Tom Werner: vorher keine Erfahrung mit Julian Hofmann -> nachher 6 Tage Erfahrung mit Moritz Köhler, Max König: vorher keine Erfahrung mit Nora Schmid -> nachher keine Erfahrung mit Julian Hofmann",
+          "effect": "positiv"
+        },
+        {
+          "relevant_feature": "Erfahrung mit der Schule",
+          "änderung": "Tom Werner: vorher 16 Tage Erfahrung Wagner-Schule -> nachher 8 Tage Erfahrung Lehmann-Schule, Max König: vorher 12 Tage Erfahrung Neumann-Schule -> nachher 3 Tage Erfahrung Wagner-Schule",
+          "effect": "negativ"
+        }
+      ],
+      "effect": "neutral"
+    },
+    "llm_calls": {
+      "statistics_summary": {
+        "call_name": "statistics_summary",
+        "input_tokens": 4813,
+        "output_tokens": 280,
+        "total_tokens": 5093
+      },
+      "assignments_summary": {
+        "call_name": "assignments_summary",
+        "input_tokens": 4934,
+        "output_tokens": 325,
+        "total_tokens": 5259
+      },
+      "assessment": {
+        "call_name": "assessment",
+        "input_tokens": 1429,
+        "output_tokens": 219,
+        "total_tokens": 1648
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-21/03_to_10.json"
+}

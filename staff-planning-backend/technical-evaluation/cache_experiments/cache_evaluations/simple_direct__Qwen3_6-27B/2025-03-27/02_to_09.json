@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-27",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-27/02_to_09.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung führt zu einer Umverteilung der Aufgaben, bei der zwei Klienten mit hoher Priorität (David Schwarz und Jonas Hoffmann) weiterhin von qualifizierten Mitarbeitern betreut werden, jedoch mit geringfügigen Nachteilen regarding Schul-Erfahrung oder Erfahrungstiefe. Die Gesamtversorgung bleibt stabil.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität sind weiterhin gut versorgt: Emma Köhler übernimmt David Schwarz (hohe Priorität), Tom Lehmann übernimmt Jonas Hoffmann (hohe Priorität). Beide Zuordnungen erfüllen die Kernanforderungen an Verfügbarkeit und Qualifikation.",
+    "detail_level_2_assessment": "Bei der Zuordnung von Emma Köhler zu David Schwarz geht die direkte Vorerfahrung verloren (ursprünglich hatte sie Erfahrung mit ihm, jetzt neu), aber sie hat Erfahrung in der Hofmann-Schule. Bei Tom Lehmann fehlt die spezifische Klientenerfahrung für Jonas Hoffmann, doch er deckt das Pflege-Qualifikationsprofil ab. Der Verlust der etablierten Paarung Lukas Köhler/David Schwarz zugunsten von Sarah Herrmann (mittlere Priorität) ist vertretbar, da David Schwarz nun durch Emma Köhler gesichert ist.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 11805,
+        "output_tokens": 281,
+        "total_tokens": 12086
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-27/02_to_09.json"
+}

@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-26/03_to_11.json",
+  "evaluation_mode": "simple",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "eher ablehnen",
+  "triggered_rules": [
+    "experience_drop_substantial"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-26/03_to_11.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt zu einer Verschlechterung der Planungseffizienz, da Tom Hoffmann einen Klienten ohne jegliche Erfahrung übernimmt und dabei seine vorhandene Schulerfahrung verliert. Obwohl die Priorisierung bei Emma Maier optimiert wird, überwiegen die negativen Effekte durch den Verlust etablierter Zuordnungen.",
+    "detail_level_1_assessment": "Für hochpriorisierte Klienten ist die Situation stabil, da Nora Wolf weiterhin bedient wird, jedoch von einem Mitarbeiter (Noah Meier) ohne spezifische Vorerfahrung. Der Gewinn bei Tim Maier durch bessere Schul- und Klientenerfahrung kann die Nachteile bei anderen Stellen nicht vollständig kompensieren.",
+    "detail_level_2_assessment": "Der kritischste Punkt ist die Neuzuordnung von Moritz Köhler an Tom Hoffmann: Dieser wechselt von einer Schule mit 4 Tagen Erfahrung zu einer unbekannten Schule und hat keine Erfahrung mit dem neuen Klienten, was das Risiko für Störungen erhöht."
+  },
+  "facts": [
+    {
+      "fact_id": "experience_drop_substantial",
+      "rule_name": "experience_drop_substantial",
+      "severity": "caution",
+      "statement": "Client or school familiarity decreases substantially for at least one relevant assignment.",
+      "judgment": {
+        "fact_id": "experience_drop_substantial",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Tom Hoffmann einen Klienten ohne jegliche Erfahrung übernimmt und dabei seine vorhandene Schulerfahrung verliert",
+        "reason": "The explanation explicitly states that Tom Hoffmann takes over a client without any experience and loses his existing school experience, which directly corresponds to the fact that client or school familiarity decreases substantially.",
+        "token_usage": {
+          "input_tokens": 1163,
+          "output_tokens": 123,
+          "total_tokens": 1286
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}

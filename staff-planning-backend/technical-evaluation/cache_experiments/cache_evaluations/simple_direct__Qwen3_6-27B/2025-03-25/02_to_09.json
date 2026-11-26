@@ -1,0 +1,23 @@
+{
+  "date": "2025-03-25",
+  "recommendation_index": 9,
+  "parent_index": 2,
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-25/02_to_09.json",
+  "evaluation_mode": "simple_direct",
+  "model": "Qwen3.6-27B",
+  "assessment": {
+    "score": "eher akzeptieren",
+    "general_assessment": "Die Änderung ist vertretbar, da alle Klienten weiterhin bedient werden und keine kritischen Prioritätsverletzungen vorliegen. Es ergeben sich jedoch leichte Nachteile bei der Kontinuität für zwei Klienten mit mittlerer Priorität.",
+    "detail_level_1_assessment": "Der hoch priorisierte Klient Julian Hofmann wird nun von einem Mitarbeiter ohne Vorerfahrung betreut, was ein geringes Risiko darstellt, aber durch die fehlende Qualifikation des Klienten ausgeglichen wird. Die anderen Zuordnungen bleiben stabil oder verbessern sich marginal.",
+    "detail_level_2_assessment": "Die Zuordnung von Tom Werner zu Julian Hofmann ist der schwächste Punkt, da er weder Erfahrung mit dem Klienten noch mit der Wagner-Schule hat, während Clara Peters zwar Max Lehmann neu übernimmt, aber bereits Erfahrung mit ähnlichen Schulen hat.",
+    "llm_calls": {
+      "direct_assessment": {
+        "call_name": "direct_assessment",
+        "input_tokens": 8735,
+        "output_tokens": 203,
+        "total_tokens": 8938
+      }
+    }
+  },
+  "simple_diff_reference": "cache_experiments/cache_simple_diffs/2025-03-25/02_to_09.json"
+}

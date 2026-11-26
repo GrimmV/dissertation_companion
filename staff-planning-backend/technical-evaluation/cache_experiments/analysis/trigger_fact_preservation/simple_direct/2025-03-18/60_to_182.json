@@ -1,0 +1,43 @@
+{
+  "diff_key": "2025-03-18/60_to_182.json",
+  "evaluation_mode": "simple_direct",
+  "evaluation_model": "Qwen3.6-27B",
+  "judge_model": "Qwen3.6-27B",
+  "silver_label": "ablehnen",
+  "triggered_rules": [
+    "high_priority_client_unassigned"
+  ],
+  "diff_reference": "cache_experiments/cache_diffs/2025-03-18/60_to_182.json",
+  "planner_facing_fields": {
+    "general_assessment": "Die Änderung führt dazu, dass zwei Klienten mit hoher Priorität (Ben Bauer und Max Bauer) von Mitarbeitern ohne die dafür notwendige Qualifikation 'diabetes' betreut werden würden, was ein kritisches Sicherheitsrisiko darstellt.",
+    "detail_level_1_assessment": "Klienten mit hoher Priorität benötigen spezifische Qualifikationen; hier wird Ben Bauer (Diabetes) Finn Zimmermann zugeordnet, der diese nicht besitzt, und Max Bauer (Diabetes) bleibt ungedeckt oder wird falsch zugewiesen, da Felix Mayer zwar qualifiziert ist, aber in der neuen Zuordnung nicht für ihn geplant ist, sondern für Ben Bauer.",
+    "detail_level_2_assessment": "Die kritischste Auswirkung ist die Zuordnung von Ben Bauer (hohe Priorität, Diabetes) an Finn Zimmermann, der weder die Qualifikation noch Erfahrung mit diesem Klienten hat, während gleichzeitig Max Bauer (hohe Priorität, Diabetes) aus der Planung entfernt wurde, obwohl er dringend Versorgung benötigt."
+  },
+  "facts": [
+    {
+      "fact_id": "high_priority_client_unassigned",
+      "rule_name": "high_priority_client_unassigned",
+      "severity": "hard",
+      "statement": "The change causes at least one high-priority client to become unassigned or to lose coverage.",
+      "judgment": {
+        "fact_id": "high_priority_client_unassigned",
+        "mentioned": true,
+        "polarity_correct": true,
+        "explicitness": "explicit",
+        "contradiction": false,
+        "evidence_quote": "Max Bauer (hohe Priorität, Diabetes) ... bleibt ungedeckt",
+        "reason": "The explanation explicitly states that Max Bauer, a high-priority client, remains uncovered ('bleibt ungedeckt'), which directly confirms the fact that at least one high-priority client loses coverage.",
+        "token_usage": {
+          "input_tokens": 1171,
+          "output_tokens": 120,
+          "total_tokens": 1291
+        }
+      },
+      "correctly_preserved": true
+    }
+  ],
+  "n_trigger_facts": 1,
+  "n_correctly_preserved": 1,
+  "all_trigger_facts_preserved": true,
+  "no_trigger_facts_preserved": false
+}
