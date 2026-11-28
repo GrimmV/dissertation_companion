@@ -1,6 +1,6 @@
 # Run the staff-planning technical evaluation
 
-The [technical evaluation](../staff-planning-backend/technical-evaluation/) generates alternative staff assignments, labels changes with a reference policy, balances the cases, runs three LLM assessment workflows and judges their outputs. Use its own working directory. Its input files, caches, logs and trace collector can contain sensitive staff and client information.
+The [technical evaluation](../staff-planning-backend/technical-evaluation/) generates alternative staff assignments, labels changes with a reference policy, balances the cases, runs three LLM assessment workflows and judges their outputs. Use its own working directory.
 
 ## Set up
 
@@ -82,7 +82,6 @@ Set-Location $runDir.FullName
 ```
 
 Configure the new directory’s `.env` for live generation before launching the model stages. The optimizer generates new plans in this directory and the model writes new assessments.
-
 
 | Stage | Input and output |
 |---|---|

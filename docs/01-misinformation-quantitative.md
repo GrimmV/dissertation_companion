@@ -52,11 +52,11 @@ To use a newly trained classifier, pass `--input-dir PATH` pointing to the stage
 
 ## Analyze the quantitative study
 
-The [behaviour notebook](../misinformation-study-analysis/behaviour_analysis.ipynb) reads [behaviour-events.json](../misinformation-study-analysis/data/behaviour-events.json). It keeps the condition introductions, all judgment submissions (including repeated submissions), and the interaction markers counted by the analysis. Post IDs identify repeated submissions. Decision labels are included for the cohort used to calculate agreement and reliance. The Advisor reference comes from `data/semantic_predictions.csv` and `data/experiments_raw_v1.4/{false,mostly_true,pof,true}/exp-4.json`.
+The [behaviour notebook](../misinformation-study-analysis/behaviour_analysis.ipynb) reads [behaviour-events.json](../misinformation-study-analysis/data/behaviour-events.json). It keeps the condition introductions, all judgment submissions, and the interaction markers counted by the analysis. Decision labels are included for the cohort used to calculate agreement and reliance. The Advisor reference comes from `data/semantic_predictions.csv` and `data/experiments_raw_v1.4/{false,mostly_true,pof,true}/exp-4.json`.
 
 The behaviour file preserves event order and the measured intervals within each condition. Its clock starts at midnight for Dashboard and noon for Advisor on the cohort date. Interaction count markers take the time of the preceding introduction or judgment. Use these markers for counts. The displayed event totals count the retained analysis events, and the displayed clock times are relative to the condition anchors.
 
-The [survey notebook](../misinformation-study-analysis/survey_analysis.ipynb) reads [survey-responses.json](../misinformation-study-analysis/data/survey-responses.json). Each participant has two questionnaires, numbered 1 for Dashboard and 2 for Advisor in the `datetime` field. The original item scores are retained for cognitive load, suitability and trust. The two files use independent participant labels. Pair responses within each file.
+The [survey notebook](../misinformation-study-analysis/survey_analysis.ipynb) reads [survey-responses.json](../misinformation-study-analysis/data/survey-responses.json). Each participant has two questionnaires, numbered 1 for Dashboard and 2 for Advisor.
 
 To analyze a separate collection, change the input path in the first file-reading cell of each notebook to your Firebase export. Both readers accept the original `eval-1` structure. The supplied notebooks implement the recorded two-condition study design and check its expected sample size and cohorts.
 
@@ -70,7 +70,6 @@ uv run --locked python run_analysis.py survey
 ```
 
 Behaviour writes `decision-times-values.csv`, `decision-times-summary.json` and the decision-time figures. Survey writes the questionnaire figures and saves its calculated scale and item summaries in the executed notebook. For interactive use, run `uv run --locked jupyter notebook` in this directory and open [behaviour_analysis.ipynb](../misinformation-study-analysis/behaviour_analysis.ipynb) or [survey_analysis.ipynb](../misinformation-study-analysis/survey_analysis.ipynb).
-
 
 To regenerate the Advisor reference for a new behaviour analysis, configure the technical model service and run the following command from the analysis directory. Set the first behaviour cell's `explanation_cache` to `generated/analysis` in your working copy. This selects the newly generated assessments when computing agreement with the recorded judgments.
 

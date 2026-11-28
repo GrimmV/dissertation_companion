@@ -4,7 +4,9 @@
 
 This repository contains six components for seven workflows, including the staff-planning code, plans, assessments and evaluation data. Paired misinformation measurements are included for the behaviour and survey analyses. The study interfaces can load recorded cases locally. Generating new model responses requires a configured inference service.
 
-## Install uv
+## Initial Setup
+
+### Install uv
 
 Choose the command for your system. [Astral’s uv installation guide](https://docs.astral.sh/uv/getting-started/installation/)
 
@@ -14,7 +16,7 @@ Choose the command for your system. [Astral’s uv installation guide](https://d
 
 Open a new terminal and run `uv --version`. The locks were checked with uv 0.7.3. Run `uv python install 3.11` if you need Python. In the working directory specified by each guide, `uv sync --locked` installs the dependencies from `pyproject.toml` and `uv.lock` into an isolated environment. Use `uv run --locked` for commands in that environment. A first installation needs access to PyPI or a populated package cache. The feature guides select the group needed for their task. The three web interfaces also require Node and npm.
 
-## Install Node.js and npm for the study interfaces
+### Install Node.js and npm for the study interfaces
 
 Install Node.js **24.x** with its bundled npm. On Windows choose the **Windows Installer (.msi)** for your architecture and leave the npm package manager selected. On macOS choose the macOS installer. On Linux select version 24 and your platform on the download page, then follow the shell instructions shown there. [Node.js downloads](https://nodejs.org/en/download) · [npm installation guide](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm/)
 
@@ -43,4 +45,4 @@ To rebuild the misinformation inputs, start with the linguistic or semantic feat
 
 ## License and citation
 
-Valentin Grimm's software is available under the [MIT License](LICENSE). The grant covers the author's software and its documentation. Study data, instruments, third-party assets and dependencies retain their respective terms. See the [frontend license](misinformation-frontend/LICENSE.txt), [font license](misinformation-study-analysis/assets/fonts/LICENSE.txt) and [software citation](CITATION.cff).
+The software is available under the [MIT License](LICENSE). The grant covers the author's software and its documentation. Study data, instruments, third-party assets and dependencies retain their respective terms. See the [frontend license](misinformation-frontend/LICENSE.txt), [font license](misinformation-study-analysis/assets/fonts/LICENSE.txt) and [software citation](CITATION.cff).
