@@ -43,10 +43,6 @@ The interfaces were tested with Node 24.7.0 and npm 11.5.1. Run the `npm ci` com
 
 To rebuild the misinformation inputs, start with the linguistic or semantic feature guide, then run the misinformation experiment to generate new explanations. To rebuild planning caches, start with the relevant staff-planning guide. The notebooks analyze recorded human responses and the planners operate on supplied operational records. Those records are the starting observations for the computations.
 
-## License and citation
-
-The software is available under the [MIT License](LICENSE). The grant covers the author's software and its documentation. Study data, instruments, third-party assets and dependencies retain their respective terms. See the [frontend license](misinformation-frontend/LICENSE.txt), [font license](misinformation-study-analysis/assets/fonts/LICENSE.txt) and [software citation](CITATION.cff).
-
 ## Institutional affiliations and funding
 
 I conducted the user studies documented in this repository at my home university, Technische Hochschule Ostwestfalen-Lippe (TH OWL). I carried out the experiments and wrote my dissertation as part of my doctoral research at the Promotionskolleg NRW (PK NRW). I gratefully acknowledge PK NRW for supporting my doctoral work with a short-term scholarship.
@@ -66,3 +62,8 @@ Parts of this code (staff-planning) build upon work done in the project TALÖVSI
 </picture>
 <img src="logos/ak_mwike_mit_zusatz_cmyk.jpg" alt="Ministerium für Wirtschaft, Industrie, Klimaschutz und Energie des Landes Nordrhein-Westfalen (MWIKE NRW)" width="320">
 </p>
+
+## License and citation
+
+The software is available under the [MIT License](LICENSE). The grant covers the author's software and its documentation. Study data, instruments, third-party assets and dependencies retain their respective terms. See the [frontend license](misinformation-frontend/LICENSE.txt), [font license](misinformation-study-analysis/assets/fonts/LICENSE.txt) and [software citation](CITATION.cff).
+
